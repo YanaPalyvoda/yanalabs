@@ -4,7 +4,7 @@ title: "Facture électronique 2026 : ce que votre PME doit faire avant le 1er se
 templateEngineOverride: md
 description: "Réception obligatoire dès le 1er septembre 2026, émission en 2027 pour les PME : comprenez la réforme de la facture électronique, choisissez une plateforme agréée et évitez les amendes. Guide clair, dates et sanctions vérifiées."
 date: 2026-06-30
-updated: 2026-07-21
+updated: 2026-09-02
 tags: ["articles", "facture électronique 2026", "facturation électronique obligatoire PME", "plateforme dématérialisation partenaire", "Factur-X PME"]
 categorie: "Automatisation"
 temps_lecture: 8
@@ -225,7 +225,7 @@ Voici les briques utiles, avec des prix officiels vérifiés au moment de la ré
   </div>
 </div>
 
-C'est aussi le bon moment pour automatiser l'aval de la facturation : notre service de [génération automatisée de documents](/services/generation-documents/) et la mise en place de [relances clients automatiques](/articles/automatiser-ses-relances-clients/) complètent naturellement la mise en conformité.
+C'est aussi le bon moment pour automatiser l'aval de la facturation : notre service de [génération automatisée de documents](/services/generation-documents/) et la mise en place de [relances clients automatiques](/articles/automatiser-ses-relances-clients/) complètent naturellement la mise en conformité. Et si votre outil de facturation embarque des fonctions d'IA, la même logique de mise en conformité vaut pour [l'AI Act appliqué aux PME](/articles/ai-act-pme/), pleinement applicable depuis le 2 août 2026.
 
 Chez YanaLabs, nous proposons un audit de 30 minutes offert pour vérifier si vos outils actuels seront conformes à la réforme — et vous donner une feuille de route claire, sans jargon, adaptée à votre PME en Île-de-France comme partout en France.
 

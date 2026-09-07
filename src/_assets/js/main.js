@@ -204,7 +204,8 @@ document.querySelectorAll('.step-card').forEach((card, i) => {
     });
 
     try {
-      const res = await fetch('https://hook.eu1.make.com/dbsob3hxaxff8flhljj66mk977oitkrg', {
+      // Modifié par Claude le 20260823 — appel via le proxy Netlify : l'URL du webhook Make n'apparaît plus dans le code client
+      const res = await fetch('/api/contact', {
         method: 'POST',
         body: params
       });
@@ -225,8 +226,9 @@ document.querySelectorAll('.step-card').forEach((card, i) => {
   const form = document.getElementById('newsletterForm');
   if (!form) return;
 
-  // ✅ FIX : fallback sur [type="submit"] si .newsletter-submit est absent du HTML
-  const btn        = form.querySelector('.newsletter-submit') || form.querySelector('[type="submit"]') || form.querySelector('button');
+  // Modifié par Claude le 20260823 — branche '.newsletter-submit' retirée : cette classe n'existe
+  // dans aucun template, le sélecteur renvoyait donc toujours null. Comportement inchangé.
+  const btn        = form.querySelector('[type="submit"]') || form.querySelector('button');
   // ✅ FIX : le champ s'appelle "newsletter-email" dans le HTML (pas "email")
   const emailInput = form.querySelector('input[name="newsletter-email"]') || form.querySelector('input[type="email"]');
   const gdpr       = document.getElementById('gdpr');
@@ -302,7 +304,8 @@ document.querySelectorAll('.step-card').forEach((card, i) => {
     });
 
     try {
-      const res = await fetch('https://hook.eu1.make.com/9uem47pfvdxfiu72q7vxq4t9yn1eotxj', {
+      // Modifié par Claude le 20260823 — appel via le proxy Netlify : l'URL du webhook Make n'apparaît plus dans le code client
+      const res = await fetch('/api/newsletter', {
         method: 'POST',
         body: params
       });
@@ -462,14 +465,11 @@ document.querySelectorAll('.step-card').forEach((card, i) => {
 
 /* --- SMOOTH SCROLL for anchors --------------------------- */
 
-/* Retourne la distance entre le haut du viewport et le bas de la navbar fixe.
-   AVANT : on utilisait navbar.offsetHeight (~70px) sans tenir compte du top:24px CSS,
-   ce qui sous-estimait l'offset réel (~94px) et cachait 4px de contenu sous la navbar.
-   getBoundingClientRect().bottom donne directement la position réelle du bas de la navbar. */
-function getNavOffset() {
-  const navbar = document.querySelector('.navbar');
-  return navbar ? navbar.getBoundingClientRect().bottom + 20 : 120;
-}
+/* Modifié par Claude le 20260823 — fonction getNavOffset() supprimée : déclarée au commit 59f7dd7
+   (20260425) mais jamais appelée, sa logique ayant été recopiée en ligne dans les blocs ci-dessous.
+   Les `const navbarBottom = navbar.getBoundingClientRect().bottom` qui suivent sont bien utilisés,
+   avec des marges volontairement différentes selon le contexte (+20, +24, -60) : ne pas les unifier
+   sans retester le scroll des ancres, du sommaire d'article et des diagrammes GSAP. */
 
 document.querySelectorAll('a[href^="#"], a[href^="/#"]').forEach(a => {
   a.addEventListener('click', function(e) {

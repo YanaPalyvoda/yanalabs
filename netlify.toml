@@ -2,6 +2,22 @@
   command = "npm run build"
   publish = "dist"
 
+# Ajouté par Claude le 20260823 — proxy des webhooks Make.
+# status = 200 => rewrite (proxy) et non redirection : le navigateur ne voit que yanalabs.fr,
+# l'URL du webhook ne sort jamais du serveur. Ces règles doivent rester AVANT la règle www
+# et avant le catch-all /* -> /404.html (évaluation de haut en bas, première correspondance gagnante).
+[[redirects]]
+  from = "/api/newsletter"
+  to = "https://hook.eu1.make.com/9uem47pfvdxfiu72q7vxq4t9yn1eotxj"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/contact"
+  to = "https://hook.eu1.make.com/dbsob3hxaxff8flhljj66mk977oitkrg"
+  status = 200
+  force = true
+
 [[redirects]]
   from = "https://www.yanalabs.fr/*"
   to = "https://yanalabs.fr/:splat"

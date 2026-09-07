@@ -656,7 +656,7 @@ reviewSchema: true
             <h2>Comment peut-on vous aider aujourd'hui&nbsp;?</h2>
           </div>
           <!-- Modifications 20260424 par Openclaw — action= inutile (JS intercepte via e.preventDefault) -->
-          <!-- <form class="contact-form reveal" id="contactForm" action="https://hook.eu1.make.com/dbsob3hxaxff8flhljj66mk977oitkrg" method="POST" novalidate> -->
+          {# Modifié par Claude le 20260823 — ancienne ligne en commentaire HTML supprimée : un commentaire HTML reste lisible dans le code source de la page et exposait l'URL du webhook Make. Ce commentaire-ci est un commentaire Nunjucks, retiré au build. #}
           <form class="contact-form reveal" id="contactForm" novalidate>
 
             <div class="form-row">
@@ -827,7 +827,8 @@ reviewSchema: true
             <p>Le numérique sans jargon.<br>Deux fois par mois, les nouveautés utiles pour les TPE/PME.</p>
           </div>
           <div class="newsletter-form-wrap reveal">
-            <form id="newsletterForm" action="https://hook.eu1.make.com/9uem47pfvdxfiu72q7vxq4t9yn1eotxj" method="POST" novalidate>
+            {# Modifié par Claude le 20260823 — action et method retirés : l'envoi passe par le fetch de main.js vers /api/newsletter (proxy Netlify). Supprime aussi la cible que les bots moissonnent dans l'attribut action. #}
+            <form id="newsletterForm" novalidate>
               <div class="newsletter-input-row">
                 <input type="email" name="newsletter-email" placeholder="votre@email.com" required />
                 <button type="submit" class="btn btn-gradient">

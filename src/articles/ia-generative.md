@@ -4,7 +4,7 @@ title: "IA générative : définition et usages pour les entreprises"
 templateEngineOverride: md
 description: "Découvrez ce qu’est l’IA générative, ses avantages et limites, et comment l’utiliser sans une ligne de code pour gagner du temps et booster votre activité."
 date: 2026-05-11
-updated: 2026-07-29
+updated: 2026-09-02
 tags: ["articles", "IA générative", "intelligence artificielle générative", "outils IA générative", "gain temps", ]
 categorie: "Automatisation"
 temps_lecture: 5
@@ -154,7 +154,7 @@ Gain total hebdomadaire élevé: 5,1 h/semaine, soit environ 21,7 h par mois, pe
   </div>
 </div>
 
-Pour des cas d'usage concrets, voyez comment l'IA s'applique à la [création vidéo pour PME](/articles/creation-video-ia-facile/) ou à un [assistant administratif automatisé](/articles/ia-peut-remplacer/) — deux exemples de notre service de [génération de contenu par IA](/services/generation-contenu-ia/).
+Pour des cas d'usage concrets, voyez comment l'IA s'applique à la [création vidéo pour PME](/articles/creation-video-ia-facile/) ou à un [assistant administratif automatisé](/articles/ia-peut-remplacer/) — deux exemples de notre service de [génération de contenu par IA](/services/generation-contenu-ia/). Avant de déployer ces usages, vérifiez aussi vos obligations : depuis le 2 août 2026, [l'AI Act s'applique aux PME](/articles/ai-act-pme/), sans seuil d'effectif.
 
 Chez YanaLabs, nous commençons toujours par un audit gratuit de 30 minutes pour identifier précisément où vous perdez le plus de temps — et vous proposer un plan d'action concret et chiffré.
 

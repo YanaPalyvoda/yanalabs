@@ -1,3 +1,11 @@
+/* Modifié par Claude le 20260823 — 24 règles supprimées (~3,1 Ko) : 15 classes déclarées mais
+   présentes dans aucun template, article, HTML construit ni dans main.js. Composants dessinés
+   puis jamais posés dans une page : .wf-col-center / .wf-split-row / .wf-col / .wf-node-branch /
+   .wf-branch-row / .wf-branch-right / .wf-connector-h (variante ramifiée du diagramme workflow),
+   .faq-grid / .faq-contact-card / .faq-contact-content (bloc contact FAQ), .about-photo-linkedin,
+   .btn-glass, .btn-white, .newsletter-arrow, .workflow-visual. Récupérables via git si besoin.
+   Effet de bord : /images/faq-bg.jpeg n'est plus référencé par aucune règle. */
+
 /* Modifications 20260713 par Claude — police Onest auto-hébergée (ex-Google Fonts) : performance + RGPD/CNIL */
 @font-face {
   font-family: 'Onest';
@@ -94,7 +102,6 @@
 }
 
 html { scroll-behavior: smooth; overflow-x: hidden; }
-
 
 body {
   font-family: var(--font);
@@ -409,9 +416,9 @@ a  { text-decoration: none; color: inherit; }
   grid-template-columns: repeat(2, 1fr);
   gap: 20px;
 }
-/* services.njk only — 3 columns */
+/* services.njk only — 3 columns modifié pour 2 temporairement*/
 .steps-grid--three {
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
 }
 @media (max-width: 900px) {
   .steps-grid--three { grid-template-columns: repeat(2, 1fr); }
@@ -649,27 +656,6 @@ a  { text-decoration: none; color: inherit; }
   background: radial-gradient(circle, rgba(208,208,255,0.5) 0%, transparent 70%);
   pointer-events: none;
 }
-/* Central column (top nodes) */
-.wf-col-center {
-  width: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-/* Split row: two columns side by side */
-.wf-split-row {
-  width: 100%;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 12px;
-  padding-top: 0;
-}
-.wf-split-row .wf-col {
-  display: flex;
-  flex-direction: column;
-  gap: 0;
-  align-items: stretch;
-}
 /* Shared node style */
 /* Modifié par Claude Code le 20260503 — box-shadow déplacé sur ::before car GSAP promeut .wf-node
    sur le GPU (translate/rotate/scale:none), rendant box-shadow incompatible avec le compositing layer */
@@ -708,7 +694,6 @@ a  { text-decoration: none; color: inherit; }
   0%,100% { opacity: 0; }
   50%      { opacity: 1; }
 }
-.wf-node-branch { width: 85%; }
 .wf-node-non {
   background: rgba(248,218,233,0.95);
   border: 1.5px solid rgba(244, 114, 182, 0.95);
@@ -746,29 +731,6 @@ a  { text-decoration: none; color: inherit; }
   height: 24px;
   background: linear-gradient(to bottom, rgba(135,101,215,0.4), rgba(135,101,215,0.2));
   margin: 0 auto;
-  flex-shrink: 0;
-}
-/* Branch row: vertical connector + horizontal branch to "Non" */
-.wf-branch-row {
-  width: 100%;
-  display: flex;
-  align-items: flex-start;
-  position: relative;
-}
-.wf-branch-row > .wf-connector-v {
-  margin: 0 0 0 calc(42% + 18px);
-}
-.wf-branch-right {
-  position: absolute;
-  right: 0;
-  top: 12px;
-  display: flex;
-  align-items: center;
-  gap: 0;
-}
-.wf-connector-h {
-  width: 40px; height: 2px;
-  background: rgba(135,101,215,0.35);
   flex-shrink: 0;
 }
 
@@ -1110,8 +1072,6 @@ a  { text-decoration: none; color: inherit; }
   margin-bottom: 24px;
 }
 
-
-
 /* Liste des gains */
 .cu-gains {
   list-style: none;
@@ -1325,17 +1285,6 @@ a  { text-decoration: none; color: inherit; }
   margin-bottom: 8px;
   line-height: 1.5;
 }
-.about-photo-linkedin {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  font-size: 14px;
-  font-weight: 500;
-  color: var(--color-accent);
-  transition: opacity 0.2s;
-}
-.about-photo-linkedin:hover { opacity: 0.75; }
-.about-photo-linkedin img { border-radius: 3px; flex-shrink: 0; }
 
 .about-certs {
   display: flex;
@@ -1355,8 +1304,7 @@ a  { text-decoration: none; color: inherit; }
 .faq {
   padding: 120px 0;
   background: var(--color-bg-light);
-}
-.faq-grid { display: none; } /* replaced */
+} /* replaced */
 .faq-list-full {
   display: flex;
   flex-direction: column;
@@ -1432,55 +1380,6 @@ a  { text-decoration: none; color: inherit; }
   color: var(--color-footer-text);
   line-height: 1.6;
 }
-.faq-contact-card {
-  border-radius: 24px;
-  overflow: hidden;
-  position: relative;
-  min-height: 340px;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
-  padding: 36px;
-}
-.faq-contact-card::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  /* Modifications 20260424 par Openclaw */
-  /* background: url('https://framerusercontent.com/images/CUh1fBQ0eMQ1QWSBdJDfFotphIY.jpeg') center/cover; */
-  background: url('/images/faq-bg.jpeg') center/cover;
-}
-.faq-contact-card::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(to top, rgba(87,62,105,0.85) 0%, rgba(87,62,105,0.3) 100%);
-}
-.faq-contact-content {
-  position: relative;
-  z-index: 1;
-}
-.faq-contact-content p {
-  font-size: 20px;
-  font-weight: 600;
-  color: #fff;
-  margin-bottom: 20px;
-  line-height: 1.3;
-}
-.btn-glass {
-  display: inline-block;
-  background: rgba(255,255,255,0.15);
-  border: 1.5px solid rgba(255,255,255,0.6);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-  border-radius: 50px;
-  padding: 12px 28px;
-  font-size: 15px;
-  font-weight: 600;
-  color: #fff;
-  transition: background var(--transition), transform var(--transition);
-}
-.btn-glass:hover { background: rgba(255,255,255,0.3); transform: translateY(-2px); }
 
 /* --- NEWSLETTER ------------------------------------------ */
 .newsletter {
@@ -1557,14 +1456,6 @@ a  { text-decoration: none; color: inherit; }
   white-space: nowrap;
 }
 .newsletter-submit:hover { background: rgb(150,60,230); transform: scale(1.02); }
-.newsletter-arrow {
-  width: 30px; height: 30px;
-  background: #fff;
-  border-radius: 50%;
-  display: flex; align-items: center; justify-content: center;
-  color: var(--color-cta-purple);
-  font-size: 14px;
-}
 .newsletter-gdpr {
   display: flex;
   align-items: flex-start;
@@ -1757,7 +1648,6 @@ footer {
   .feature-row.reverse { direction: ltr; }
   .about-inner { grid-template-columns: 1fr; }
   .about-photo img { width: 100%; margin: 0; }
-  .faq-grid { grid-template-columns: 1fr; }
   .newsletter-inner { grid-template-columns: 1fr; gap: 40px; }
   .newsletter-form-wrap {max-width: 520px;width: 100%;
     margin: 0 auto;
@@ -1801,7 +1691,6 @@ footer {
   .form-row { grid-template-columns: 1fr; }
   .tools-grid { grid-template-columns: repeat(2, 1fr); }
   .footer-inner { flex-direction: column; align-items: flex-start; }
-  .workflow-visual { height: 340px; }
   .contact-inner h2 { font-size: 32px; }
   .form-submit-wrap .btn-gradient { min-width: 0; width: 100%; }
 }
@@ -1847,7 +1736,6 @@ footer {
   margin-bottom: 16px;
 }
 /* ——— ARTICLE PAGE ——— */
-
 
 .article-page {
   padding: 120px 0 100px; /* AVANT: 40px — le breadcrumb apparaissait sous la navbar fixe (bas navbar ≈ 94px) */
@@ -2134,21 +2022,6 @@ footer {
 }
 
 .article-cta .btn-gradient:hover {
-  opacity: 0.9;
-  transform: translateY(-1px);
-}
-.article-cta .btn-white {
-  background: #fff;
-  color: var(--color-cta-purple);
-  border-radius: var(--radius-btn);
-  padding: 14px 32px;
-  font-family: var(--font);
-  font-size: 16px;
-  font-weight: 600;
-  display: inline-block;
-  transition: opacity 0.3s, transform 0.3s;
-}
-.article-cta .btn-white:hover {
   opacity: 0.9;
   transform: translateY(-1px);
 }
@@ -2562,7 +2435,6 @@ footer {
   gap: 16px;
   pointer-events: auto;
 }
-
 
 .cta-headline {
   font-size: clamp(14px, 2.2vw, 20px);
