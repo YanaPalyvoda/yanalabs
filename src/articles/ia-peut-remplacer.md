@@ -4,7 +4,7 @@ title: "L’IA peut-elle remplacer un assistant administratif ?"
 templateEngineOverride: md
 description: "Découvrez comment l’IA peut gagner du temps sans une ligne de code et aider les équipes qui perdent du temps dans une PME, avec des chiffres concrets."
 date: 2026-05-04
-updated: 2026-08-11
+updated: 2026-09-11
 tags: ["articles", "IA assistant administratif PME", "automatisation no-code PME", "gagner du temps sans coder", "outils IA PME"]
 categorie: "Gain Temps"
 temps_lecture: 5
@@ -181,7 +181,7 @@ Le temps gagné se convertit en capacité opérationnelle. Plus d’absences de 
   </div>
 </div>
 
-Et si votre standard téléphonique déborde aussi, découvrez comment un [agent vocal IA](/articles/agent-vocal-ia-automatisation/) prend le relais 24h/24, ou explorez notre service d'[automatisation des workflows](/services/automatisation-workflows-processus/). Pour aller plus loin que l'assistance ponctuelle, voyez ce qu'un agent IA autonome <!-- lien à réactiver une fois publié : /articles/agent-ia-pme/ --> peut déléguer de bout en bout. Le même principe s'applique au recrutement : découvrez comment [automatiser le tri des CV et l'onboarding](/articles/automatiser-recrutement-pme/) en PME.
+Et si votre standard téléphonique déborde aussi, découvrez comment un [agent vocal IA](/articles/agent-vocal-ia-automatisation/) prend le relais 24h/24, ou explorez notre service d'[automatisation des workflows](/services/automatisation-workflows-processus/). Pour aller plus loin que l'assistance ponctuelle, voyez ce qu'un agent IA autonome <!-- lien à réactiver une fois publié : /articles/agent-ia-pme/ --> peut déléguer de bout en bout. Le même principe s'applique au recrutement : découvrez comment [automatiser le tri des CV et l'onboarding](/articles/automatiser-recrutement-pme/) en PME. Parmi les tâches d'assistanat les plus faciles à déléguer figure aussi la rédaction des [comptes rendus de réunion automatiques](/articles/compte-rendu-reunion-automatique/), de la transcription jusqu'aux actions assignées.
 
 Chez YanaLabs, nous commençons toujours par un audit de 30 minutes offert pour identifier précisément où vous perdez le plus de temps — et vous proposer un plan d'action concret et chiffré.
 

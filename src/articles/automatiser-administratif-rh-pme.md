@@ -4,7 +4,7 @@ title: "Automatiser l'administratif RH en PME : congés, notes de frais et plann
 templateEngineOverride: md
 description: "Congés, notes de frais, plannings : automatisez l'administratif RH de votre PME sans coder. Outils, prix vérifiés et gains chiffrés. Guide 2026."
 date: 2026-09-01
-updated: 2026-09-01
+updated: 2026-09-11
 tags: ["articles", "automatiser administratif RH PME", "gestion des congés automatisée", "notes de frais automatiques TPE", "SIRH PME sans coder", ]
 categorie: "Gain Temps"
 temps_lecture: 6
@@ -146,7 +146,7 @@ Pour une PME d'une vingtaine de salariés, comptez entre 1 500 et 4 000 € de m
   </div>
 </div>
 
-Si vous hésitez encore sur l'ordre des chantiers, notre article sur les [signes qu'une PME a besoin d'automatisation](/articles/besoins-automatisation/) donne des critères simples pour prioriser. Et si vous avez déjà automatisé votre [recrutement et votre onboarding](/articles/automatiser-recrutement-pme/), la gestion des congés et des frais en est le prolongement logique : la même fiche salarié alimente les deux.
+Si vous hésitez encore sur l'ordre des chantiers, notre article sur les [signes qu'une PME a besoin d'automatisation](/articles/besoins-automatisation/) donne des critères simples pour prioriser. Et si vous avez déjà automatisé votre [recrutement et votre onboarding](/articles/automatiser-recrutement-pme/), la gestion des congés et des frais en est le prolongement logique : la même fiche salarié alimente les deux. Autre chantier administratif à faible effort et fort rendement, le [compte rendu de réunion automatique](/articles/compte-rendu-reunion-automatique/) supprime une rédaction hebdomadaire dont personne ne veut.
 
 Chez YanaLabs, nous commençons toujours par un audit gratuit de 30 minutes pour identifier où votre administratif RH perd le plus de temps — et vous proposer un plan d'action concret et chiffré.
 
