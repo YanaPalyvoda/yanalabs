@@ -1,255 +1,351 @@
 ---
 layout: article.njk
-title: "Facture électronique 2026 : ce que votre PME doit faire avant le 1er septembre"
+title: "Facture électronique PME : obligations, dates et sanctions 2026-2027"
 templateEngineOverride: md
-description: "Réception obligatoire dès le 1er septembre 2026, émission en 2027 pour les PME : comprenez la réforme de la facture électronique, choisissez une plateforme agréée et évitez les amendes. Guide clair, dates et sanctions vérifiées."
+description: "Facture électronique : réception obligatoire depuis le 1er septembre 2026, émission au 1er septembre 2027 pour les PME. Dates, amendes et plan d'action."
 date: 2026-06-30
-updated: 2026-09-02
-tags: ["articles", "facture électronique 2026", "facturation électronique obligatoire PME", "plateforme dématérialisation partenaire", "Factur-X PME"]
+updated: 2026-11-14
+tags: ["articles", "facture électronique 2026", "facturation électronique obligatoire PME", "plateforme agréée facturation électronique", "sanctions facture électronique", "Factur-X PME", ]
 categorie: "Automatisation"
-temps_lecture: 8
+temps_lecture: 9
 image: "/images/facture-electronique-2026.webp"
-resume: "La réforme de la facture électronique impose deux échéances aux PME : recevoir des factures électroniques dès le 1er septembre 2026, et les émettre à partir du 1er septembre 2027. La transmission passera par une plateforme agréée (PDP) et un format structuré comme Factur-X. Anticiper dès maintenant évite les amendes (jusqu'à 15 000 € par an de plafond) et permet d'automatiser sa facturation sans coder."
+resume: "Depuis le 1er septembre 2026, toute entreprise assujettie à la TVA doit pouvoir recevoir des factures électroniques via une plateforme agréée par l'État. Les PME, TPE et micro-entreprises devront en émettre à partir du 1er septembre 2027. Les amendes ont été relevées par la loi de finances pour 2026 : 50 € par facture non conforme et 500 € par transmission de données manquante, avec un plafond de 15 000 € par an pour chacune. Le moratoire voté par les députés le 3 novembre 2026 est tombé le lendemain : à la mi-novembre 2026, le calendrier est inchangé."
 sommaire:
-  - { titre: "La réforme de la facture électronique, expliquée simplement", slug: "section-1" }
-  - { titre: "Les deux dates qui concernent votre PME", slug: "section-2" }
-  - { titre: "Plateforme agréée (PDP), Factur-X : le vocabulaire à connaître", slug: "section-3" }
-  - { titre: "Quelles sanctions en cas de non-conformité ?", slug: "section-4" }
-  - { titre: "Quels outils choisir pour être conforme sans coder ?", slug: "section-5" }
-  - { titre: "Par où commencer ?", slug: "section-6" }
-  - { titre: "FAQ", slug: "faq" }
+  - { titre: "Qu'est-ce que la facture électronique obligatoire ?", slug: "section-1" }
+  - { titre: "Quelles dates s'appliquent à votre PME ?", slug: "section-2" }
+  - { titre: "La réforme est-elle reportée pour les PME ?", slug: "section-3" }
+  - { titre: "Plateforme agréée, Factur-X, e-reporting : que veulent dire ces termes ?", slug: "section-4" }
+  - { titre: "Que risque une PME qui n'est pas en règle ?", slug: "section-5" }
+  - { titre: "Quelle solution choisir, et à quel prix ?", slug: "section-6" }
+  - { titre: "Par où commencer ? Le plan en 4 étapes", slug: "section-7" }
+  - { titre: "Questions fréquentes", slug: "faq" }
 howto:
-  name: "Comment préparer sa PME à la facture électronique sans coder"
+  name: "Comment mettre sa PME en règle avec la facture électronique"
   totalTime: "PT2H"
   steps:
-    - name: "Vérifier que votre logiciel de facturation est conforme"
-      text: "Confirmez auprès de votre éditeur (Pennylane, Sage, EBP, Qonto…) que votre outil gère les formats légaux Factur-X, UBL ou CII et se connecte à une plateforme agréée. La plupart des solutions modernes le font déjà."
-    - name: "Choisir une plateforme de dématérialisation partenaire (PDP)"
-      text: "Sélectionnez une PDP immatriculée par l'administration, soit directement, soit via votre logiciel de gestion qui en intègre une. C'est elle qui transmettra et recevra vos factures au format légal."
-    - name: "Mettre à jour les informations légales de vos clients"
-      text: "Collectez le numéro SIREN de vos clients professionnels : il devient indispensable pour le routage des factures électroniques entre plateformes."
-    - name: "Tester la réception avant le 1er septembre 2026"
-      text: "Effectuez un test de réception d'une facture électronique avec un fournisseur ou via votre PDP, pour valider que le flux fonctionne avant l'échéance obligatoire."
+    - name: "Désigner une plateforme agréée pour la réception"
+      text: "Vérifiez si votre logiciel de facturation ou de comptabilité est lui-même une plateforme agréée ou s'il en intègre une, puis désignez cette plateforme pour recevoir vos factures. La liste officielle est publiée sur impots.gouv.fr. Comptez environ 30 minutes."
+    - name: "Vérifier que les factures fournisseurs arrivent bien"
+      text: "Demandez à un fournisseur déjà passé à la facture électronique de vous en adresser une, et contrôlez qu'elle arrive sur votre plateforme et dans votre comptabilité."
+    - name: "Compléter le fichier clients"
+      text: "Collectez le numéro SIREN de chaque client professionnel et, si elle diffère, son adresse de livraison : ces informations deviennent des mentions obligatoires et servent à acheminer les factures."
+    - name: "Préparer l'émission avant le 1er septembre 2027"
+      text: "Émettez vos premières factures au format Factur-X sans attendre l'échéance, puis reliez la facturation à votre CRM, vos devis et vos relances pour supprimer les ressaisies."
 faq:
-  - q: "Ma PME doit-elle déjà émettre des factures électroniques en 2026 ?"
-    a: "Non. Pour les PME, TPE et micro-entreprises, l'obligation d'émettre des factures électroniques s'applique au 1er septembre 2027. En revanche, vous devez être capable d'en recevoir dès le 1er septembre 2026, car vos clients grands comptes et ETI seront tenus d'en émettre à cette date."
-  - q: "Qu'est-ce qu'une plateforme de dématérialisation partenaire (PDP) ?"
-    a: "C'est une plateforme privée immatriculée par l'administration fiscale, autorisée à émettre, recevoir et transmettre les factures électroniques au format légal. Votre logiciel de gestion peut en intégrer une, ou vous pouvez en choisir une directement."
-  - q: "Le PDF que j'envoie aujourd'hui par email sera-t-il encore valable ?"
-    a: "Un simple PDF envoyé par email ne sera plus considéré comme une facture électronique conforme entre entreprises assujetties à la TVA. La facture devra être émise dans un format structuré (Factur-X, UBL ou CII) et transiter par une plateforme agréée."
-  - q: "Quel est le risque si je ne suis pas prêt ?"
-    a: "La réforme prévoit des sanctions : une amende de 15 € par facture non émise au format électronique (plafonnée à 15 000 € par an) et de 250 € par transmission de données manquante au titre du e-reporting. Au-delà de l'amende, ne pas pouvoir recevoir de factures bloque concrètement vos relations fournisseurs."
+  - q: "Ma PME doit-elle déjà émettre des factures électroniques ?"
+    a: "Non. Pour les PME, TPE et micro-entreprises, l'obligation d'émettre des factures électroniques commence le 1er septembre 2027. En revanche, depuis le 1er septembre 2026, votre entreprise doit pouvoir en recevoir, ce qui suppose d'avoir désigné une plateforme agréée."
+  - q: "La facture électronique est-elle reportée ou suspendue pour les PME ?"
+    a: "Non. L'Assemblée nationale a adopté le 3 novembre 2026 un amendement (n° I-3426) qui exemptait les PME, les micro-entreprises et les agriculteurs, mais il est tombé le 4 novembre avec le rejet de la première partie du projet de loi de finances pour 2027. À la mi-novembre 2026, le calendrier reste celui de la loi : réception depuis le 1er septembre 2026, émission pour les PME au 1er septembre 2027."
+  - q: "Quelle est l'amende pour une facture non électronique ?"
+    a: "Depuis la loi de finances pour 2026, l'amende est de 50 € par facture non émise au format électronique, dans la limite de 15 000 € par année civile (15 € auparavant). Le défaut de transmission de données (e-reporting) coûte 500 € par transmission, avec le même plafond. L'absence de plateforme de réception est sanctionnée de 500 €, puis 1 000 € par trimestre, après une mise en demeure de trois mois restée sans effet."
+  - q: "Un PDF envoyé par email est-il encore une facture valable ?"
+    a: "Entre deux entreprises françaises assujetties à la TVA, un simple PDF envoyé par email n'est pas une facture électronique au sens de la réforme. La facture doit être dans un format structuré (Factur-X, UBL ou CII) et passer par une plateforme agréée. Pour une PME, cette exigence s'applique à ses propres factures à partir du 1er septembre 2027."
+  - q: "Un micro-entrepreneur en franchise de TVA est-il concerné ?"
+    a: "Oui. La franchise en base de TVA ne dispense pas de la réforme : un micro-entrepreneur doit pouvoir recevoir des factures électroniques depuis le 1er septembre 2026 et devra en émettre à partir du 1er septembre 2027 pour ses clients professionnels."
+  - q: "Existe-t-il une plateforme publique gratuite ?"
+    a: "Non. L'État a renoncé en octobre 2024 à proposer un service public gratuit d'émission et de réception. Le portail public de facturation se limite à l'annuaire des entreprises et à la collecte des données pour l'administration. Il faut donc passer par une plateforme agréée privée, dont plusieurs proposent une offre gratuite pour les petits volumes."
   - q: "Combien coûte la mise en conformité pour une petite entreprise ?"
-    a: "Si vous utilisez déjà un logiciel de facturation moderne, la conformité est souvent incluse ou disponible via une mise à jour. Des solutions comme Pennylane démarrent à partir de 7 €/mois HT. Le Portail Public de Facturation (PPF) fournit par ailleurs un service de base gratuit pour la réception et l'émission."
+    a: "Souvent très peu. Si votre logiciel de facturation est une plateforme agréée ou en intègre une, la conformité est en général incluse dans l'abonnement. Plusieurs plateformes ont une offre gratuite pour les micro-entreprises, et les premières offres payantes démarrent autour de 7 à 15 € HT par mois. Le vrai coût est le temps de paramétrage : comptez environ deux heures pour une TPE."
+  - q: "Qui peut accompagner une PME d'Île-de-France sur la facture électronique ?"
+    a: "Votre expert-comptable est le premier interlocuteur, car il utilise souvent déjà une plateforme agréée. L'administration propose un numéro national d'assistance aux professionnels, le 0 806 807 807. YanaLabs, basée en Île-de-France, intervient ensuite sur l'automatisation : relier la facturation aux devis, au CRM et aux relances pour supprimer les ressaisies."
 ---
 
-Recevoir une facture par email, l'imprimer, la ressaisir, la classer : pour la plupart des dirigeants de PME et TPE, c'est encore la routine. Mais une réforme nationale va changer la donne. Dès le **1er septembre 2026**, toutes les entreprises assujetties à la TVA devront être capables de **recevoir** des factures électroniques au format légal. Et l'**émission** deviendra obligatoire pour les PME, TPE et micro-entreprises au **1er septembre 2027**. Bonne nouvelle : bien préparée, cette obligation est aussi l'occasion d'[automatiser sa comptabilité](/articles/automatiser-comptabilite-pme/) et sa facturation, et de gagner des heures chaque mois, sans une ligne de code.
+Depuis le **1er septembre 2026**, toute entreprise assujettie à la TVA en France doit pouvoir **recevoir** des factures électroniques par l'intermédiaire d'une plateforme agréée par l'État. Les PME, TPE et micro-entreprises devront à leur tour en **émettre** à partir du **1er septembre 2027**. Entre ces deux dates, il vous reste à choisir une plateforme, à mettre votre fichier clients à jour et, tant qu'à faire, à [automatiser votre comptabilité](/articles/automatiser-comptabilite-pme/) au passage.
 
-<blockquote>« La facture électronique n'est pas une contrainte de plus : c'est le moment idéal pour arrêter de ressaisir à la main ce qu'un logiciel peut traiter tout seul. »</blockquote>
+<blockquote>Une PME n'a que deux décisions à prendre : désigner une plateforme agréée pour recevoir dès maintenant, et préparer l'émission avant le 1er septembre 2027.</blockquote>
 
-## La réforme de la facture électronique, expliquée simplement <a id="section-1"></a>
+**L'essentiel en 6 points** *(à jour au 14 novembre 2026)*
+
+- **Qui est concerné** : toutes les entreprises établies en France et assujetties à la TVA, micro-entrepreneurs en franchise de TVA compris.
+- **Ce qui s'applique déjà** : l'obligation de recevoir des factures électroniques, depuis le 1er septembre 2026.
+- **Ce qui arrive** : l'obligation d'émettre et de transmettre certaines données (e-reporting), le 1er septembre 2027 pour les PME, TPE et micro-entreprises.
+- **Par où passent les factures** : par une plateforme agréée privée. Il n'existe pas de plateforme publique gratuite.
+- **Sanctions** : 50 € par facture non conforme et 500 € par transmission manquante, chacune plafonnée à 15 000 € par an. Le Gouvernement s'est engagé à ne sanctionner aucun manquement en 2026.
+- **Report** : aucun. Le moratoire voté le 3 novembre 2026 à l'Assemblée nationale est tombé le lendemain.
+
+## Qu'est-ce que la facture électronique obligatoire ? <a id="section-1"></a>
+
+**En résumé : une facture électronique est un fichier de données structurées, lisible par un logiciel, échangé entre deux entreprises par l'intermédiaire de plateformes agréées par l'État. Un PDF envoyé par email n'en est pas une.**
 
 ### <span class="tag tag-problem">Le problème actuel</span>
 
-Aujourd'hui, une facture entre deux entreprises circule le plus souvent sous forme de PDF envoyé par email, ou même de papier. Ce document doit ensuite être ouvert, lu, ressaisi dans un outil comptable, classé puis archivé. Chaque étape mobilise du temps et ouvre la porte aux erreurs et aux oublis. À l'échelle d'un pays, cela représente une fraude à la TVA difficile à contrôler et une lourdeur administrative pour des millions d'entreprises. C'est précisément ce que la réforme veut corriger.
+Dans la plupart des PME, une facture arrive en PDF par email, parfois sur papier. Quelqu'un l'ouvre, la lit, la ressaisit dans l'outil comptable, la classe et l'archive. Chaque étape prend du temps et peut produire une erreur ou un oubli. Pour l'État, ces échanges invisibles compliquent la lutte contre la fraude à la TVA.
 
-### <span class="tag tag-solution">La solution réglementaire</span>
+### <span class="tag tag-solution">Ce que dit la réforme</span>
 
-La réforme impose que les factures entre entreprises assujetties à la TVA circulent désormais sous forme **électronique structurée** — un format que les logiciels lisent automatiquement — et transitent par des **plateformes agréées** par l'administration. Concrètement :
+La réforme impose trois changements aux factures échangées entre entreprises françaises assujetties à la TVA.
 
-- Une facture ne sera plus un simple PDF, mais un fichier structuré (par exemple Factur-X, qui combine un PDF lisible et des données automatiquement exploitables).
-- La transmission passera par une plateforme officielle, qui joue le rôle de « bureau de poste » sécurisé entre l'expéditeur et le destinataire.
-- L'administration fiscale reçoit en parallèle certaines données (le « e-reporting »), ce qui simplifie à terme les déclarations de TVA.
+- **Le format.** La facture devient un fichier structuré (Factur-X, UBL ou CII) que le logiciel du destinataire lit sans ressaisie.
+- **Le canal.** Elle transite par une plateforme agréée, qui la contrôle, l'achemine vers la plateforme du client et en transmet les données à l'administration fiscale.
+- **Les données.** Pour les opérations qui ne donnent pas lieu à une facture électronique (ventes à des particuliers, clients étrangers), l'entreprise transmet des données de transaction et de paiement : c'est l'e-reporting.
+
+La réforme ne change pas la façon de calculer une facture. Elle ajoute en revanche **quatre mentions obligatoires**, exigibles à la date à laquelle vous devez émettre électroniquement : le numéro SIREN du client, l'adresse de livraison si elle diffère de l'adresse de facturation, la catégorie de l'opération (biens, services ou les deux) et, le cas échéant, l'option pour le paiement de la TVA d'après les débits.
 
 ### <span class="tag tag-result">Résultat concret</span>
 
 <div class="stats-row">
   <div class="stat-card">
-    <span class="stat-value">100 %</span>
-    <span class="stat-label">des entreprises assujetties à la TVA sont concernées, quelle que soit leur taille</span>
+    <span class="stat-value">75 %</span>
+    <span class="stat-label">des entreprises déclarant de la TVA avaient désigné une plateforme de réception au 4 octobre 2026</span>
+  </div>
+  <div class="stat-card stat-card--highlight">
+    <span class="stat-value">20 millions</span>
+    <span class="stat-label">de factures électroniques échangées en un mois, pour 70 milliards d'euros</span>
   </div>
   <div class="stat-card">
     <span class="stat-value">0 ressaisie</span>
-    <span class="stat-label">une facture électronique structurée est lue et intégrée automatiquement par votre logiciel</span>
-  </div>
-  <div class="stat-card">
-    <span class="stat-value">TVA</span>
-    <span class="stat-label">déclarations simplifiées à terme grâce au e-reporting automatique</span>
+    <span class="stat-label">une facture structurée s'intègre directement dans votre comptabilité</span>
   </div>
 </div>
 
-## Les deux dates qui concernent votre PME <a id="section-2"></a>
+Les deux premiers chiffres proviennent du premier comité de suivi de la réforme, réuni par le ministère de l'Action et des Comptes publics le 8 octobre 2026.
 
-### <span class="tag tag-problem">La confusion fréquente</span>
+## Quelles dates s'appliquent à votre PME ? <a id="section-2"></a>
 
-Beaucoup de dirigeants pensent avoir jusqu'en 2027 pour s'occuper du sujet. C'est une erreur de lecture qui peut coûter cher. La réforme se déroule en **deux temps** distincts, et la première échéance — la réception — arrive dès septembre 2026. Ignorer cette première date, c'est risquer de ne pas pouvoir recevoir les factures de ses propres fournisseurs.
+**En résumé : deux dates. Depuis le 1er septembre 2026, votre PME doit pouvoir recevoir des factures électroniques. À partir du 1er septembre 2027, elle doit en émettre et transmettre ses données d'e-reporting.**
 
-### <span class="tag tag-solution">Le calendrier clair</span>
+Beaucoup de dirigeants ont retenu « 2027 » et pensent n'avoir rien à faire d'ici là. C'est inexact : l'obligation de réception est en vigueur, parce que les grandes entreprises et les ETI émettent déjà toutes leurs factures au format électronique.
 
-- **1er septembre 2026 — Réception obligatoire pour TOUTES les entreprises.** Quelle que soit sa taille, votre PME doit être en capacité de recevoir des factures électroniques au format légal. Pourquoi si tôt ? Parce que vos clients et fournisseurs grands comptes et ETI seront, eux, obligés d'**émettre** électroniquement dès cette date.
-- **1er septembre 2026 — Émission pour les grandes entreprises et ETI.** Elles ouvrent le bal côté émission.
-- **1er septembre 2027 — Émission obligatoire pour les PME, TPE et micro-entreprises.** C'est votre échéance pour émettre, mais préparer l'émission en même temps que la réception fait gagner du temps et évite une double bascule.
+<div class="table-wrap">
 
-> À noter : ce calendrier a déjà été ajusté plusieurs fois par les pouvoirs publics. Le principe des deux temps (réception d'abord, émission ensuite selon la taille) reste la base. Vérifiez la dernière version officielle sur [impots.gouv.fr — Je passe à la facturation électronique](https://www.impots.gouv.fr/professionnel/je-passe-la-facturation-electronique) avant toute décision structurante.
+| Obligation | Grandes entreprises et ETI | PME, TPE et micro-entreprises |
+|---|---|---|
+| Recevoir des factures électroniques | 1er septembre 2026 | 1er septembre 2026 |
+| Émettre des factures électroniques | 1er septembre 2026 | 1er septembre 2027 |
+| Transmettre les données (e-reporting) | 1er septembre 2026 | 1er septembre 2027 |
+| Ajouter les 4 nouvelles mentions | 1er septembre 2026 | 1er septembre 2027 |
 
-### <span class="tag tag-result">Résultat concret</span>
+</div>
 
-<div class="stats-row">
-  <div class="stat-card">
-    <span class="stat-value">1er sept. 2026</span>
-    <span class="stat-label">date à laquelle votre PME doit pouvoir recevoir des factures électroniques</span>
+<div class="timeline">
+  <div class="timeline-step">
+    <div class="timeline-marker">10/24</div>
+    <div class="timeline-content"><h4>Octobre 2024 : fin du portail public gratuit</h4><p>L'État renonce à proposer un service public d'émission et de réception. Le passage par une plateforme privée devient la règle.</p></div>
   </div>
-  <div class="stat-card">
-    <span class="stat-value">1er sept. 2027</span>
-    <span class="stat-label">date à laquelle les PME, TPE et micro doivent émettre électroniquement</span>
+  <div class="timeline-step">
+    <div class="timeline-marker">02/26</div>
+    <div class="timeline-content"><h4>19 février 2026 : amendes relevées</h4><p>La loi de finances pour 2026 (article 123) porte l'amende de 15 à 50 € par facture et crée une sanction pour l'absence de plateforme de réception.</p></div>
   </div>
-  <div class="stat-card">
-    <span class="stat-value">2 étapes</span>
-    <span class="stat-label">recevoir d'abord, émettre ensuite : ne traitez pas les deux comme une seule échéance</span>
+  <div class="timeline-step">
+    <div class="timeline-marker">09/26</div>
+    <div class="timeline-content"><h4>1er septembre 2026 : réception pour tous</h4><p>Toutes les entreprises doivent pouvoir recevoir. Les grandes entreprises et les ETI doivent émettre. Déjà en vigueur.</p></div>
+  </div>
+  <div class="timeline-step">
+    <div class="timeline-marker">12/26</div>
+    <div class="timeline-content"><h4>31 décembre 2026 : fin de la tolérance annoncée</h4><p>Le ministre des Comptes publics s'est engagé à ce qu'aucune sanction ne soit appliquée en 2026. Cet engagement ne figure pas dans la loi.</p></div>
+  </div>
+  <div class="timeline-step">
+    <div class="timeline-marker">09/27</div>
+    <div class="timeline-content"><h4>1er septembre 2027 : émission pour les PME</h4><p>PME, TPE et micro-entreprises émettent toutes leurs factures entre professionnels au format électronique et commencent l'e-reporting.</p></div>
   </div>
 </div>
 
-## Plateforme agréée (PDP), Factur-X : le vocabulaire à connaître <a id="section-3"></a>
+## La réforme est-elle reportée pour les PME ? <a id="section-3"></a>
+
+**En résumé : non. À la mi-novembre 2026, aucun report ni aucune suspension n'est en vigueur. Le moratoire voté par les députés le 3 novembre 2026 est tombé le 4 novembre.**
+
+Si vous avez lu que la facture électronique était suspendue pour les petites entreprises, l'information a été vraie pendant vingt-quatre heures.
+
+- **3 novembre 2026.** En première lecture du projet de loi de finances pour 2027, l'Assemblée nationale adopte par 101 voix contre 74 l'amendement n° I-3426. Il exempte de la facture électronique et de l'e-reporting les PME, les micro-entreprises et les exploitants agricoles.
+- **4 novembre 2026.** L'Assemblée rejette la première partie du budget. Tous les amendements adoptés tombent avec elle, moratoire compris.
+- **La suite.** Le Sénat examine le texte initial du Gouvernement, qui ne contient pas cette mesure. Un amendement comparable peut y être redéposé : le sujet n'est donc pas clos tant que la loi de finances pour 2027 n'est pas adoptée.
+
+> Notre conseil : ne suspendez rien. L'obligation de réception s'applique aujourd'hui, et une plateforme désignée ne vous coûte rien de plus si la loi change. Vérifiez la situation à jour sur [impots.gouv.fr](https://www.impots.gouv.fr/professionnel/je-passe-la-facturation-electronique) avant toute décision d'investissement.
+
+## Plateforme agréée, Factur-X, e-reporting : que veulent dire ces termes ? <a id="section-4"></a>
+
+**En résumé : cinq termes suffisent pour décider. La plateforme agréée transporte vos factures, Factur-X est le format le plus simple pour une PME, et l'e-reporting couvre les ventes qui ne passent pas par une facture électronique.**
 
 ### <span class="tag tag-problem">Le jargon qui bloque</span>
 
-PDP, PPF, e-invoicing, e-reporting, Factur-X, UBL… Le vocabulaire de la réforme décourage de nombreux dirigeants, qui repoussent le sujet faute de le comprendre. Or, trois ou quatre notions suffisent pour prendre les bonnes décisions.
+PA, PDP, PPF, e-invoicing, e-reporting, UBL : le vocabulaire de la réforme pousse beaucoup de dirigeants à remettre le sujet à plus tard. Il a de plus changé en cours de route, puisque les « PDP » sont devenues les « plateformes agréées » en 2025.
 
-### <span class="tag tag-solution">Le glossaire essentiel</span>
+### <span class="tag tag-solution">Le glossaire utile</span>
 
-- **PDP — Plateforme de Dématérialisation Partenaire.** Une plateforme privée, immatriculée par l'administration fiscale, autorisée à émettre, recevoir et transmettre vos factures électroniques. C'est le canal principal de la réforme. Votre logiciel de gestion peut en intégrer une directement. La [liste officielle des plateformes agréées](https://www.impots.gouv.fr/liste-des-plateformes-de-dematerialisation-partenaires-pdp-immatriculees-sous-reserve) est publiée par la DGFiP.
-- **PPF — Portail Public de Facturation.** Le service public socle, opéré par l'État, qui fournit notamment un annuaire des entreprises pour router les factures. Il offre un service de base, mais les fonctionnalités avancées passent par les PDP.
-- **Factur-X.** Le format le plus accessible aux PME : un fichier hybride qui combine un **PDF lisible à l'œil** et des **données structurées (XML) intégrées**, lisibles par les logiciels. Vous voyez une facture normale ; votre outil, lui, lit les données automatiquement.
-- **UBL et CII.** Deux autres formats structurés autorisés, davantage utilisés par les grandes entreprises et les éditeurs.
+<div class="table-wrap">
+
+| Terme | Ce que c'est | Ce que cela change pour vous |
+|---|---|---|
+| **Plateforme agréée (PA)**, ex-PDP | Opérateur privé immatriculé par l'administration fiscale pour émettre, recevoir et transmettre les factures | Vous devez en désigner une. Elle est souvent intégrée à votre logiciel de facturation |
+| **Portail public de facturation (PPF)** | Service de l'État qui tient l'annuaire des entreprises et collecte les données | Vous ne l'utilisez pas directement : il n'émet ni ne reçoit de factures |
+| **Factur-X** | Format hybride : un PDF lisible à l'œil, avec les données structurées à l'intérieur | Vous voyez une facture normale, votre logiciel lit les données |
+| **UBL et CII** | Les deux autres formats structurés admis | Surtout utilisés par les grandes entreprises et les éditeurs |
+| **E-reporting** | Transmission à l'administration des données de ventes aux particuliers, d'opérations internationales et de paiement | Obligatoire pour une PME à partir du 1er septembre 2027, via la plateforme |
+
+</div>
+
+La [liste officielle des plateformes agréées](https://www.impots.gouv.fr/liste-des-plateformes-de-dematerialisation-partenaires-pdp-immatriculees-sous-reserve) est publiée et mise à jour par la DGFiP. Elle compte plus d'une centaine d'opérateurs, parmi lesquels des éditeurs que les PME utilisent déjà.
 
 ### <span class="tag tag-result">Résultat concret</span>
 
 <div class="stats-row">
   <div class="stat-card">
     <span class="stat-value">3 formats</span>
-    <span class="stat-label">légaux acceptés : Factur-X, UBL et CII — Factur-X étant le plus simple pour les PME</span>
+    <span class="stat-label">admis : Factur-X, UBL et CII</span>
   </div>
-  <div class="stat-card">
-    <span class="stat-value">1 PDP</span>
-    <span class="stat-label">suffit, souvent déjà intégrée à votre logiciel de gestion</span>
+  <div class="stat-card stat-card--highlight">
+    <span class="stat-value">1 plateforme</span>
+    <span class="stat-label">agréée suffit pour recevoir, émettre et déclarer</span>
   </div>
   <div class="stat-card">
     <span class="stat-value">SIREN</span>
-    <span class="stat-label">l'identifiant clé pour router une facture vers le bon destinataire</span>
+    <span class="stat-label">l'identifiant qui sert à acheminer la facture vers le bon destinataire</span>
   </div>
 </div>
 
-## Quelles sanctions en cas de non-conformité ? <a id="section-4"></a>
+## Que risque une PME qui n'est pas en règle ? <a id="section-5"></a>
 
-### <span class="tag tag-problem">Le risque réel</span>
+**En résumé : 50 € par facture non émise au format électronique et 500 € par transmission d'e-reporting manquante, avec un plafond de 15 000 € par an pour chacune. L'absence de plateforme de réception coûte 500 €, puis 1 000 € par trimestre, après mise en demeure.**
 
-Au-delà de l'amende, le vrai risque est opérationnel : une entreprise qui ne peut pas recevoir de factures électroniques se retrouve coupée de fournisseurs qui, eux, n'émettront plus qu'au format légal. Les paiements se bloquent, les relations se tendent. La sanction financière vient en plus.
+Ces montants sont ceux de la loi de finances pour 2026 (loi n° 2026-103 du 19 février 2026, article 123). Les anciens barèmes de 15 € par facture et 250 € par transmission, encore cités dans de nombreux articles, ne sont plus applicables.
 
-### <span class="tag tag-solution">Les sanctions prévues</span>
+<div class="table-wrap">
 
-La réforme prévoit des amendes spécifiques, encadrées par des plafonds annuels :
+| Manquement | Amende | Plafond | Concerne une PME à partir du |
+|---|---|---|---|
+| Aucune plateforme agréée désignée pour la réception | 500 € après une mise en demeure de 3 mois, puis 1 000 € par trimestre | Renouvelable jusqu'à régularisation | 1er septembre 2026 |
+| Facture non émise au format électronique | 50 € par facture | 15 000 € par année civile | 1er septembre 2027 |
+| Transmission d'e-reporting manquante | 500 € par transmission | 15 000 € par année civile | 1er septembre 2027 |
 
-- **15 € par facture** non émise au format électronique requis, dans la limite de **15 000 € par an**.
-- **250 € par transmission manquante** au titre du e-reporting (données transmises à l'administration), dans la limite de **15 000 € par an**.
-- Des sanctions liées à l'absence de recours à une plateforme agréée peuvent également s'appliquer.
+</div>
 
-> Les montants exacts et leurs modalités d'application peuvent évoluer d'ici l'entrée en vigueur. Considérez-les comme un ordre de grandeur et confirmez sur les sources officielles ([page dédiée de la DGFiP sur les plateformes agréées](https://www.impots.gouv.fr/facturation-electronique-et-plateformes-agreees)). L'enjeu principal reste d'éviter le blocage opérationnel.
+Deux garde-fous limitent le risque pour une entreprise de bonne foi.
 
-### <span class="tag tag-result">Résultat concret</span>
+- **La tolérance de 2026.** Le ministre de l'Action et des Comptes publics a confirmé, lors du comité de suivi du 8 octobre 2026, qu'aucune sanction ne serait appliquée en 2026. C'est un engagement politique, non une disposition légale, et il s'arrête au 31 décembre.
+- **Le droit à l'erreur.** Les amendes d'émission et d'e-reporting ne s'appliquent pas à une première infraction, si elle est réparée spontanément ou dans les 30 jours suivant une première demande de l'administration, et s'il n'y en a pas eu d'autre dans l'année en cours ni les trois années précédentes. Ce droit ne couvre pas l'amende pour absence de plateforme de réception.
+
+Au-delà de l'amende, le risque le plus concret est opérationnel. Un fournisseur qui n'émet plus qu'au format électronique ne peut pas vous adresser sa facture si vous n'avez pas de plateforme : la livraison ou le paiement se bloque, et vous perdez la pièce qui justifie votre déduction de TVA.
 
 <div class="stats-row">
   <div class="stat-card">
-    <span class="stat-value">15 €</span>
-    <span class="stat-label">d'amende par facture non conforme au format électronique requis</span>
+    <span class="stat-value">50 €</span>
+    <span class="stat-label">par facture non électronique (15 € avant la loi de finances pour 2026)</span>
   </div>
-  <div class="stat-card">
+  <div class="stat-card stat-card--highlight">
     <span class="stat-value">15 000 €</span>
-    <span class="stat-label">plafond annuel des amendes liées à la facturation électronique</span>
+    <span class="stat-label">de plafond annuel, soit 300 factures non conformes</span>
   </div>
   <div class="stat-card">
-    <span class="stat-value">Blocage</span>
-    <span class="stat-label">le vrai risque : ne plus pouvoir échanger de factures avec ses partenaires</span>
+    <span class="stat-value">30 jours</span>
+    <span class="stat-label">pour corriger une première infraction sans amende</span>
   </div>
 </div>
 
-## Quels outils choisir pour être conforme sans coder ? <a id="section-5"></a>
+## Quelle solution choisir, et à quel prix ? <a id="section-6"></a>
+
+**En résumé : commencez par votre logiciel actuel. S'il est plateforme agréée ou en intègre une, la conformité est le plus souvent incluse dans l'abonnement. La loi impose une plateforme agréée, pas l'achat d'un nouveau logiciel.**
 
 ### <span class="tag tag-problem">Le problème actuel</span>
 
-Le marché s'est rempli de solutions, et il est difficile de distinguer ce qui est réellement nécessaire pour une petite structure. Inutile de surinvestir : la plupart des PME peuvent se mettre en conformité en s'appuyant sur un logiciel de facturation moderne déjà connecté à une plateforme agréée.
+Le marché s'est rempli d'offres, et beaucoup de petites structures craignent de devoir changer d'outil ou payer un abonnement de plus. Ce n'est généralement pas nécessaire.
 
 ### <span class="tag tag-solution">La solution automatisée</span>
 
-Voici les briques utiles, avec des prix officiels vérifiés au moment de la rédaction (à reconfirmer sur les sites éditeurs).
+<div class="table-wrap">
 
-- **Un logiciel de facturation conforme** — Pennylane, Sage, EBP, Cegid ou Qonto gèrent les formats légaux et la connexion à une PDP. Exemple : **Pennylane à partir de 7 €/mois HT** ([tarifs officiels](https://www.pennylane.com/fr/tarifs), offre indépendants). Vérifiez la mention explicite « conforme à la réforme de la facturation électronique ».
-- **Le Portail Public de Facturation (PPF)** — Service socle de l'État qui fournit un **service de base gratuit** pour recevoir et émettre. Suffisant pour des volumes faibles, à compléter par une PDP pour plus de fonctionnalités.
-- **Une plateforme de dématérialisation partenaire (PDP)** — Souvent déjà intégrée à votre logiciel. Elle prend en charge la transmission au format légal, l'archivage et le e-reporting.
-- **Un outil d'automatisation (Make ou Zapier)** — Pour relier votre facturation à votre CRM, votre boutique en ligne ou votre comptabilité, et générer les factures automatiquement. **Make à partir de 9 €/mois.** Notre comparatif [Make vs Zapier 2026](/articles/make-vs-zapier/) vous aide à trancher.
+| Votre situation | Ce qu'il faut faire | Ordre de prix |
+|---|---|---|
+| Vous utilisez déjà un logiciel de facturation ou de comptabilité | Vérifier qu'il figure sur la liste des plateformes agréées, ou qu'il est raccordé à l'une d'elles, puis activer la réception | Souvent inclus dans l'abonnement |
+| Vous facturez sur Word, Excel ou un outil non raccordé | Choisir une plateforme agréée qui fait aussi logiciel de facturation | 0 € pour les petits volumes chez plusieurs plateformes, puis environ 7 à 15 € HT par mois |
+| Vos factures partent d'un CRM, d'une boutique en ligne ou d'un outil métier | Relier cet outil à la plateforme avec Make ou Zapier | Make : environ 9 $ par mois en facturation annuelle |
+
+</div>
+
+Quelques repères vérifiés en novembre 2026, à reconfirmer sur les sites des éditeurs.
+
+- **Pennylane**, plateforme agréée depuis décembre 2025, inclut la facturation électronique dans toutes ses offres, à partir de 7 € HT par mois pour un indépendant ([tarifs officiels](https://www.pennylane.com/fr/tarifs)).
+- **Sage, Cegid, Qonto, Indy, Dougs, Sellsy ou Odoo** figurent aussi parmi les plateformes agréées. Si vous utilisez un autre éditeur, cherchez son nom dans la liste de la DGFiP plutôt que de vous fier à une mention commerciale.
+- **Make ou Zapier** ne remplacent pas la plateforme agréée : ils l'alimentent. Notre comparatif [Make vs Zapier 2026](/articles/make-vs-zapier/) aide à choisir.
+
+Trois critères suffisent pour trancher entre deux plateformes : elle est bien « immatriculée » sur la liste officielle, elle se connecte à votre comptabilité ou à celle de votre expert-comptable, et son prix reste lisible quand votre volume de factures augmente.
 
 ### <span class="tag tag-result">Résultat concret</span>
 
 <div class="stats-row">
   <div class="stat-card">
-    <span class="stat-value">0 €</span>
-    <span class="stat-label">possible pour démarrer la réception via le service de base du Portail Public de Facturation</span>
+    <span class="stat-value">0 logiciel</span>
+    <span class="stat-label">imposé par la loi : seule la plateforme agréée est obligatoire</span>
+  </div>
+  <div class="stat-card stat-card--highlight">
+    <span class="stat-value">Dès 7 € HT</span>
+    <span class="stat-label">par mois pour une offre payante avec facturation électronique incluse</span>
   </div>
   <div class="stat-card">
-    <span class="stat-value">À partir de 7 €</span>
-    <span class="stat-label">par mois pour un logiciel de facturation conforme comme Pennylane (offre indépendants)</span>
-  </div>
-  <div class="stat-card">
-    <span class="stat-value">0 ligne</span>
-    <span class="stat-label">de code : la conformité passe par des outils prêts à l'emploi, pas par du développement</span>
+    <span class="stat-value">~ 2 h</span>
+    <span class="stat-label">pour désigner une plateforme et tester la réception (estimation YanaLabs)</span>
   </div>
 </div>
 
-## Par où commencer ? <a id="section-6"></a>
+## Par où commencer ? Le plan en 4 étapes <a id="section-7"></a>
 
 <div class="steps-grid">
   <div class="step-card reveal">
     <div class="step-number">1</div>
-    <div class="step-body"><h4>Faire l'inventaire de vos outils actuels</h4><p>Listez où vous créez vos factures aujourd'hui (tableur, logiciel, banque). Demandez à chaque éditeur s'il sera conforme à la réforme et s'il intègre une plateforme agréée. C'est l'étape la plus rapide et la plus rassurante.</p></div>
+    <div class="step-body"><h4>Désigner sa plateforme · 30 min</h4><p>Cherchez votre logiciel dans la liste de la DGFiP. S'il y figure ou s'il est raccordé à une plateforme agréée, activez la réception. Sinon, choisissez-en une. C'est la seule étape déjà obligatoire.</p></div>
   </div>
   <div class="step-card reveal">
     <div class="step-number">2</div>
-    <div class="step-body"><h4>Choisir sa plateforme avant l'été 2026</h4><p>Optez pour une PDP, directement ou via votre logiciel. Ne pas attendre la rentrée : les éditeurs et plateformes seront sollicités par toutes les entreprises en même temps à l'approche de l'échéance.</p></div>
+    <div class="step-body"><h4>Tester la réception · 30 min</h4><p>Demandez une facture électronique à un fournisseur déjà équipé, et vérifiez qu'elle arrive sur la plateforme puis dans votre comptabilité.</p></div>
   </div>
   <div class="step-card reveal">
     <div class="step-number">3</div>
-    <div class="step-body"><h4>Collecter les SIREN de vos clients pros</h4><p>Le numéro SIREN devient la clé d'acheminement des factures. Profitez-en pour nettoyer et compléter votre fichier clients : un investissement minime qui fluidifie tout le reste.</p></div>
+    <div class="step-body"><h4>Compléter le fichier clients · 1 h</h4><p>Récupérez le SIREN de chaque client professionnel et l'adresse de livraison si elle diffère. Sans SIREN, la facture ne peut pas être acheminée.</p></div>
   </div>
   <div class="step-card reveal">
     <div class="step-number">4</div>
-    <div class="step-body"><h4>Tester la réception puis automatiser</h4><p>Faites un test de réception avant le 1er septembre 2026. Une fois le flux validé, connectez votre facturation à votre CRM ou e-commerce via Make pour générer les factures automatiquement.</p></div>
+    <div class="step-body"><h4>Émettre avant l'échéance</h4><p>Passez vos factures en Factur-X dès le premier semestre 2027, puis reliez devis, facturation et relances pour ne plus rien ressaisir.</p></div>
   </div>
 </div>
 
-C'est aussi le bon moment pour automatiser l'aval de la facturation : notre service de [génération automatisée de documents](/services/generation-documents/) et la mise en place de [relances clients automatiques](/articles/automatiser-ses-relances-clients/) complètent naturellement la mise en conformité. Et si votre outil de facturation embarque des fonctions d'IA, la même logique de mise en conformité vaut pour [l'AI Act appliqué aux PME](/articles/ai-act-pme/), pleinement applicable depuis le 2 août 2026.
+Les durées indiquées sont des estimations YanaLabs pour une structure de moins de 20 salariés.
 
-Chez YanaLabs, nous proposons un audit de 30 minutes offert pour vérifier si vos outils actuels seront conformes à la réforme — et vous donner une feuille de route claire, sans jargon, adaptée à votre PME en Île-de-France comme partout en France.
+Une fois la facture devenue une donnée structurée, tout ce qui l'entoure s'automatise plus facilement : un [devis accepté qui devient une facture](/articles/automatiser-devis/), des [relances clients automatiques](/articles/automatiser-ses-relances-clients/) déclenchées par le statut de paiement, ou un suivi de chantier pour les [entreprises du bâtiment](/articles/automatisation-btp/). C'est l'objet de notre service d'[automatisation des workflows et processus](/services/automatisation-workflows-processus/) et de la [génération automatisée de documents](/services/generation-documents/). Et si votre outil de facturation embarque des fonctions d'IA, la même logique de mise en règle vaut pour [l'AI Act appliqué aux PME](/articles/ai-act-pme/), dont les obligations de transparence s'appliquent depuis le 2 août 2026.
+
+Chez YanaLabs, nous proposons un audit offert de 30 minutes pour vérifier que vos outils sont prêts pour la facture électronique et repérer les ressaisies à supprimer, que vous poursuiviez avec nous ou non.
+
+**Sources officielles**
+
+- [Je passe à la facturation électronique](https://www.impots.gouv.fr/professionnel/je-passe-la-facturation-electronique) (impots.gouv.fr)
+- [Facturation électronique et plateformes agréées](https://www.impots.gouv.fr/facturation-electronique-et-plateformes-agreees) (impots.gouv.fr)
+- [Liste des plateformes agréées immatriculées](https://www.impots.gouv.fr/liste-des-plateformes-de-dematerialisation-partenaires-pdp-immatriculees-sous-reserve) (DGFiP)
+- [Tout savoir sur la facturation électronique pour les entreprises](https://www.economie.gouv.fr/tout-savoir-sur-la-facturation-electronique-pour-les-entreprises) (ministère de l'Économie)
+- [Facturation électronique : les sanctions évoluent](https://entreprendre.service-public.gouv.fr/actualites/A18802) (Entreprendre Service Public, 20 février 2026)
+
+*Article vérifié le 14 novembre 2026. Il a une vocation informative et ne constitue pas un conseil fiscal ou juridique. Le calendrier peut encore évoluer avec la loi de finances pour 2027 : faites valider votre situation par votre expert-comptable.*
 
 ## Questions fréquentes <a id="faq"></a>
 
 <div class="faq-list">
   <div class="accordion-item">
-    <button class="accordion-trigger" data-acc>Ma PME doit-elle déjà émettre des factures électroniques en 2026 ?<span class="accordion-arrow">▾</span></button>
-    <div class="accordion-body"><p>Non. Pour les PME, TPE et micro-entreprises, l'obligation d'émettre s'applique au 1er septembre 2027. En revanche, vous devez être capable de <strong>recevoir</strong> des factures électroniques dès le 1er septembre 2026, car vos clients grands comptes et ETI seront tenus d'en émettre à cette date.</p></div>
+    <button class="accordion-trigger" data-acc>Ma PME doit-elle déjà émettre des factures électroniques ?<span class="accordion-arrow">▾</span></button>
+    <div class="accordion-body"><p>Non. Pour les PME, TPE et micro-entreprises, l'obligation d'émettre des factures électroniques commence le 1er septembre 2027. En revanche, depuis le 1er septembre 2026, votre entreprise doit pouvoir en <strong>recevoir</strong>, ce qui suppose d'avoir désigné une plateforme agréée.</p></div>
   </div>
   <div class="accordion-item">
-    <button class="accordion-trigger" data-acc>Qu'est-ce qu'une plateforme de dématérialisation partenaire (PDP) ?<span class="accordion-arrow">▾</span></button>
-    <div class="accordion-body"><p>C'est une plateforme privée immatriculée par l'administration fiscale, autorisée à émettre, recevoir et transmettre les factures électroniques au format légal. Votre logiciel de gestion peut en intégrer une, ou vous pouvez en choisir une directement.</p></div>
+    <button class="accordion-trigger" data-acc>La facture électronique est-elle reportée ou suspendue pour les PME ?<span class="accordion-arrow">▾</span></button>
+    <div class="accordion-body"><p>Non. L'Assemblée nationale a adopté le 3 novembre 2026 un amendement (n° I-3426) qui exemptait les PME, les micro-entreprises et les agriculteurs, mais il est tombé le 4 novembre avec le rejet de la première partie du projet de loi de finances pour 2027. À la mi-novembre 2026, le calendrier reste celui de la loi : réception depuis le 1er septembre 2026, émission pour les PME au 1er septembre 2027.</p></div>
   </div>
   <div class="accordion-item">
-    <button class="accordion-trigger" data-acc>Le PDF que j'envoie aujourd'hui par email sera-t-il encore valable ?<span class="accordion-arrow">▾</span></button>
-    <div class="accordion-body"><p>Un simple PDF envoyé par email ne sera plus considéré comme une facture électronique conforme entre entreprises assujetties à la TVA. La facture devra être émise dans un format structuré (Factur-X, UBL ou CII) et transiter par une plateforme agréée.</p></div>
+    <button class="accordion-trigger" data-acc>Quelle est l'amende pour une facture non électronique ?<span class="accordion-arrow">▾</span></button>
+    <div class="accordion-body"><p>Depuis la loi de finances pour 2026, l'amende est de 50 € par facture non émise au format électronique, dans la limite de 15 000 € par année civile (15 € auparavant). Le défaut de transmission de données (e-reporting) coûte 500 € par transmission, avec le même plafond. L'absence de plateforme de réception est sanctionnée de 500 €, puis 1 000 € par trimestre, après une mise en demeure de trois mois restée sans effet.</p></div>
   </div>
   <div class="accordion-item">
-    <button class="accordion-trigger" data-acc>Quel est le risque si je ne suis pas prêt ?<span class="accordion-arrow">▾</span></button>
-    <div class="accordion-body"><p>La réforme prévoit une amende de 15 € par facture non émise au format électronique (plafonnée à 15 000 € par an) et de 250 € par transmission manquante au titre du e-reporting. Au-delà de l'amende, ne pas pouvoir recevoir de factures bloque concrètement vos relations fournisseurs.</p></div>
+    <button class="accordion-trigger" data-acc>Un PDF envoyé par email est-il encore une facture valable ?<span class="accordion-arrow">▾</span></button>
+    <div class="accordion-body"><p>Entre deux entreprises françaises assujetties à la TVA, un simple PDF envoyé par email n'est pas une facture électronique au sens de la réforme. La facture doit être dans un format structuré (Factur-X, UBL ou CII) et passer par une plateforme agréée. Pour une PME, cette exigence s'applique à ses propres factures à partir du 1er septembre 2027.</p></div>
+  </div>
+  <div class="accordion-item">
+    <button class="accordion-trigger" data-acc>Un micro-entrepreneur en franchise de TVA est-il concerné ?<span class="accordion-arrow">▾</span></button>
+    <div class="accordion-body"><p>Oui. La franchise en base de TVA ne dispense pas de la réforme : un micro-entrepreneur doit pouvoir recevoir des factures électroniques depuis le 1er septembre 2026 et devra en émettre à partir du 1er septembre 2027 pour ses clients professionnels.</p></div>
+  </div>
+  <div class="accordion-item">
+    <button class="accordion-trigger" data-acc>Existe-t-il une plateforme publique gratuite ?<span class="accordion-arrow">▾</span></button>
+    <div class="accordion-body"><p>Non. L'État a renoncé en octobre 2024 à proposer un service public gratuit d'émission et de réception. Le portail public de facturation se limite à l'annuaire des entreprises et à la collecte des données pour l'administration. Il faut donc passer par une plateforme agréée privée, dont plusieurs proposent une offre gratuite pour les petits volumes.</p></div>
   </div>
   <div class="accordion-item">
     <button class="accordion-trigger" data-acc>Combien coûte la mise en conformité pour une petite entreprise ?<span class="accordion-arrow">▾</span></button>
-    <div class="accordion-body"><p>Si vous utilisez déjà un logiciel de facturation moderne, la conformité est souvent incluse ou disponible via une mise à jour. Des solutions comme Pennylane démarrent à partir de 7 €/mois HT. Le Portail Public de Facturation fournit par ailleurs un service de base gratuit pour la réception et l'émission.</p></div>
+    <div class="accordion-body"><p>Souvent très peu. Si votre logiciel de facturation est une plateforme agréée ou en intègre une, la conformité est en général incluse dans l'abonnement. Plusieurs plateformes ont une offre gratuite pour les micro-entreprises, et les premières offres payantes démarrent autour de 7 à 15 € HT par mois. Le vrai coût est le temps de paramétrage : comptez environ deux heures pour une TPE.</p></div>
+  </div>
+  <div class="accordion-item">
+    <button class="accordion-trigger" data-acc>Qui peut accompagner une PME d'Île-de-France sur la facture électronique ?<span class="accordion-arrow">▾</span></button>
+    <div class="accordion-body"><p>Votre expert-comptable est le premier interlocuteur, car il utilise souvent déjà une plateforme agréée. L'administration propose un numéro national d'assistance aux professionnels, le 0 806 807 807. YanaLabs, basée en Île-de-France, intervient ensuite sur l'automatisation : relier la facturation aux devis, au CRM et aux relances pour supprimer les ressaisies.</p></div>
   </div>
 </div>
