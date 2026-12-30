@@ -31,6 +31,22 @@ let fullContent = [headerFull];
 let summaryLines = [headerSummary];
 let count = 0;
 
+// Ajouté par Claude le 20261230 — la page À propos (autrice) figure aussi dans llms.txt et llms-full.txt
+const aboutFile = path.join(distDir, 'a-propos', 'index.html');
+if (fs.existsSync(aboutFile)) {
+    const raw = fs.readFileSync(aboutFile, 'utf8');
+    const descMatch = raw.match(/<meta name="description" content="(.*?)"\s*\/?>/);
+    const desc = decodeEntities(descMatch ? descMatch[1] : "");
+    const url = "https://yanalabs.fr/a-propos/";
+    const textContent = decodeEntities(raw
+        .replace(/<(script|style).*?>.*?<\/\1>/gs, '')
+        .replace(/<[^>]+>/g, ' ')
+        .replace(/\s+/g, ' ').trim());
+    summaryLines.push(`## À propos\n\n- [Yana Palyvoda, fondatrice de YanaLabs](${url}) : ${desc}\n`);
+    fullContent.push(`# À propos - Yana Palyvoda, fondatrice de YanaLabs\nURL: ${url}\n\n${textContent}\n\n---`);
+    console.log('✅ [À PROPOS]');
+}
+
 // Ajouté par Claude le 20261113 — les pages de service figurent aussi dans llms.txt et llms-full.txt
 const servicesDir = path.join(distDir, 'services');
 const serviceFiles = getAllHtmlFiles(servicesDir).filter(f => path.dirname(f) !== servicesDir).sort();
