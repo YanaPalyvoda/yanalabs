@@ -3,7 +3,7 @@ layout: article.njk
 title: "Automatisation BTP : devis auto et 5h gagnées/semaine"
 templateEngineOverride: md
 date: 2026-03-25
-updated: 2026-12-29
+updated: 2026-12-30
 description: "Artisans et PME du BTP : générez vos devis automatiquement avec Make et Airtable. Relances impayés incluses. Exemple de calcul : 5h gagnées par semaine."
 tags: ["articles", "automatisation", "BTP", "devis", "no-code"]
 categorie: "BTP"

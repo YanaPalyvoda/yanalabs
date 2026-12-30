@@ -4,7 +4,7 @@ title: "Qu'est-ce que le no-code ? Le guide simple pour les chefs d'entreprise n
 templateEngineOverride: md
 description: "Découvrez le no-code pour les dirigeants et comment gagner du temps sans une ligne de code. Guide simple pour les chefs d'entreprise en Île-de-France."
 date: 2026-06-07
-updated: 2026-12-29
+updated: 2026-12-30
 tags: ["articles", "no-code", "automatisation", "gain temps", "PME", ]
 categorie: "Automatisation"
 temps_lecture: 6

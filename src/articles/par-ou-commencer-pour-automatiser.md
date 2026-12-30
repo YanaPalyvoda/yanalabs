@@ -4,7 +4,7 @@ title: "Automatiser son entreprise : par où commencer sans coder ?"
 templateEngineOverride: md
 description: "Guide pratique pour automatiser votre TPE/PME sans coder. Outils no-code, premiers pas concrets et exemple de calcul. Sans jargon technique."
 date: 2026-04-28
-updated: 2026-12-29
+updated: 2026-12-30
 tags: ["articles", "transformation digitale PME", "digitalisation TPE", "automatiser sans coder", "gain temps", ]
 categorie: "Gain Temps"
 temps_lecture: 8

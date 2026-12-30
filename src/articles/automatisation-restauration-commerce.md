@@ -4,7 +4,7 @@ title: "Automatiser sa restauration ou son commerce : réservations, avis et sto
 templateEngineOverride: md
 description: "Restaurants et commerces de proximité : automatisez vos réservations, la collecte d'avis Google, les rappels anti no-show et le suivi des stocks. Outils et prix vérifiés, sans coder. Guide 2026."
 date: 2026-07-07
-updated: 2026-12-29
+updated: 2026-12-30
 tags: ["articles", "automatisation restaurant", "automatisation commerce de proximité", "réservation en ligne restaurant", "réduire no-show restaurant"]
 categorie: "Gain Temps"
 temps_lecture: 8

@@ -4,7 +4,7 @@ title: "Automatiser sa comptabilité en PME : moins de saisie, zéro retard fisc
 templateEngineOverride: md
 description: "Automatisez factures, rapprochement bancaire et TVA de votre PME avec Pennylane, Qonto et Make. Guide pratique, prix vérifiés en décembre 2026."
 date: 2026-06-24
-updated: 2026-12-29
+updated: 2026-12-30
 tags: ["articles", "automatiser comptabilité PME", "rapprochement bancaire automatique TPE", "saisie factures automatique PME"]
 categorie: "Gain Temps"
 temps_lecture: 7

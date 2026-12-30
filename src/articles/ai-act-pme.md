@@ -4,7 +4,7 @@ title: "AI Act et PME : ce qui s'applique depuis le 2 août 2026, et ce qui est 
 templateEngineOverride: md
 description: "AI Act et PME : transparence et formation s'appliquent déjà, le haut risque est reporté au 2 décembre 2027. Dates, sanctions et checklist en 4 heures."
 date: 2026-09-02
-updated: 2026-12-29
+updated: 2026-12-30
 tags: ["articles", "AI Act PME", "conformité IA entreprise", "obligations IA TPE", "formation IA obligatoire", "omnibus IA 2026", ]
 categorie: "Automatisation"
 temps_lecture: 10

@@ -4,7 +4,7 @@ title: "L’IA peut-elle remplacer un assistant administratif ?"
 templateEngineOverride: md
 description: "Découvrez comment l’IA peut gagner du temps sans une ligne de code et aider les équipes qui perdent du temps dans une PME, avec des chiffres concrets."
 date: 2026-05-04
-updated: 2026-12-29
+updated: 2026-12-30
 tags: ["articles", "IA assistant administratif PME", "automatisation no-code PME", "gagner du temps sans coder", "outils IA PME"]
 categorie: "Gain Temps"
 temps_lecture: 5

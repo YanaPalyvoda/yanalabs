@@ -4,7 +4,7 @@ title: "Notes de frais automatiques avec Softr, Make et l'IA (2026)"
 templateEngineOverride: md
 description: "Photo du ticket, lecture par IA, contrôle des plafonds URSSAF, fichier Excel envoyé au comptable : automatisez vos notes de frais avec Softr et Make."
 date: 2026-09-01
-updated: 2026-12-29
+updated: 2026-12-30
 tags: ["articles", "note de frais", "application note de frais", "logiciel note de frais", "automatisation Make", "IA lecture de justificatifs", ]
 categorie: "Automatisation"
 temps_lecture: 13

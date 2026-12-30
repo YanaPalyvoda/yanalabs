@@ -4,7 +4,7 @@ title: "Automatiser la gestion des emails avec l'IA en PME (2026)"
 templateEngineOverride: md
 description: "Tri automatique, brouillons de réponse par IA, actions dans vos outils : automatisez vos emails avec Gmail, Outlook et Make. Coûts, RGPD et gains réels."
 date: 2026-11-14
-updated: 2026-12-29
+updated: 2026-12-30
 tags: ["articles", "automatiser gestion emails", "tri automatique emails IA", "réponse automatique email IA", "automatisation emails Make", "IA emails RGPD", ]
 categorie: "Gain Temps"
 temps_lecture: 12

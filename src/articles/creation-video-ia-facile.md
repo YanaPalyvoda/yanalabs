@@ -4,7 +4,7 @@ title: "Création vidéo IA facile pour PME"
 templateEngineOverride: md
 description: "Créez vos vidéos avec l'IA : comparatif de 6 outils simples pour PME, prix vérifiés en décembre 2026, exemple de calcul et FAQ. Sans compétences techniques."
 date: 2026-06-10
-updated: 2026-12-29
+updated: 2026-12-30
 tags: ["articles", "Création vidéo IA facile", "Générateur de vidéo IA", "vidéo IA PME", "vidéo IA e-commerce", "outil montage vidéo IA", "voix off IA"]
 categorie: "Gain Temps"
 temps_lecture: 7

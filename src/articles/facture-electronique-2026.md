@@ -4,7 +4,7 @@ title: "Facture électronique PME : obligations, dates et sanctions 2026-2027"
 templateEngineOverride: md
 description: "Facture électronique : réception obligatoire depuis le 1er septembre 2026, émission au 1er septembre 2027 pour les PME. Dates, amendes et plan d'action."
 date: 2026-06-30
-updated: 2026-12-29
+updated: 2026-12-30
 tags: ["articles", "facture électronique 2026", "facturation électronique obligatoire PME", "plateforme agréée facturation électronique", "sanctions facture électronique", "Factur-X PME", ]
 categorie: "Automatisation"
 temps_lecture: 9

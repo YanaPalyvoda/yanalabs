@@ -4,7 +4,7 @@ title: "Google Sheets automatisé : fini les mises à jour manuelles"
 templateEngineOverride: md
 description: "Gagnez du temps avec l’automatisation de Google Sheets. Découvrez comment passer d’un tableau mis à jour manuellement à une solution sans une ligne de code."
 date: 2026-04-21
-updated: 2026-12-29
+updated: 2026-12-30
 tags: ["articles", "automatisation", "google sheets", "gains temps", "no-code", ]
 categorie: "Gain Temps"
 temps_lecture: 5

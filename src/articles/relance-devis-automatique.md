@@ -4,7 +4,7 @@ title: "Relance de devis automatique avec Make et l'IA : guide 2026"
 templateEngineOverride: md
 description: "Relancez vos devis automatiquement : scénario Make étape par étape, IA qui rédige et trie les réponses, modèles d'emails, coûts et règles CNIL 2026."
 date: 2026-06-16
-updated: 2026-12-29
+updated: 2026-12-30
 tags: ["articles", "relance devis automatique", "relancer un devis", "mail de relance devis", "automatisation Make", "IA relance commerciale", ]
 categorie: "Automatisation"
 temps_lecture: 13

@@ -4,7 +4,7 @@ title: "Répondre aux avis Google automatiquement : le guide 2026"
 templateEngineOverride: md
 description: "Automatiser les réponses aux avis Google avec l'IA en 2026 : ce qui est légal, ce que Google interdit, le scénario Make étape par étape et les chiffres clés."
 date: 2026-11-15
-updated: 2026-11-15
+updated: 2026-12-30
 tags: ["articles", "réponse automatique avis Google", "automatiser avis Google", "répondre aux avis Google IA", "avis Google TPE", "e-réputation PME", ]
 categorie: "Automatisation"
 temps_lecture: 12

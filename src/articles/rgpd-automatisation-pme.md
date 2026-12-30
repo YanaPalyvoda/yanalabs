@@ -4,7 +4,7 @@ title: "RGPD et automatisation : les règles pour TPE et PME (2026)"
 templateEngineOverride: md
 description: "RGPD et automatisation en TPE/PME : les 10 règles qui s'appliquent, les sanctions réelles de la CNIL et les outils compatibles (Make, n8n, Airtable, IA)."
 date: 2026-11-14
-updated: 2026-11-14
+updated: 2026-12-30
 tags: ["articles", "RGPD PME", "RGPD automatisation", "RGPD TPE", "outils conformes RGPD", "sanctions CNIL PME", ]
 categorie: "Automatisation"
 temps_lecture: 13

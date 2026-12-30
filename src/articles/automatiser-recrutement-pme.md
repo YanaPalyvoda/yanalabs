@@ -4,7 +4,7 @@ title: "Automatiser le recrutement en PME : CV, IA et règles 2026"
 templateEngineOverride: md
 description: "Automatiser le recrutement en PME sans sortir du cadre légal : tri des CV par IA, RGPD, Code du travail, AI Act, onboarding, outils et budget. Guide 2026."
 date: 2026-08-14
-updated: 2026-12-29
+updated: 2026-12-30
 tags: ["articles", "automatiser recrutement PME", "tri CV IA légal", "RGPD recrutement", "AI Act recrutement", "onboarding automatisé PME", ]
 categorie: "Gain Temps"
 temps_lecture: 11

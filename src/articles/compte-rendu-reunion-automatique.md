@@ -4,7 +4,7 @@ title: "Compte rendu de réunion automatique : de la visio au plan d'actions"
 templateEngineOverride: md
 description: "Automatisez vos comptes rendus de réunion avec l'IA : transcription, décisions, tâches assignées. Outils, prix et règles RGPD pour TPE/PME. Guide 2026."
 date: 2026-09-11
-updated: 2026-12-29
+updated: 2026-12-30
 tags: ["articles", "compte rendu de réunion automatique", "transcription réunion IA", "prise de notes automatique PME", "automatiser ses réunions", ]
 categorie: "Gain Temps"
 temps_lecture: 6

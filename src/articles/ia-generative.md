@@ -4,7 +4,7 @@ title: "IA générative : définition et usages pour les entreprises"
 templateEngineOverride: md
 description: "Découvrez ce qu’est l’IA générative, ses avantages et limites, et comment l’utiliser sans une ligne de code pour gagner du temps et booster votre activité."
 date: 2026-05-11
-updated: 2026-12-29
+updated: 2026-12-30
 tags: ["articles", "IA générative", "intelligence artificielle générative", "outils IA générative", "gain temps", ]
 categorie: "Automatisation"
 temps_lecture: 5

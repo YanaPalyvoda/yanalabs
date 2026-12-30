@@ -4,7 +4,7 @@ title: "Les signes que votre PME a besoin d'automatisation"
 templateEngineOverride: md
 description: "Identifiez rapidement les signes d'un besoin d'automatisation et découvrez des mesures simples sans une ligne de code pour gagner du temps."
 date: 2026-05-04
-updated: 2026-12-29
+updated: 2026-12-30
 tags: ["articles", "signes besoin automatisation PME", "automatisation sans coder", "gagner du temps PME", "outils no-code PME"]
 categorie: "Gain Temps"
 temps_lecture: 5
