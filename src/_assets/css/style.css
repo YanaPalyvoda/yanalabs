@@ -1749,9 +1749,8 @@ footer {
   .section-header h2 { font-size: 36px; }
   .hero-cta .btn-gradient {
     white-space: normal;
-    width: 100%;
-    max-width: 340px;
-    padding: 14px 20px;
+    max-width: 100%;
+    padding: 14px 24px;
   }
   .newsletter-input-row {
     flex-direction: column;

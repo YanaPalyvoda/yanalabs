@@ -70,6 +70,8 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "src/images": "images" });
   eleventyConfig.addPassthroughCopy({ "src/videos": "videos" });
   eleventyConfig.addPassthroughCopy("src/robots.txt");
+  // Ajouté par Claude le 20261230 — clé IndexNow (fichier public à la racine du site)
+  eleventyConfig.addPassthroughCopy("src/0f47789c7e3bc63f40c44160f3659fc0.txt");
   eleventyConfig.addPassthroughCopy("src/manifest.json");
   eleventyConfig.addPassthroughCopy("src/contact.vcf");
 
