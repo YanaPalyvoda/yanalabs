@@ -1,16 +1,26 @@
 ---
+updated: 2026-12-29
 layout: base.njk
-title: "Automatisation des Workflows & Processus Métier — YanaLabs"
-description: "Automatisez vos workflows et processus métier sans coder avec Make et Airtable. Gagnez du temps, réduisez les erreurs, concentrez-vous sur votre cœur de métier."
+title: "Automatisation des tâches répétitives (Make, Airtable) - YanaLabs"
+description: "Automatisez vos tâches répétitives sans coder avec Make et Airtable : relances, saisies, transferts de données. 4 à 6 h gagnées par semaine, dès 1 800 € HT."
 permalink: /services/automatisation-workflows-processus/
+faq:
+  - q: "Quelles tâches peut-on automatiser dans une TPE/PME ?"
+    a: "Les relances clients, les transferts de données entre outils, les notifications, les saisies répétitives et le suivi des demandes. En pratique, toute tâche manuelle qui revient chaque semaine et suit toujours les mêmes règles."
+  - q: "Combien coûte l'automatisation des tâches répétitives ?"
+    a: "À partir de 1 800 € HT pour la mise en place, selon le nombre d'outils à connecter. Le devis est établi après un diagnostic gratuit de 30 minutes, sans engagement."
+  - q: "Combien de temps faut-il pour mettre en place une automatisation ?"
+    a: "Comptez 4 semaines entre le diagnostic et la mise en service : cadrage, configuration, tests, puis formation de votre équipe."
+  - q: "Faut-il changer de logiciels pour automatiser ?"
+    a: "Non. Les automatisations Make et Airtable se connectent aux outils que vous utilisez déjà (messagerie, tableur, CRM, facturation) sans changer votre façon de travailler."
 ---
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Service",
-  "name": "Automatisation des Workflows & Processus Métier",
+  "name": "Automatisation des tâches répétitives (Make, Airtable)",
   "serviceType": "Automatisation No-Code",
-  "description": "Automatisez vos workflows et processus métier sans coder avec Make et Airtable. Relances, transferts de données, notifications — vos processus tournent seuls 24h/24.",
+  "description": "Automatisez vos tâches répétitives et processus métier sans coder avec Make et Airtable. Relances, transferts de données, notifications : vos processus tournent seuls 24h/24.",
   "provider": {
     "@type": "Organization",
     "name": "YanaLabs",
@@ -22,8 +32,8 @@ permalink: /services/automatisation-workflows-processus/
     "@type": "Offer",
     "availability": "https://schema.org/InStock",
     "priceCurrency": "EUR",
-    "price": "0",
-    "description": "Audit gratuit et sans engagement"
+    "price": "1800",
+    "description": "À partir de 1 800 € HT, mise en place en 4 semaines. Diagnostic gratuit et sans engagement."
   }
 }
 </script>
@@ -35,7 +45,23 @@ permalink: /services/automatisation-workflows-processus/
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://yanalabs.fr/"},
     {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://yanalabs.fr/services/"},
-    {"@type": "ListItem", "position": 3, "name": "Automatisation des Workflows", "item": "https://yanalabs.fr/services/automatisation-workflows-processus/"}
+    {"@type": "ListItem", "position": 3, "name": "Automatisation des tâches répétitives", "item": "https://yanalabs.fr/services/automatisation-workflows-processus/"}
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {%- for item in faq %}
+    {
+      "@type": "Question",
+      "name": {{ item.q | jsonify | safe }},
+      "acceptedAnswer": { "@type": "Answer", "text": {{ item.a | jsonify | safe }} }
+    }{% if not loop.last %},{% endif %}
+    {%- endfor %}
   ]
 }
 </script>
@@ -47,21 +73,26 @@ permalink: /services/automatisation-workflows-processus/
       <span>›</span>
       <a href="/services/">Services</a>
       <span>›</span>
-      <span>Automatisation des Workflows</span>
+      <span>Automatisation des tâches répétitives</span>
     </nav>
   </div>
 </div>
 
-<div class="hero" style="min-height: auto; padding-top: 24px; padding-bottom: 60px;">
+<div class="hero hero--services hero--service" style="min-height: auto; padding-top: 24px; padding-bottom: 60px;">
   <div class="hero-content">
     <div class="hero-badges">
       <span class="badge">Service</span>
     </div>
-    <h1>Automatisation des workflows & processus métier</h1>
-    <h2 style="font-weight: 400; font-size: clamp(16px, 3.5vw, 26px);">Gagnez 5 à 10 heures par semaine grâce à l'automatisation</h2>
-    <p class="hero-subtitle">Relances oubliées, saisies manuelles, transferts de données chronophages — ces tâches vous coûtent du temps chaque semaine. Avec Make et Airtable, nous les automatisons sans coder.</p>
+    <h1>Automatisation des tâches répétitives (Make, Airtable)</h1>
+    <h2>Gagnez 4 à 6 heures par semaine grâce à l'automatisation</h2>
+    <p class="hero-subtitle">Relances oubliées, saisies manuelles, transferts de données chronophages : ces tâches vous coûtent du temps chaque semaine. Avec Make et Airtable, nous les automatisons sans coder.</p>
+    <div class="service-resume">
+      <strong class="service-resume-label">En résumé</strong>
+      <p>YanaLabs automatise les tâches répétitives des TPE/PME (relances, saisies, transferts de données entre outils) avec Make et Airtable. Mise en place en 4 semaines, à partir de 1 800 € HT, pour 4 à 6 heures gagnées par semaine. Basée en Île-de-France, intervention partout en France.</p>
+    </div>
+    {% include "components/service-infos.njk" %}
     <div style="margin-top:32px;">
-      <a href="https://calendly.com/yanalabs/30min" class="btn btn-gradient">Réserver mon appel gratuit</a>
+      <a href="https://calendly.com/yanalabs/30min" target="_blank" rel="nofollow noopener" class="btn btn-gradient">Réserver mon appel offert</a>
     </div>
   </div>
 </div>
@@ -71,12 +102,12 @@ permalink: /services/automatisation-workflows-processus/
     <div class="steps-grid steps-grid--one">
       <div class="step-card visible">
         <h3>⏱️ Moins de tâches manuelles, plus de temps pour votre métier</h3>
-        <p>Les relances clients, les transferts de données entre outils, les notifications à envoyer manuellement… tout cela peut être automatisé. Nos clients récupèrent en moyenne <strong>4 heures par semaine</strong> — du temps qu'ils réinvestissent directement dans leur activité.</p>
+        <p>Les relances clients, les transferts de données entre outils, les notifications à envoyer manuellement… tout cela peut être automatisé. Nous estimons le gain à <strong>4 à 6 heures par semaine</strong>, du temps que vous réinvestissez directement dans votre activité.</p>
       </div>
 
       <div class="step-card visible">
         <h3>✅ Fini les erreurs de saisie et les oublis</h3>
-        <p>Une donnée mal copiée, une relance oubliée, un fichier envoyé en double… ces petites erreurs coûtent cher en temps et en image. Grâce à l'automatisation no-code avec Make et Airtable, chaque information circule correctement entre vos outils — sans intervention manuelle, sans risque d'oubli, pour les TPE et PME en Île-de-France comme partout en France.</p>
+        <p>Une donnée mal copiée, une relance oubliée, un fichier envoyé en double… ces petites erreurs coûtent cher en temps et en image. Grâce à l'automatisation no-code avec Make et Airtable, chaque information circule correctement entre vos outils, sans intervention manuelle, sans risque d'oubli, pour les TPE et PME en Île-de-France comme partout en France.</p>
       </div>
 
       <div class="step-card visible">
@@ -96,7 +127,7 @@ permalink: /services/automatisation-workflows-processus/
       <div class="timeline-step">
         <div class="timeline-marker">01</div>
         <div class="timeline-content">
-          <h3>🔍 Audit de vos processus</h3>
+          <h3>🔍 Diagnostic de vos processus</h3>
           <p>On identifie ensemble les tâches manuelles et répétitives qui vous font perdre du temps.</p>
         </div>
       </div>
@@ -104,7 +135,7 @@ permalink: /services/automatisation-workflows-processus/
         <div class="timeline-marker">02</div>
         <div class="timeline-content">
           <h3>⚙️ Conception et mise en place</h3>
-          <p>On crée vos automatisations sur mesure avec Make et Airtable — sans toucher à votre façon de travailler.</p>
+          <p>On crée vos automatisations sur mesure avec Make et Airtable, sans toucher à votre façon de travailler.</p>
         </div>
       </div>
       <div class="timeline-step">
@@ -117,6 +148,23 @@ permalink: /services/automatisation-workflows-processus/
     </div>
     <div style="text-align: center; margin-top: 48px;">
       <a href="/#demo" class="btn btn-gradient">Décrire mon projet</a>
+    </div>
+  </div>
+</div>
+
+<div class="demarche" style="padding-top: 60px;">
+  <div class="container">
+    <div class="section-header" style="margin-bottom: 32px;">
+      <span class="badge">Questions fréquentes</span>
+      <h2>Automatisation des tâches : vos questions</h2>
+    </div>
+    <div class="faq-list">
+      {%- for item in faq %}
+      <div class="accordion-item">
+        <button class="accordion-trigger" data-acc>{{ item.q }}<span class="accordion-arrow">▾</span></button>
+        <div class="accordion-body"><p>{{ item.a }}</p></div>
+      </div>
+      {%- endfor %}
     </div>
   </div>
 </div>
@@ -151,7 +199,7 @@ permalink: /services/automatisation-workflows-processus/
       <div></div>
       <a href="/services/generation-documents/" class="article-nav-link next">
         <span>Service suivant →</span>
-        <strong>Génération Automatisée de Documents</strong>
+        <strong>Devis, factures et contrats automatiques</strong>
       </a>
     </nav>
   </div>

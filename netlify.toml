@@ -18,6 +18,31 @@
   status = 200
   force = true
 
+# Ajouté le 20261114 — articles renommés (redirections permanentes)
+[[redirects]]
+  from = "/articles/automatiser-prospection-commerciale/"
+  to = "/articles/relance-devis-automatique/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/articles/automatiser-prospection-commerciale"
+  to = "/articles/relance-devis-automatique/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/articles/automatiser-administratif-rh-pme/"
+  to = "/articles/notes-de-frais-automatiques/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/articles/automatiser-administratif-rh-pme"
+  to = "/articles/notes-de-frais-automatiques/"
+  status = 301
+  force = true
+
 [[redirects]]
   from = "https://www.yanalabs.fr/*"
   to = "https://yanalabs.fr/:splat"
@@ -111,6 +136,13 @@
 [[redirects]]
   from = "/politique-cookies/*"
   to = "/legal/politique-cookies/"
+  status = 301
+  force = true
+
+# Ajouté par Claude le 20261113 — le service Blog Autopilote est remplacé par le standard téléphonique IA
+[[redirects]]
+  from = "/services/blog-autopilote/*"
+  to = "/services/standard-telephonique-agent-vocal-ia/"
   status = 301
   force = true
 

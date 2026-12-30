@@ -1,14 +1,24 @@
 ---
+updated: 2026-12-29
 layout: base.njk
-title: "Génération automatisée de devis & documents — YanaLabs"
+title: "Devis, factures et contrats automatiques - YanaLabs"
 description: "Générez automatiquement vos devis, factures et contrats avec Make et Airtable. Zéro saisie manuelle, documents envoyés en moins de 5 minutes."
 permalink: /services/generation-documents/
+faq:
+  - q: "Quels documents peut-on générer automatiquement ?"
+    a: "Devis, factures, contrats, confirmations de commande et rappels d'échéance. Chaque document sort en PDF à votre image (logo, couleurs, mise en page) et part par email au bon destinataire."
+  - q: "Combien coûte la génération automatique de devis et factures ?"
+    a: "À partir de 1 800 € HT pour la mise en place, selon le nombre d'outils à connecter. Le devis est établi après un diagnostic gratuit de 30 minutes, sans engagement."
+  - q: "Combien de temps faut-il pour la mise en place ?"
+    a: "Comptez 4 semaines entre le diagnostic et la mise en service : cadrage, configuration, tests, puis formation de votre équipe."
+  - q: "D'où viennent les données des documents ?"
+    a: "De votre formulaire de demande ou de votre base clients Airtable. Les informations sont reprises telles quelles dans le document : aucune ressaisie, donc pas d'erreur de SIRET, de prix ou de nom."
 ---
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Service",
-  "name": "Génération Automatisée de Documents",
+  "name": "Devis, factures et contrats automatiques",
   "serviceType": "Automatisation No-Code",
   "description": "Générez automatiquement vos devis, factures et contrats avec Make et Airtable. Zéro saisie manuelle, documents envoyés en moins de 5 minutes.",
   "provider": {
@@ -22,8 +32,8 @@ permalink: /services/generation-documents/
     "@type": "Offer",
     "availability": "https://schema.org/InStock",
     "priceCurrency": "EUR",
-    "price": "0",
-    "description": "Audit gratuit et sans engagement"
+    "price": "1800",
+    "description": "À partir de 1 800 € HT, mise en place en 4 semaines. Diagnostic gratuit et sans engagement."
   }
 }
 </script>
@@ -35,7 +45,23 @@ permalink: /services/generation-documents/
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://yanalabs.fr/"},
     {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://yanalabs.fr/services/"},
-    {"@type": "ListItem", "position": 3, "name": "Génération Automatisée de Documents", "item": "https://yanalabs.fr/services/generation-documents/"}
+    {"@type": "ListItem", "position": 3, "name": "Devis, factures et contrats automatiques", "item": "https://yanalabs.fr/services/generation-documents/"}
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {%- for item in faq %}
+    {
+      "@type": "Question",
+      "name": {{ item.q | jsonify | safe }},
+      "acceptedAnswer": { "@type": "Answer", "text": {{ item.a | jsonify | safe }} }
+    }{% if not loop.last %},{% endif %}
+    {%- endfor %}
   ]
 }
 </script>
@@ -47,21 +73,26 @@ permalink: /services/generation-documents/
       <span>›</span>
       <a href="/services/">Services</a>
       <span>›</span>
-      <span>Génération de Documents</span>
+      <span>Devis, factures et contrats automatiques</span>
     </nav>
   </div>
 </div>
 
-<div class="hero" style="min-height: auto; padding-top: 24px; padding-bottom: 60px;">
+<div class="hero hero--services hero--service" style="min-height: auto; padding-top: 24px; padding-bottom: 60px;">
   <div class="hero-content">
     <div class="hero-badges">
       <span class="badge">Service</span>
     </div>
-    <h1>Génération automatisée de aocuments</h1>
-    <h2 style="font-weight: 400; font-size: clamp(16px, 3.5vw, 26px);">Automatisez la création de vos devis, factures et contrats avec Make & Airtable</h2>
-    <p class="hero-subtitle">Devis, factures, contrats — chaque document créé manuellement est du temps soustrait à votre activité. Avec Make et Airtable, nous automatisons leur génération sur mesure : un devis professionnel produit en moins de 5 minutes, sans ressaisie, sans erreur.</p>
+    <h1>Devis, factures et contrats automatiques</h1>
+    <h2>Automatisez la création de vos devis, factures et contrats avec Make & Airtable</h2>
+    <p class="hero-subtitle">Devis, factures, contrats : chaque document créé manuellement est du temps soustrait à votre activité. Avec Make et Airtable, nous automatisons leur génération sur mesure : un devis professionnel produit en moins de 5 minutes, sans ressaisie, sans erreur.</p>
+    <div class="service-resume">
+      <strong class="service-resume-label">En résumé</strong>
+      <p>YanaLabs met en place la génération automatique de vos devis, factures et contrats avec Make et Airtable : un document prêt en moins de 5 minutes, sans ressaisie. Mise en place en 4 semaines, à partir de 1 800 € HT, pour 4 à 6 heures gagnées par semaine.</p>
+    </div>
+    {% include "components/service-infos.njk" %}
     <div style="margin-top:32px;">
-      <a href="https://calendly.com/yanalabs/30min" class="btn btn-gradient">Réserver mon appel gratuit</a>
+      <a href="https://calendly.com/yanalabs/30min" target="_blank" rel="nofollow noopener" class="btn btn-gradient">Réserver mon appel offert</a>
     </div>
   </div>
 </div>
@@ -71,17 +102,17 @@ permalink: /services/generation-documents/
     <div class="steps-grid steps-grid--one">
       <div class="step-card visible">
         <h3>⚡ Un devis prêt en moins de 5 minutes</h3>
-        <p>Plus besoin d'ouvrir un modèle Word, de tout ressaisir et de vérifier les totaux à la main. Dès qu'une demande arrive via votre formulaire ou votre base Airtable, Make génère automatiquement le document complet — prêt à envoyer, sans aucune saisie manuelle.</p>
+        <p>Plus besoin d'ouvrir un modèle Word, de tout ressaisir et de vérifier les totaux à la main. Dès qu'une demande arrive via votre formulaire ou votre base Airtable, Make génère automatiquement le document complet, prêt à envoyer, sans aucune saisie manuelle.</p>
       </div>
 
       <div class="step-card visible">
         <h3>✅ Zéro erreur, zéro ressaisie</h3>
-        <p>Un mauvais SIRET, un prix incorrect, un nom mal orthographié… les erreurs de saisie manuelle font perdre du temps et de la crédibilité. En tirant les données directement depuis votre base client Airtable, chaque document généré est juste, complet et cohérent — dès le premier envoi.</p>
+        <p>Un mauvais SIRET, un prix incorrect, un nom mal orthographié… les erreurs de saisie manuelle font perdre du temps et de la crédibilité. En tirant les données directement depuis votre base client Airtable, chaque document généré est juste, complet et cohérent dès le premier envoi.</p>
       </div>
 
       <div class="step-card visible">
         <h3>📄 Des documents pro, envoyés au bon moment</h3>
-        <p>Chaque devis, facture ou confirmation part en PDF à votre image — logo, couleurs, mise en page soignée — automatiquement envoyé par email au bon destinataire, au bon moment. Relance non répondue, confirmation de commande, rappel d'échéance : Make gère l'envoi sans que vous ayez à y penser.</p>
+        <p>Chaque devis, facture ou confirmation part en PDF à votre image (logo, couleurs, mise en page soignée), automatiquement envoyé par email au bon destinataire, au bon moment. Relance non répondue, confirmation de commande, rappel d'échéance : Make gère l'envoi sans que vous ayez à y penser.</p>
       </div>
     </div>
   </div>
@@ -97,26 +128,43 @@ permalink: /services/generation-documents/
         <div class="timeline-marker">01</div>
         <div class="timeline-content">
           <h3>🗂️ Connexion de vos données</h3>
-          <p>On relie votre base client Airtable à votre modèle de document — devis, facture ou contrat — une seule fois, et pour toujours.</p>
+          <p>On relie votre base client Airtable à votre modèle de document (devis, facture ou contrat), une seule fois, et pour toujours.</p>
         </div>
       </div>
       <div class="timeline-step">
         <div class="timeline-marker">02</div>
         <div class="timeline-content">
           <h3>⚙️ Déclenchement automatique</h3>
-          <p>Un formulaire rempli, un statut qui change, une date qui arrive — Make détecte le bon moment et lance la génération sans intervention de votre part.</p>
+          <p>Un formulaire rempli, un statut qui change, une date qui arrive : Make détecte le bon moment et lance la génération sans intervention de votre part.</p>
         </div>
       </div>
       <div class="timeline-step">
         <div class="timeline-marker">03</div>
         <div class="timeline-content">
           <h3>📨 Envoi et archivage</h3>
-          <p>Le PDF est envoyé automatiquement par email au bon destinataire, puis archivé dans votre espace de stockage — rien à faire, tout est tracé.</p>
+          <p>Le PDF est envoyé automatiquement par email au bon destinataire, puis archivé dans votre espace de stockage : rien à faire, tout est tracé.</p>
         </div>
       </div>
     </div>
     <div style="text-align: center; margin-top: 48px;">
       <a href="/#demo" class="btn btn-gradient">Décrire mon projet</a>
+    </div>
+  </div>
+</div>
+
+<div class="demarche" style="padding-top: 60px;">
+  <div class="container">
+    <div class="section-header" style="margin-bottom: 32px;">
+      <span class="badge">Questions fréquentes</span>
+      <h2>Devis et factures automatiques : vos questions</h2>
+    </div>
+    <div class="faq-list">
+      {%- for item in faq %}
+      <div class="accordion-item">
+        <button class="accordion-trigger" data-acc>{{ item.q }}<span class="accordion-arrow">▾</span></button>
+        <div class="accordion-body"><p>{{ item.a }}</p></div>
+      </div>
+      {%- endfor %}
     </div>
   </div>
 </div>
@@ -150,11 +198,11 @@ permalink: /services/generation-documents/
     <nav class="article-nav" aria-label="Navigation entre services">
       <a href="/services/automatisation-workflows-processus/" class="article-nav-link">
         <span>← Service précédent</span>
-        <strong>Automatisation des workflows & processus métier</strong>
+        <strong>Automatisation des tâches répétitives (Make, Airtable)</strong>
       </a>
       <a href="/services/generation-contenu-ia/" class="article-nav-link next">
         <span>Service suivant →</span>
-        <strong>Génération de contenu & IA générative</strong>
+        <strong>Assistant IA & ChatGPT pour votre entreprise</strong>
       </a>
     </nav>
   </div>

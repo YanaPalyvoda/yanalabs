@@ -1,16 +1,26 @@
 ---
+updated: 2026-12-29
 layout: base.njk
-title: "IA Générative & Génération de Contenu No-Code — YanaLabs"
-description: "Créez du contenu professionnel automatiquement grâce à l'IA générative (ChatGPT) couplée à Make et Airtable. Emails, posts LinkedIn, fiches produits."
+title: "Assistant IA & ChatGPT pour votre entreprise - YanaLabs"
+description: "Un assistant IA (ChatGPT) connecté à Make et Airtable rédige vos e-mails, posts LinkedIn et fiches produits à votre place. Diagnostic offert pour TPE/PME."
 permalink: /services/generation-contenu-ia/
+faq:
+  - q: "Quelle différence entre ChatGPT seul et un assistant IA connecté à mon entreprise ?"
+    a: "Avec ChatGPT seul, vous copiez-collez vos informations à chaque demande. Un assistant IA relié à vos données via Make reprend automatiquement le nom, l'entreprise et le contexte de chaque destinataire, et rédige dans le ton de votre entreprise."
+  - q: "Que peut rédiger un assistant IA pour une TPE/PME ?"
+    a: "Des e-mails personnalisés (relances, réponses, campagnes), des posts LinkedIn et des fiches produits, générés à partir de vos données clients."
+  - q: "Les contenus sont-ils relus avant d'être envoyés ?"
+    a: "C'est vous qui décidez : chaque contenu peut passer par votre validation avant publication ou envoi, ou partir automatiquement."
+  - q: "Combien coûte la mise en place d'un assistant IA ?"
+    a: "À partir de 1 800 € HT pour la mise en place, selon le nombre d'outils à connecter. Le devis est établi après un diagnostic gratuit de 30 minutes, sans engagement. Comptez 4 semaines entre le diagnostic et la mise en service : cadrage, configuration, tests, puis formation de votre équipe."
 ---
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Service",
-  "name": "Génération de Contenu & IA Générative",
-  "serviceType": "IA Générative No-Code",
-  "description": "Créez du contenu professionnel automatiquement grâce à l'IA générative (ChatGPT) couplée à Make et Airtable. Emails, posts LinkedIn, fiches produits — sans rédiger manuellement.",
+  "name": "Assistant IA & ChatGPT pour votre entreprise",
+  "serviceType": "Assistant IA et ChatGPT en entreprise",
+  "description": "Créez du contenu professionnel automatiquement grâce à l'IA générative (ChatGPT) couplée à Make et Airtable. Emails, posts LinkedIn, fiches produits, sans rédiger manuellement.",
   "provider": {
     "@type": "Organization",
     "name": "YanaLabs",
@@ -22,8 +32,8 @@ permalink: /services/generation-contenu-ia/
     "@type": "Offer",
     "availability": "https://schema.org/InStock",
     "priceCurrency": "EUR",
-    "price": "0",
-    "description": "Audit gratuit et sans engagement"
+    "price": "1800",
+    "description": "À partir de 1 800 € HT, mise en place en 4 semaines. Diagnostic gratuit et sans engagement."
   }
 }
 </script>
@@ -35,7 +45,23 @@ permalink: /services/generation-contenu-ia/
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://yanalabs.fr/"},
     {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://yanalabs.fr/services/"},
-    {"@type": "ListItem", "position": 3, "name": "Génération de Contenu & IA Générative", "item": "https://yanalabs.fr/services/generation-contenu-ia/"}
+    {"@type": "ListItem", "position": 3, "name": "Assistant IA & ChatGPT", "item": "https://yanalabs.fr/services/generation-contenu-ia/"}
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {%- for item in faq %}
+    {
+      "@type": "Question",
+      "name": {{ item.q | jsonify | safe }},
+      "acceptedAnswer": { "@type": "Answer", "text": {{ item.a | jsonify | safe }} }
+    }{% if not loop.last %},{% endif %}
+    {%- endfor %}
   ]
 }
 </script>
@@ -47,21 +73,26 @@ permalink: /services/generation-contenu-ia/
       <span>›</span>
       <a href="/services/">Services</a>
       <span>›</span>
-      <span>Génération de Contenu & IA</span>
+      <span>Assistant IA & ChatGPT</span>
     </nav>
   </div>
 </div>
 
-<div class="hero" style="min-height: auto; padding-top: 24px; padding-bottom: 60px;">
+<div class="hero hero--services hero--service" style="min-height: auto; padding-top: 24px; padding-bottom: 60px;">
   <div class="hero-content">
     <div class="hero-badges">
       <span class="badge">Service</span>
     </div>
-    <h1>Génération de contenu & IA générative</h1>
-    <h2 style="font-weight: 400; font-size: clamp(16px, 3.5vw, 26px);">Automatisez la création d'e-mails, posts LinkedIn et fiches produits avec l'IA</h2>
-    <p class="hero-subtitle">E-mails, posts LinkedIn, fiches produits — les rédiger un par un mobilise un temps que vous n'avez pas. Connectée à Make, l'IA générative produit du contenu personnalisé en volume, à votre place, sans effort supplémentaire de votre côté.</p>
+    <h1>Assistant IA & ChatGPT pour votre entreprise</h1>
+    <h2>Un assistant IA qui rédige vos e-mails, posts LinkedIn et fiches produits à votre place</h2>
+    <p class="hero-subtitle">E-mails, posts LinkedIn, fiches produits : les rédiger un par un mobilise un temps que vous n'avez pas. Relié à Make et à vos données, votre assistant IA (ChatGPT) les rédige à votre place, personnalisés et dans votre ton.</p>
+    <div class="service-resume">
+      <strong class="service-resume-label">En résumé</strong>
+      <p>YanaLabs configure un assistant IA (ChatGPT relié à Make et à vos données) qui rédige vos e-mails, posts LinkedIn et fiches produits dans le ton de votre entreprise. Mise en place en 4 semaines, à partir de 1 800 € HT, pour 4 à 6 heures gagnées par semaine.</p>
+    </div>
+    {% include "components/service-infos.njk" %}
     <div style="margin-top:32px;">
-      <a href="https://calendly.com/yanalabs/30min" class="btn btn-gradient">Réserver mon appel gratuit</a>
+      <a href="https://calendly.com/yanalabs/30min" target="_blank" rel="nofollow noopener" class="btn btn-gradient">Réserver mon appel offert</a>
     </div>
   </div>
 </div>
@@ -70,18 +101,18 @@ permalink: /services/generation-contenu-ia/
   <div class="container">
     <div class="steps-grid steps-grid--one">
       <div class="step-card visible">
-        <h3>⚡ Des dizaines de contenus générés en quelques secondes</h3>
-        <p>Là où rédiger 50 emails de relance personnalisés vous prendrait une demi-journée, l'IA générative couplée à Make les produit en quelques secondes — avec le bon nom, le bon contexte, le bon ton. Résultat : plus de contenu, moins de temps passé, pour les TPE et PME qui veulent communiquer sans s'épuiser.</p>
+        <h3>⚡ Un assistant IA qui rédige des dizaines de contenus en quelques secondes</h3>
+        <p>Là où rédiger 50 emails de relance personnalisés vous prendrait une demi-journée, votre assistant IA (ChatGPT relié à Make) les produit en quelques secondes, avec le bon nom, le bon contexte, le bon ton. Résultat : plus de contenu, moins de temps passé, pour les TPE et PME qui veulent communiquer sans s'épuiser.</p>
       </div>
 
       <div class="step-card visible">
-        <h3>🎯 Chaque contenu adapté à la bonne personne</h3>
-        <p>Un email qui commence par "Bonjour Marie, en tant que gérante d'une boutique à Vincennes…" a bien plus d'impact qu'un message générique. En connectant Airtable à l'IA générative via Make, chaque contenu est automatiquement personnalisé avec le nom, l'entreprise et le secteur du destinataire — sans effort supplémentaire de votre côté.</p>
+        <h3>🎯 Des messages personnalisés à partir de vos données clients</h3>
+        <p>Un email qui commence par "Bonjour Marie, en tant que gérante d'une boutique à Vincennes…" a bien plus d'impact qu'un message générique. Connecté à votre base Airtable ou à votre CRM via Make, l'assistant IA personnalise automatiquement chaque contenu avec le nom, l'entreprise et le secteur du destinataire, sans effort supplémentaire de votre côté.</p>
       </div>
 
       <div class="step-card visible">
-        <h3>🎨 Votre ton, votre style — à chaque fois</h3>
-        <p>L'IA ne s'emballe pas et n'improvise pas : nous calibrons des prompts sur mesure qui intègrent votre vocabulaire, vos messages clés et votre façon de vous adresser à vos clients. Chaque contenu généré respecte l'identité de votre marque, que ce soit pour un post LinkedIn, une fiche produit ou une campagne email.</p>
+        <h3>🎨 ChatGPT calibré sur votre ton et votre vocabulaire</h3>
+        <p>Votre assistant IA n'improvise pas : nous calibrons des prompts sur mesure qui intègrent votre vocabulaire, vos messages clés et votre façon de vous adresser à vos clients. Chaque contenu généré respecte l'identité de votre marque, que ce soit pour un post LinkedIn, une fiche produit ou une campagne email.</p>
       </div>
     </div>
   </div>
@@ -104,19 +135,36 @@ permalink: /services/generation-contenu-ia/
         <div class="timeline-marker">02</div>
         <div class="timeline-content">
           <h3>🔗 Connexion des outils</h3>
-          <p>On relie ChatGPT à Make et à votre source de données — Airtable, formulaire ou CRM — sans une ligne de code.</p>
+          <p>On relie ChatGPT à Make et à votre source de données (Airtable, formulaire ou CRM) sans une ligne de code.</p>
         </div>
       </div>
       <div class="timeline-step">
         <div class="timeline-marker">03</div>
         <div class="timeline-content">
           <h3>🚀 Automatisation complète</h3>
-          <p>Le contenu est généré, relu si vous le souhaitez, puis publié ou envoyé automatiquement — vous n'avez plus rien à faire.</p>
+          <p>Le contenu est généré, relu si vous le souhaitez, puis publié ou envoyé automatiquement : vous n'avez plus rien à faire.</p>
         </div>
       </div>
     </div>
     <div style="text-align: center; margin-top: 48px;">
       <a href="/#demo" class="btn btn-gradient">Décrire mon projet</a>
+    </div>
+  </div>
+</div>
+
+<div class="demarche" style="padding-top: 60px;">
+  <div class="container">
+    <div class="section-header" style="margin-bottom: 32px;">
+      <span class="badge">Questions fréquentes</span>
+      <h2>Assistant IA et ChatGPT en entreprise : vos questions</h2>
+    </div>
+    <div class="faq-list">
+      {%- for item in faq %}
+      <div class="accordion-item">
+        <button class="accordion-trigger" data-acc>{{ item.q }}<span class="accordion-arrow">▾</span></button>
+        <div class="accordion-body"><p>{{ item.a }}</p></div>
+      </div>
+      {%- endfor %}
     </div>
   </div>
 </div>
@@ -152,9 +200,9 @@ permalink: /services/generation-contenu-ia/
         <span>← Service précédent</span>
         <strong>Génération automatisée de documents</strong>
       </a>
-      <a href="/services/blog-autopilote/" class="article-nav-link" style="text-align:right;">
+      <a href="/services/standard-telephonique-agent-vocal-ia/" class="article-nav-link" style="text-align:right;">
         <span>Service suivant →</span>
-        <strong>Blog Autopilote — Articles SEO automatisés</strong>
+        <strong>Standard téléphonique / agent vocal IA sur mesure</strong>
       </a>
     </nav>
   </div>

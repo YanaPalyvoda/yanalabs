@@ -1,0 +1,29 @@
+{# Cartes "infos clés" des pages services. Date : champ "updated" du front matter. #}
+<style>
+  .service-infos { max-width: 960px; margin: 24px auto 0; text-align: center; }
+  .service-infos ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+  .service-infos li { background: #fff; border-radius: 16px; padding: 20px 12px; box-shadow: 0 2px 16px rgba(87,62,105,.07); border: 1px solid rgba(87,62,105,.06); }
+  .service-infos strong { display: block; font-size: 24px; font-weight: 600; color: rgb(135,101,215); }
+  .service-infos span { display: block; margin-top: 6px; font-size: 14px; line-height: 1.4; color: var(--color-secondary); }
+  .service-infos li { transition: transform var(--transition), box-shadow var(--transition); }
+  .service-infos li:hover { transform: translateY(-4px) scale(1.04); box-shadow: 0 12px 30px rgba(87,62,105,0.12); }
+  .service-infos li.service-infos-prix { background: var(--gradient-cta); }
+  .service-infos li.service-infos-prix strong, .service-infos li.service-infos-prix span { color: #fff; }
+  .service-infos p { margin: 12px 0 0; font-size: 14px; color: var(--color-secondary); }
+  .service-infos p.service-infos-date { font-size: 12px; color: var(--color-footer-text); }
+  @media (max-width: 700px) { .service-infos ul { grid-template-columns: repeat(2, 1fr); } }
+</style>
+<div class="service-infos">
+  <ul>
+    <li><strong>Offert</strong><span>Diagnostic de 30 min</span></li>
+    <li class="service-infos-prix"><strong>1 800 € HT</strong><span>Mise en place, à partir de</span></li>
+    <li><strong>4 semaines</strong><span>Formation de 2 h incluse</span></li>
+    <li><strong>1 mois</strong><span>Maintenance offerte, puis abonnement</span></li>
+  </ul>
+  {% if agentVocal %}
+  <p>En plus : abonnement de plateforme de 50 à 100 € par mois et environ 0,20 € par minute d'appel.</p>
+  {% else %}
+  <p>En plus : les abonnements aux outils utilisés, dont le coût dépend de votre volume.</p>
+  {% endif %}
+  <p class="service-infos-date">Mis à jour le <time datetime="{{ updated | isoDate }}">{{ updated | readableDate }}</time></p>
+</div>

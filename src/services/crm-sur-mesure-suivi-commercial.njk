@@ -1,0 +1,209 @@
+---
+updated: 2026-12-29
+layout: base.njk
+title: "CRM sur mesure pour TPE/PME (Airtable) - YanaLabs"
+description: "Un CRM sur mesure sous Airtable pour suivre prospects, devis et relances au même endroit, sans double saisie. Mise en place en 4 semaines, dès 1 800 € HT."
+permalink: /services/crm-sur-mesure-suivi-commercial/
+faq:
+  - q: "Pourquoi un CRM sur mesure plutôt qu'un CRM du marché ?"
+    a: "Un CRM du marché impose ses écrans et ses étapes, et beaucoup de fonctions restent inutilisées. Un CRM sur mesure sous Airtable ne contient que ce dont votre équipe se sert, avec votre vocabulaire et vos étapes de vente."
+  - q: "Combien coûte un CRM sur mesure pour une TPE/PME ?"
+    a: "À partir de 1 800 € HT pour la mise en place, selon le nombre d'outils à connecter. Le devis est établi après un diagnostic gratuit de 30 minutes, sans engagement."
+  - q: "Combien de temps faut-il pour mettre en place un CRM ?"
+    a: "Comptez 4 semaines entre le diagnostic et la mise en service : cadrage, configuration, tests, puis formation de votre équipe."
+  - q: "Peut-on reprendre nos contacts et fichiers Excel existants ?"
+    a: "Oui. Vos contacts, vos fichiers Excel ou Google Sheets et vos devis en cours sont importés dans le CRM lors de la mise en place, pour démarrer avec un historique complet."
+---
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "CRM sur mesure et suivi commercial",
+  "serviceType": "CRM sur mesure pour TPE/PME",
+  "description": "YanaLabs construit un CRM sur mesure sous Airtable pour les TPE/PME : prospects, devis, relances et historique client centralisés, alimentés automatiquement via Make.",
+  "provider": {
+    "@type": "Organization",
+    "name": "YanaLabs",
+    "url": "https://yanalabs.fr"
+  },
+  "areaServed": { "@type": "State", "name": "Île-de-France" },
+  "url": "https://yanalabs.fr/services/crm-sur-mesure-suivi-commercial/",
+  "offers": {
+    "@type": "Offer",
+    "availability": "https://schema.org/InStock",
+    "priceCurrency": "EUR",
+    "price": "1800",
+    "description": "À partir de 1 800 € HT, mise en place en 4 semaines. Diagnostic gratuit et sans engagement."
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://yanalabs.fr/"},
+    {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://yanalabs.fr/services/"},
+    {"@type": "ListItem", "position": 3, "name": "CRM sur mesure", "item": "https://yanalabs.fr/services/crm-sur-mesure-suivi-commercial/"}
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {%- for item in faq %}
+    {
+      "@type": "Question",
+      "name": {{ item.q | jsonify | safe }},
+      "acceptedAnswer": { "@type": "Answer", "text": {{ item.a | jsonify | safe }} }
+    }{% if not loop.last %},{% endif %}
+    {%- endfor %}
+  ]
+}
+</script>
+
+<div style="padding-top: 110px;">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Fil d'Ariane">
+      <a href="/">Accueil</a>
+      <span>›</span>
+      <a href="/services/">Services</a>
+      <span>›</span>
+      <span>CRM sur mesure</span>
+    </nav>
+  </div>
+</div>
+
+<div class="hero hero--services hero--service" style="min-height: auto; padding-top: 24px; padding-bottom: 60px;">
+  <div class="hero-content">
+    <div class="hero-badges">
+      <span class="badge">Service</span>
+    </div>
+    <h1>CRM sur mesure et suivi commercial</h1>
+    <h2>Tous vos prospects, devis et relances au même endroit, sans double saisie</h2>
+    <p class="hero-subtitle">Des contacts dans la boîte mail, des devis dans un tableur, des relances dans la tête du dirigeant : c'est ainsi que des affaires se perdent. Nous construisons un CRM à votre mesure sous Airtable, alimenté automatiquement par vos formulaires, vos e-mails et vos devis.</p>
+    <div class="service-resume">
+      <strong class="service-resume-label">En résumé</strong>
+      <p>YanaLabs construit pour les TPE/PME un CRM sur mesure sous Airtable, relié à vos outils via Make : chaque demande entrante crée sa fiche, chaque devis est suivi, chaque relance part au bon moment. Mise en place en 4 semaines, à partir de 1 800 € HT, pour 4 à 6 heures gagnées par semaine.</p>
+    </div>
+    {% include "components/service-infos.njk" %}
+    <div style="margin-top:32px;">
+      <a href="https://calendly.com/yanalabs/30min" target="_blank" rel="nofollow noopener" class="btn btn-gradient">Réserver mon appel offert</a>
+    </div>
+  </div>
+</div>
+
+<div class="demarche" style="padding-bottom: 60px;">
+  <div class="container">
+    <div class="steps-grid steps-grid--one">
+      <div class="step-card visible">
+        <h3>📇 Toutes vos demandes centralisées automatiquement</h3>
+        <p>Formulaire du site, e-mail, appel, salon : chaque nouvelle demande crée sa fiche dans le CRM, avec le contact, le besoin et la source. Plus de copier-coller entre outils, plus de prospect oublié dans une boîte mail.</p>
+      </div>
+
+      <div class="step-card visible">
+        <h3>📊 Un suivi commercial lisible d'un coup d'œil</h3>
+        <p>Chaque affaire avance d'étape en étape : nouveau contact, devis envoyé, relance, signé. Vous voyez en un instant ce qui est en cours, ce qui bloque et ce qui doit être relancé cette semaine, sans réunion ni tableau à mettre à jour à la main.</p>
+      </div>
+
+      <div class="step-card visible">
+        <h3>🔔 Des relances qui partent toutes seules</h3>
+        <p>Un devis resté sans réponse, un rendez-vous à confirmer, un client à recontacter : Make déclenche le rappel ou l'e-mail au bon moment. Et parce que le CRM est construit sur mesure, il suit votre façon de vendre, pas l'inverse.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="demarche" style="padding-top: 60px;">
+  <div class="container">
+    <div class="section-header" style="margin-bottom: 48px;">
+      <span class="badge">Comment ça marche</span>
+    </div>
+    <div class="timeline">
+      <div class="timeline-step">
+        <div class="timeline-marker">01</div>
+        <div class="timeline-content">
+          <h3>🗺️ Cartographie de votre parcours commercial</h3>
+          <p>Lors du diagnostic offert, on retrace le chemin d'un prospect chez vous : d'où il arrive, qui le traite, quelles étapes jusqu'à la signature.</p>
+        </div>
+      </div>
+      <div class="timeline-step">
+        <div class="timeline-marker">02</div>
+        <div class="timeline-content">
+          <h3>⚙️ Construction du CRM et connexions</h3>
+          <p>On construit votre base Airtable (contacts, affaires, devis) et on la relie à vos formulaires, votre messagerie et vos outils via Make.</p>
+        </div>
+      </div>
+      <div class="timeline-step">
+        <div class="timeline-marker">03</div>
+        <div class="timeline-content">
+          <h3>🎓 Reprise de vos données et formation</h3>
+          <p>On importe vos contacts existants, on forme votre équipe et on ajuste les vues et les relances après les premières semaines d'utilisation.</p>
+        </div>
+      </div>
+    </div>
+    <div style="text-align: center; margin-top: 48px;">
+      <a href="/#demo" class="btn btn-gradient">Décrire mon projet</a>
+    </div>
+  </div>
+</div>
+
+<div class="demarche" style="padding-top: 60px;">
+  <div class="container">
+    <div class="section-header" style="margin-bottom: 32px;">
+      <span class="badge">Questions fréquentes</span>
+      <h2>CRM sur mesure : vos questions</h2>
+    </div>
+    <div class="faq-list">
+      {%- for item in faq %}
+      <div class="accordion-item">
+        <button class="accordion-trigger" data-acc>{{ item.q }}<span class="accordion-arrow">▾</span></button>
+        <div class="accordion-body"><p>{{ item.a }}</p></div>
+      </div>
+      {%- endfor %}
+    </div>
+  </div>
+</div>
+
+<div class="demarche" style="background: var(--color-bg);">
+  <div class="container">
+    <div class="section-header">
+      <h2>Aller plus loin</h2>
+      <p>Guides et services pour aller au bout de votre suivi commercial.</p>
+    </div>
+    <div class="steps-grid">
+      <div class="step-card visible">
+        <span class="badge" style="margin-bottom:12px;">Article</span>
+        <h3>Relance de devis automatique</h3>
+        <p>Le scénario Make et l'IA qui relancent vos devis et trient les réponses, étape par étape.</p>
+        <a href="/articles/relance-devis-automatique/" class="btn btn-outline" style="margin-top:16px;">Lire le guide complet →</a>
+      </div>
+      <div class="step-card visible">
+        <span class="badge" style="margin-bottom:12px;">Article</span>
+        <h3>Relance client automatique</h3>
+        <p>Comment ne plus jamais oublier un impayé grâce à une relance automatisée sans coder.</p>
+        <a href="/articles/automatiser-ses-relances-clients/" class="btn btn-outline" style="margin-top:16px;">Lire le guide complet →</a>
+      </div>
+      <div class="step-card visible">
+        <span class="badge" style="margin-bottom:12px;">Service</span>
+        <h3>Tableaux de bord et reporting automatiques</h3>
+        <p>Chiffre d'affaires, devis en cours, taux de signature : vos indicateurs à jour, alimentés par le CRM.</p>
+        <a href="/services/tableaux-de-bord-reporting-automatiques/" class="btn btn-outline" style="margin-top:16px;">Voir le service →</a>
+      </div>
+    </div>
+    <nav class="article-nav" aria-label="Navigation entre services">
+      <a href="/services/standard-telephonique-agent-vocal-ia/" class="article-nav-link">
+        <span>← Service précédent</span>
+        <strong>Standard téléphonique / agent vocal IA sur mesure</strong>
+      </a>
+      <a href="/services/tableaux-de-bord-reporting-automatiques/" class="article-nav-link" style="text-align:right;">
+        <span>Service suivant →</span>
+        <strong>Tableaux de bord et reporting automatiques</strong>
+      </a>
+    </nav>
+  </div>
+</div>

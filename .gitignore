@@ -17,3 +17,7 @@ src/images/telephoneOLD.svg
 
 # Articles en attente de validation (non prêts à commit)
 *-TMP.md
+
+# Base de connaissance RAG et liste de tests (locales, hors GitHub)
+src/kb/
+modifications-depuis-dernier-push.txt

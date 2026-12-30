@@ -4,12 +4,12 @@ title: "Compte rendu de réunion automatique : de la visio au plan d'actions"
 templateEngineOverride: md
 description: "Automatisez vos comptes rendus de réunion avec l'IA : transcription, décisions, tâches assignées. Outils, prix et règles RGPD pour TPE/PME. Guide 2026."
 date: 2026-09-11
-updated: 2026-09-11
+updated: 2026-12-29
 tags: ["articles", "compte rendu de réunion automatique", "transcription réunion IA", "prise de notes automatique PME", "automatiser ses réunions", ]
 categorie: "Gain Temps"
 temps_lecture: 6
 image: "/images/11-09-2026_Compte_Rendu_Reunion_Automatique.webp"
-resume: "Dans une PME, le compte rendu de réunion est rarement écrit, souvent en retard, et presque jamais suivi d'effet. Les outils de transcription par IA règlent la première moitié du problème en quelques minutes. La seconde — transformer les décisions en tâches réellement assignées — demande une automatisation simple entre l'outil de réunion et votre gestion de projet. Ce guide détaille la chaîne complète, les prix réels des outils en 2026, et les précautions RGPD à prendre avant d'activer l'enregistrement en France."
+resume: "Dans une PME, le compte rendu de réunion est rarement écrit, souvent en retard, et presque jamais suivi d'effet. Les outils de transcription par IA règlent la première moitié du problème en quelques minutes. La seconde, transformer les décisions en tâches réellement assignées, demande une automatisation simple entre l'outil de réunion et votre gestion de projet. Ce guide détaille la chaîne complète, les prix réels des outils en 2026, et les précautions RGPD à prendre avant d'activer l'enregistrement en France."
 sommaire:
   - { titre: "Pourquoi les comptes rendus ne sont jamais écrits ?", slug: "section-1" }
   - { titre: "Comment fonctionne une transcription automatique ?", slug: "section-2" }
@@ -31,13 +31,13 @@ En 2026, la transcription automatique des réunions est devenue une fonctionnali
 ### <span class="tag tag-problem">Le problème actuel</span>
 Le scénario est toujours le même dans une structure de moins de cinquante personnes. La réunion hebdomadaire dure une heure. Quelqu'un prend des notes à moitié, sur un carnet ou dans un fichier qu'il est seul à ouvrir. Personne n'a le temps de mettre au propre. Trois jours plus tard, deux participants ont un souvenir différent de ce qui a été décidé, et la relance client dont on avait parlé n'a été faite par personne parce que chacun pensait que c'était l'autre.
 
-Le coût n'est pas dans les minutes de rédaction — il est dans les décisions perdues. Une réunion sans trace écrite, c'est une réunion qu'il faudra refaire.
+Le coût n'est pas dans les minutes de rédaction, il est dans les décisions perdues. Une réunion sans trace écrite, c'est une réunion qu'il faudra refaire.
 
 ### <span class="tag tag-solution">La solution automatisée</span>
 La chaîne complète se découpe en trois briques, et chacune s'automatise séparément.
 
 - **Capter** : un assistant rejoint la visio (ou écoute le micro en présentiel) et enregistre l'audio.
-- **Structurer** : l'IA produit une transcription horodatée, puis un résumé en sections — contexte, décisions, points ouverts, actions.
+- **Structurer** : l'IA produit une transcription horodatée, puis un résumé en sections : contexte, décisions, points ouverts, actions.
 - **Distribuer** : le compte rendu part par email aux participants et les actions atterrissent dans l'outil où le travail se fait réellement.
 
 La plupart des entreprises s'arrêtent à la deuxième brique. C'est la troisième qui produit le gain visible.
@@ -53,8 +53,8 @@ La plupart des entreprises s'arrêtent à la deuxième brique. C'est la troisiè
     <span class="stat-label">suffisent ensuite pour relire et valider</span>
   </div>
   <div class="stat-card">
-    <span class="stat-value">~ 6 h/mois</span>
-    <span class="stat-label">récupérées sur une dizaine de réunions</span>
+    <span class="stat-value">≈ 4 h/mois</span>
+    <span class="stat-label">récupérées sur une dizaine de réunions, relecture déduite (estimation YanaLabs)</span>
   </div>
 </div>
 
@@ -63,7 +63,7 @@ La plupart des entreprises s'arrêtent à la deuxième brique. C'est la troisiè
 **En résumé : un modèle de reconnaissance vocale convertit l'audio en texte, identifie qui parle, puis un modèle de langage résume et extrait les engagements. Le tout en deux à cinq minutes après la fin de la réunion.**
 
 ### <span class="tag tag-problem">Le problème actuel</span>
-Beaucoup de dirigeants gardent le souvenir des logiciels de dictée d'il y a dix ans : approximatifs, incapables de distinguer deux voix, inutilisables dès qu'on parle vite ou qu'on se coupe la parole. Ce souvenir est périmé. Sur du français parlé en réunion, les moteurs actuels tournent autour de 90 à 95 % de précision, ce qui suffit largement pour un résumé — les erreurs résiduelles portent sur les noms propres et le jargon métier, pas sur le sens.
+Beaucoup de dirigeants gardent le souvenir des logiciels de dictée d'il y a dix ans : approximatifs, incapables de distinguer deux voix, inutilisables dès qu'on parle vite ou qu'on se coupe la parole. Ce souvenir est périmé. Sur du français parlé en réunion, les moteurs actuels sont assez précis pour produire un bon résumé : les erreurs résiduelles portent sur les noms propres et le jargon métier, pas sur le sens.
 
 ### <span class="tag tag-solution">La solution automatisée</span>
 Trois traitements s'enchaînent sans intervention.
@@ -72,13 +72,13 @@ Trois traitements s'enchaînent sans intervention.
 - **L'identification des locuteurs** attribue chaque phrase à un locuteur. Elle fonctionne bien en visio, où chaque participant a son propre flux audio, nettement moins bien avec un micro unique posé au centre d'une table.
 - **La synthèse** repose sur un modèle de langage : il repère les décisions, les points en suspens et les formulations d'engagement du type « je m'en occupe avant vendredi », puis les reformule en liste d'actions avec un responsable et une échéance.
 
-Un point mérite d'être anticipé : le vocabulaire propre à votre métier. La plupart des outils acceptent un lexique personnalisé — noms de clients, références produits, sigles internes. Dix minutes de paramétrage au démarrage suppriment l'essentiel des corrections ultérieures.
+Un point mérite d'être anticipé : le vocabulaire propre à votre métier. La plupart des outils acceptent un lexique personnalisé : noms de clients, références produits, sigles internes. Dix minutes de paramétrage au démarrage évitent une bonne partie des corrections ultérieures.
 
 ### <span class="tag tag-result">Résultat concret</span>
 <div class="stats-row">
   <div class="stat-card">
-    <span class="stat-value">90-95 %</span>
-    <span class="stat-label">de précision sur du français parlé en visio</span>
+    <span class="stat-value">À tester</span>
+    <span class="stat-label">la précision sur vos propres réunions, avec votre vocabulaire</span>
   </div>
   <div class="stat-card">
     <span class="stat-value">2 à 5 min</span>
@@ -90,7 +90,7 @@ Un point mérite d'être anticipé : le vocabulaire propre à votre métier. La 
   </div>
 </div>
 
-Si la génération de texte par IA est encore un terrain neuf pour vous, notre guide sur [l'IA générative en entreprise](/articles/ia-generative/) explique ce que ces modèles savent — et ne savent pas — faire.
+Si la génération de texte par IA est encore un terrain neuf pour vous, notre guide sur [l'IA générative en entreprise](/articles/ia-generative/) explique ce que ces modèles savent et ne savent pas faire.
 
 ## Quel outil choisir en 2026 et à quel prix ? <a id="section-3"></a>
 
@@ -118,7 +118,7 @@ Posez-vous trois questions avant de comparer les tarifs.
 
 </div>
 
-Les tarifs annoncés le sont généralement en facturation annuelle ; le mensuel coûte 20 à 30 % de plus. Dans une PME, l'abonnement ne se justifie souvent que pour deux ou trois personnes — celles qui animent les réunions — et non pour toute l'équipe.
+Les tarifs annoncés le sont généralement en facturation annuelle ; le mensuel coûte 20 à 30 % de plus. Dans une PME, l'abonnement ne se justifie souvent que pour deux ou trois personnes (celles qui animent les réunions), et non pour toute l'équipe.
 
 Le raisonnement est le même que pour le choix d'une plateforme d'automatisation : nous l'avions détaillé dans notre comparatif [Make vs Zapier pour les PME](/articles/make-vs-zapier/), où l'hébergement européen pèse également lourd dans l'arbitrage.
 
@@ -133,7 +133,7 @@ Une fois le compte rendu automatisé, un piège se referme : l'équipe reçoit u
 Il faut brancher la sortie de l'outil de réunion sur l'entrée de votre outil de travail. Concrètement, avec Make ou n8n :
 
 - **Déclencheur** : un nouveau compte rendu est disponible (via l'intégration native de l'outil, un webhook ou simplement l'email envoyé automatiquement).
-- **Extraction** : un module d'IA relit le compte rendu et renvoie une liste structurée — intitulé de l'action, personne responsable, date limite si elle a été prononcée.
+- **Extraction** : un module d'IA relit le compte rendu et renvoie une liste structurée : intitulé de l'action, personne responsable, date limite si elle a été prononcée.
 - **Création** : chaque ligne devient une tâche dans Notion, Trello, Asana, ClickUp ou une base Airtable, assignée à la bonne personne.
 - **Boucle de rappel** : les tâches sans échéance ou non clôturées au bout de sept jours remontent dans un message récapitulatif, envoyé à l'animateur de la réunion.
 
@@ -155,7 +155,7 @@ Cette dernière boucle est la moins spectaculaire et la plus utile : c'est elle 
   </div>
 </div>
 
-Si vous suivez déjà vos indicateurs dans un tableau partagé, ces actions viennent naturellement l'alimenter — nombre de décisions prises, taux de clôture, délai moyen de traitement. La mécanique est la même que celle décrite dans notre article sur [Google Sheets automatisé](/articles/automatisation-google-sheets/). C'est typiquement le genre de chaîne que nous mettons en place dans notre service d'[automatisation des workflows et processus](/services/automatisation-workflows-processus/), et la mise en forme du compte rendu final relève de la [génération de documents](/services/generation-documents/).
+Si vous suivez déjà vos indicateurs dans un tableau partagé, ces actions viennent naturellement l'alimenter : nombre de décisions prises, taux de clôture, délai moyen de traitement. La mécanique est la même que celle décrite dans notre article sur [Google Sheets automatisé](/articles/automatisation-google-sheets/). C'est typiquement le genre de chaîne que nous mettons en place dans notre service d'[automatisation des workflows et processus](/services/automatisation-workflows-processus/), et la mise en forme du compte rendu final relève de la [génération de documents](/services/generation-documents/).
 
 ## Que dit la loi française sur l'enregistrement des réunions ? <a id="section-5"></a>
 
@@ -167,7 +167,7 @@ C'est le point que les outils passent sous silence et que les dirigeants découv
 ### <span class="tag tag-solution">La solution automatisée</span>
 Quatre précautions suffisent dans la grande majorité des cas, et elles se mettent en place une seule fois.
 
-- **Informer avant de démarrer.** Une phrase d'ouverture systématique — « cette réunion est transcrite automatiquement, le résumé vous sera envoyé » — plus une mention dans l'invitation du calendrier. C'est l'essentiel, et c'est gratuit.
+- **Informer avant de démarrer.** Une phrase d'ouverture systématique (« cette réunion est transcrite automatiquement, le résumé vous sera envoyé »), plus une mention dans l'invitation du calendrier. C'est l'essentiel, et c'est gratuit.
 - **Distinguer l'interne de l'externe.** Pour les réunions internes, l'intérêt légitime de l'employeur peut servir de base légale, à condition de l'avoir formalisé. Pour un rendez-vous client ou un entretien avec un tiers, demandez un accord explicite avant d'activer l'outil.
 - **Limiter la conservation.** Effacer l'audio après transcription et fixer une durée de conservation des comptes rendus. Beaucoup d'outils le proposent en paramètre ; une automatisation peut aussi purger les fichiers passé un délai.
 - **Consulter le CSE si vous en avez un.** Tout dispositif pouvant servir à évaluer ou surveiller les salariés doit être présenté aux représentants du personnel avant déploiement.
@@ -181,7 +181,7 @@ Un principe simple pour trancher les cas limites : n'utilisez jamais une transcr
 |---|---|---|
 | Réunion d'équipe interne récurrente | Mention dans l'invitation + annonce orale | 5 min, une fois |
 | Rendez-vous client ou prospect | Accord explicite demandé au début de l'appel | 10 secondes par appel |
-| Entretien RH ou évaluation | Ne pas transcrire automatiquement | — |
+| Entretien RH ou évaluation | Ne pas transcrire automatiquement | Aucun |
 | Entreprise avec CSE | Information-consultation avant déploiement | Un point à l'ordre du jour |
 
 </div>
@@ -211,7 +211,7 @@ La démarche rejoint celle décrite dans notre article sur [l'AI Act et les PME]
 
 Si vous n'avez encore rien automatisé dans votre entreprise, commencez plutôt par les [premiers pas pour automatiser sans coder](/articles/par-ou-commencer-pour-automatiser/) : la chaîne décrite ici suppose que vous soyez déjà à l'aise avec un outil comme Make.
 
-Chez YanaLabs, nous proposons un audit gratuit de 30 minutes pour regarder vos réunions récurrentes, estimer le temps réellement récupérable et vous laisser un plan d'action concret — que vous poursuiviez avec nous ou non.
+Chez YanaLabs, nous proposons un diagnostic offert de 30 minutes pour regarder vos réunions récurrentes, estimer le temps réellement récupérable et vous laisser un plan d'action concret, que vous poursuiviez avec nous ou non.
 
 *Cet article a une vocation informative et ne constitue pas un conseil juridique. Les tarifs cités sont des ordres de grandeur observés en 2026 et évoluent : vérifiez-les auprès des éditeurs avant de vous engager.*
 
@@ -224,11 +224,11 @@ Chez YanaLabs, nous proposons un audit gratuit de 30 minutes pour regarder vos r
   </div>
   <div class="accordion-item">
     <button class="accordion-trigger" data-acc>La transcription fonctionne-t-elle bien en français ?<span class="accordion-arrow">▾</span></button>
-    <div class="accordion-body"><p>Oui. Les moteurs actuels atteignent 90 à 95 % de précision sur du français parlé en visio. Les erreurs restantes concernent surtout les noms propres, les sigles internes et le vocabulaire métier — et se corrigent en renseignant un lexique personnalisé au démarrage. En revanche, la qualité chute nettement avec un micro unique dans une salle où plusieurs personnes se coupent la parole.</p></div>
+    <div class="accordion-body"><p>Oui, les moteurs actuels transcrivent bien le français parlé en visio. Testez toutefois l'outil sur une de vos réunions avant de payer. Les erreurs restantes concernent surtout les noms propres, les sigles internes et le vocabulaire métier, et se corrigent en renseignant un lexique personnalisé au démarrage. En revanche, la qualité chute nettement avec un micro unique dans une salle où plusieurs personnes se coupent la parole.</p></div>
   </div>
   <div class="accordion-item">
     <button class="accordion-trigger" data-acc>Combien coûte l'automatisation complète pour une PME ?<span class="accordion-arrow">▾</span></button>
-    <div class="accordion-body"><p>L'abonnement à l'outil de transcription représente 15 à 20 € par mois et par utilisateur, et deux ou trois licences suffisent le plus souvent — celles des personnes qui animent les réunions. À cela s'ajoute la plateforme d'automatisation, entre 10 et 30 € par mois selon le volume. La construction du scénario de création de tâches demande deux à trois heures, une seule fois.</p></div>
+    <div class="accordion-body"><p>L'abonnement à l'outil de transcription représente 15 à 20 € par mois et par utilisateur, et deux ou trois licences suffisent le plus souvent : celles des personnes qui animent les réunions. À cela s'ajoute la plateforme d'automatisation, entre 10 et 30 € par mois selon le volume. La construction du scénario de création de tâches demande deux à trois heures, une seule fois.</p></div>
   </div>
   <div class="accordion-item">
     <button class="accordion-trigger" data-acc>Puis-je utiliser un compte rendu automatique comme preuve en cas de litige ?<span class="accordion-arrow">▾</span></button>

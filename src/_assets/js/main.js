@@ -650,3 +650,48 @@ if (soundBtn && video) {
   });
 
 }
+
+/* --- HERO : grille lumineuse ----------------------------- */
+/* Déplace le halo de .hero-grid : il se promène seul, et suit le curseur quand
+   la souris survole le hero. Réglages : SPEED (vitesse de promenade), EASE (réactivité). */
+(function initHeroGrid() {
+  const grid = document.getElementById('heroGrid');
+  if (!grid) return;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const hero = grid.closest('.hero');
+  const SPEED = 1;
+  const EASE = 0.12;
+  const mouse = { x: 0, y: 0, active: false };
+  let gx = 0.5, gy = 0.4, visible = true, running = false;
+
+  hero.addEventListener('pointermove', (e) => {
+    if (e.pointerType !== 'mouse') return;
+    const r = hero.getBoundingClientRect();
+    mouse.x = (e.clientX - r.left) / r.width;
+    mouse.y = (e.clientY - r.top) / r.height;
+    mouse.active = true;
+  });
+  hero.addEventListener('pointerleave', () => { mouse.active = false; });
+
+  function frame(ms) {
+    if (!visible || document.hidden) { running = false; return; }
+    const t = (ms / 1000) * SPEED;
+    const tx = mouse.active ? mouse.x : 0.5 + 0.36 * Math.sin(t * 0.7);
+    const ty = mouse.active ? mouse.y : 0.45 + 0.28 * Math.sin(t * 1.0 + 1);
+    gx += (tx - gx) * EASE;
+    gy += (ty - gy) * EASE;
+    grid.style.setProperty('--mx', (gx * 100).toFixed(2) + '%');
+    grid.style.setProperty('--my', (gy * 100).toFixed(2) + '%');
+    requestAnimationFrame(frame);
+  }
+  function start() {
+    if (!running && visible && !document.hidden) { running = true; requestAnimationFrame(frame); }
+  }
+  // L'animation s'arrête quand le hero sort de l'écran ou que l'onglet est masqué.
+  new IntersectionObserver((entries) => {
+    visible = entries[0].isIntersecting;
+    start();
+  }).observe(hero);
+  document.addEventListener('visibilitychange', start);
+  start();
+})();

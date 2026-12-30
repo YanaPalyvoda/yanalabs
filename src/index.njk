@@ -1,10 +1,10 @@
 ---
 layout: base.njk
-title: "YanaLabs — Automatisation No-Code TPE/PME Île-de-France"
-description: "YanaLabs automatise vos devis, relances et CRM grâce au no-code (Make, Airtable). Audit gratuit et sans engagement pour TPE/PME en Île-de-France."
+title: "YanaLabs - Automatisation No-Code TPE/PME Île-de-France"
+description: "YanaLabs automatise vos devis, relances et CRM grâce au no-code (Make, Airtable). Diagnostic gratuit et sans engagement pour TPE/PME en Île-de-France."
 # Modifications 20260424 par Openclaw — active le schema FAQPage dans base.njk
 faqPage: true
-reviewSchema: true
+reviewSchema: false
 ---
 
   <!-- ====================================================
@@ -12,13 +12,13 @@ reviewSchema: true
     ===================================================== -->
     <section class="hero" id="hero">
       <div class="hero-bg">
-        <div class="hero-radial-1"></div>
-        <div class="hero-radial-2"></div>
+        <!-- Fond dynamique : grille de points éclairée par un halo mobile (voir .hero-grid dans style.css et initHeroGrid dans main.js) -->
+        <div class="hero-grid" id="heroGrid"><div class="hero-grid-glow"></div></div>
       </div>
       <div class="hero-content">
 
 
-          <span class="badge">⚡ Audit gratuit</span>
+          <span class="badge">⚡ Diagnostic offert</span>
           <span class="hero-kicker">Automatisation No-Code pour TPE/PME</span>
 
 
@@ -29,13 +29,13 @@ reviewSchema: true
 
         <!-- Subtitle -->
         <p class="hero-subtitle">
-          Nous automatisons vos processus pour vous permettre de vous concentrer sur la croissance de votre activité.
+          Nous automatisons vos e-mails, factures et relances, nous formons votre équipe, et nous restons là après.
         </p>
 
         <!-- CTA -->
         <div class="hero-cta">
           <a href="https://calendly.com/yanalabs/30min" target="_blank" rel="nofollow noopener" class="btn btn-gradient">
-            Obtenir mon plan d’automatisation gratuit
+            Obtenir mon plan d’automatisation offert
           </a>
         </div>
         <div class="hero-services-wrap">
@@ -68,22 +68,22 @@ reviewSchema: true
           <div class="step-card">
             
             <div class="step-number">1</div>
-            <h3>Premier contact</h3>
-            <p>Un échange téléphonique pour comprendre vos enjeux, votre activité et vos besoins en automatisation. Rapide et sans engagement.</p>
+            <h3>Prise de rendez-vous</h3>
+            <p>Vous choisissez un créneau en ligne et vous nous dites en quelques mots ce qui vous prend trop de temps. Rapide et sans engagement.</p>
           </div>
 
           <div class="step-card">
             
             <div class="step-number">2</div>
-            <h3>Audit gratuit</h3>
-            <p>Nous analysons ensemble vos processus pour identifier les tâches récurrentes, pénibles et facilement automatisables. Un diagnostic complet et gratuit.</p>
+            <h3>Diagnostic offert</h3>
+            <p>En 30 minutes, nous passons en revue votre quotidien et repérons ensemble les 3 tâches à automatiser en priorité.</p>
           </div>
 
           <div class="step-card">
             
             <div class="step-number">3</div>
             <h3>Plan d'automatisation personnalisé</h3>
-            <p>Vous recevez une proposition détaillée des automatisations possibles, des outils recommandés et des gains de temps estimés pour chaque processus.</p>
+            <p>Vous recevez une proposition claire d'une page : les 3 automatisations prioritaires, les outils recommandés, le temps gagné estimé et le prix.</p>
           </div>
 
           <div class="step-card">
@@ -104,7 +104,7 @@ reviewSchema: true
             
             <div class="step-number">6</div>
             <h3>Suivi et maintenance</h3>
-            <p>Un mois de maintenance gratuite pour ajuster, optimiser et vous accompagner. Puis un abonnement mensuel incluant suivi, ajustements et support sur le long terme.</p>
+            <p>Un mois de maintenance offert pour ajuster, optimiser et vous accompagner. Puis un abonnement mensuel incluant suivi, ajustements et support sur le long terme.</p>
           </div>
 
         </div>
@@ -188,7 +188,7 @@ reviewSchema: true
                     </svg>
                   </div>
                   <div class="task-info">
-                    <div class="task-name" id="name-2">Relancer impayé — Facture #42</div>
+                    <div class="task-name" id="name-2">Relancer impayé : Facture #42</div>
                     <div class="task-sub">Rappel de paiement envoyé au client</div>
                   </div>
                   <span class="tag tag-auto">auto</span>
@@ -270,7 +270,7 @@ reviewSchema: true
           </div>
           <div class="feature-visual reveal">
             <!-- Modifié par Claude Code le 20260503 — ajout width/height pour prévenir le CLS -->
-            <img src="/images/Dashboard.webp" alt="Dashboard YanaLabs" width="2848" height="1600" loading="lazy"/>
+            <img class="dashboard-tilt" src="/images/Dashboard.webp" alt="Dashboard YanaLabs" width="2848" height="1600" loading="lazy"/>
           </div>
         </div>
 
@@ -286,14 +286,14 @@ reviewSchema: true
           </div>
           <div class="feature-visual reveal">
             <div class="tools-grid">
-              <div class="tool-card"><img src="/images/Icone-chatgpt.png" alt="ChatGPT — IA intégrée dans les automatisations no-code" width="48" height="48" /></div>
-              <div class="tool-card"><img src="/images/Icone-Airtable.jpg" alt="Airtable — base de données no-code pour TPE et PME" width="48" height="42" /></div>
-              <div class="tool-card"><img src="/images/Icone-notion.png" alt="Notion — gestion de projet connectée aux automatisations" width="48" height="48" /></div>
-              <div class="tool-card"><img src="/images/Icone-slak.webp" alt="Slack — notifications automatiques dans les workflows no-code" width="48" height="48" /></div>
-              <div class="tool-card"><img src="/images/Icone-loom.png" alt="Loom — enregistrement vidéo intégré aux processus clients" width="48" height="48" /></div>
-              <div class="tool-card"><img src="/images/Icone-google-meet.png" alt="Google Meet — planification automatique de rendez-vous" width="48" height="40" /></div>
-              <div class="tool-card"><img src="/images/icone-linkedin.png" alt="LinkedIn — automatisation de prospection et publication de contenu" width="48" height="48" /></div>
-              <div class="tool-card"><img src="/images/Icone-Miro.png" alt="Miro — cartographie des processus à automatiser" width="48" height="48" /></div>
+              <div class="tool-card"><img src="/images/Icone-chatgpt.png" alt="Logo ChatGPT" width="48" height="48" /></div>
+              <div class="tool-card"><img src="/images/Icone-Airtable.jpg" alt="Logo Airtable" width="48" height="42" /></div>
+              <div class="tool-card"><img src="/images/Icone-notion.png" alt="Logo Notion" width="48" height="48" /></div>
+              <div class="tool-card"><img src="/images/Icone-slak.webp" alt="Logo Slack" width="48" height="48" /></div>
+              <div class="tool-card"><img src="/images/Icone-loom.png" alt="Logo Loom" width="48" height="48" /></div>
+              <div class="tool-card"><img src="/images/Icone-google-meet.png" alt="Logo Google Meet" width="48" height="40" /></div>
+              <div class="tool-card"><img src="/images/icone-linkedin.png" alt="Logo LinkedIn" width="48" height="48" /></div>
+              <div class="tool-card"><img src="/images/Icone-Miro.png" alt="Logo Miro" width="48" height="48" /></div>
             </div>
           </div>
         </div>
@@ -322,9 +322,9 @@ reviewSchema: true
             <h2>Inscription automatique des nouveaux clients</h2>
             <p>Dès qu'un prospect remplit un formulaire, il est automatiquement
             ajouté au CRM, une tâche de suivi est créée et un email de
-            bienvenue est envoyé — sans aucune action manuelle.</p>
+            bienvenue est envoyé, sans aucune action manuelle.</p>
             <ul class="cu-gains">
-              <li>⏱️ 2h économisées par semaine</li>
+              <li>⏱️ Jusqu'à 3h économisées par semaine</li>
               <li>✅ Zéro oubli de suivi</li>
               <li>📩 Réponse client instantanée</li>
             </ul>
@@ -337,7 +337,7 @@ reviewSchema: true
         <!-- Node 1: Trigger -->
         <div class="wf-node">
           <div class="wf-node-icon wf-icon-purple">
-            <img src="/images/Icone-Form.png" alt="Formulaire — déclencheur d'automatisation Make no-code" width="36" height="36" />
+            <img src="/images/Icone-Form.png" alt="Icône formulaire" width="36" height="36" />
           </div>
           <div class="wf-node-text">
             <span class="wf-node-title">Nouveau client inscrit</span>
@@ -365,7 +365,7 @@ reviewSchema: true
         <!-- Node 3: Créer nouveau client -->
         <div class="wf-node">
           <div class="wf-node-icon wf-icon-color">
-            <img src="/images/Icone-Airtable.png" alt="Airtable — stockage automatique des données clients no-code" width="36" height="24" />
+            <img src="/images/Icone-Airtable.png" alt="Logo Airtable" width="36" height="24" />
           </div>
           <div class="wf-node-text">
             <span class="wf-node-title">Créer un nouveau client</span>
@@ -377,7 +377,7 @@ reviewSchema: true
         <!-- Node 4: Rédiger un email -->
         <div class="wf-node">
           <div class="wf-node-icon wf-icon-green">
-            <img src="/images/Icone-chatgpt.png" alt="ChatGPT — traitement IA dans le workflow d'automatisation" width="36" height="36" />
+            <img src="/images/Icone-chatgpt.png" alt="Logo ChatGPT" width="36" height="36" />
           </div>
           <div class="wf-node-text">
             <span class="wf-node-title">Rédiger un email</span>
@@ -389,7 +389,7 @@ reviewSchema: true
         <!-- Node 5: Email de bienvenue -->
         <div class="wf-node">
           <div class="wf-node-icon wf-icon-blue">
-            <img src="/images/Icone-mail.png" alt="Email — envoi automatique de notifications et relances clients" width="36" height="36" />
+            <img src="/images/Icone-mail.png" alt="Icône e-mail" width="36" height="36" />
           </div>
           <div class="wf-node-text">
             <span class="wf-node-title">Email de bienvenue</span>
@@ -411,8 +411,8 @@ reviewSchema: true
             <p>Le système détecte les factures impayées et envoie des relances
             progressives et personnalisées par email, sans intervention humaine.</p>
             <ul class="cu-gains">
-              <li>⏱️ 3h économisées par semaine</li>
-              <li>💶 Réduction des impayés de 40%</li>
+              <li>⏱️ Jusqu'à 4h économisées par semaine</li>
+              <li>💶 Des relances envoyées à temps</li>
               <li>😌 Moins de stress administratif</li>
             </ul>
           </div>
@@ -424,7 +424,7 @@ reviewSchema: true
               <!-- Node 1: Google Sheets -->
               <div class="wf-node">
                 <div class="wf-node-icon wf-icon-color">
-                  <img src="/images/icone-googlesheet.webp" alt="Google Sheets — synchronisation automatique des données PME" width="36" height="36" />
+                  <img src="/images/icone-googlesheet.webp" alt="Logo Google Sheets" width="36" height="36" />
                 </div>
                 <div class="wf-node-text">
                   <span class="wf-node-title">Récupération des factures impayées</span>
@@ -436,7 +436,7 @@ reviewSchema: true
               <!-- Node 2: Make orchestration -->
               <div class="wf-node">
                 <div class="wf-node-icon wf-icon-color">
-                  <img src="/images/Icone-make.png" alt="Make — outil d'automatisation no-code pour TPE et PME" width="36" height="36" />
+                  <img src="/images/Icone-make.png" alt="Logo Make" width="36" height="36" />
                 </div>
                 <div class="wf-node-text">
                   <span class="wf-node-title">Orchestration</span>
@@ -448,7 +448,7 @@ reviewSchema: true
               <!-- Node 3: Gmail relance 1 -->
               <div class="wf-node">
                 <div class="wf-node-icon wf-icon-color">
-                  <img src="/images/Icone-gmail.webp" alt="Gmail — envoi automatique d'emails personnalisés no-code" width="36" height="36" />
+                  <img src="/images/Icone-gmail.webp" alt="Logo Gmail" width="36" height="36" />
                 </div>
                 <div class="wf-node-text">
                   <span class="wf-node-title">1ère relance personnalisée</span>
@@ -460,7 +460,7 @@ reviewSchema: true
               <!-- Node 4: Gmail relance 2 -->
               <div class="wf-node">
                 <div class="wf-node-icon wf-icon-color">
-                  <img src="/images/Icone-gmail.webp" alt="Gmail — envoi automatique d'emails personnalisés no-code" width="36" height="36" />
+                  <img src="/images/Icone-gmail.webp" alt="Logo Gmail" width="36" height="36" />
                 </div>
                 <div class="wf-node-text">
                   <span class="wf-node-title">2ème relance</span>
@@ -472,7 +472,7 @@ reviewSchema: true
               <!-- Node 5: Gmail relance 3 -->
               <div class="wf-node">
                 <div class="wf-node-icon wf-icon-color">
-                  <img src="/images/Icone-gmail.webp" alt="Gmail — envoi automatique d'emails personnalisés no-code" width="36" height="36" />
+                  <img src="/images/Icone-gmail.webp" alt="Logo Gmail" width="36" height="36" />
                 </div>
                 <div class="wf-node-text">
                   <span class="wf-node-title">3ème relance</span>
@@ -484,7 +484,7 @@ reviewSchema: true
               <!-- Node 6: Calendar -->
               <div class="wf-node">
                 <div class="wf-node-icon wf-icon-color">
-                  <img src="/images/icone-calendar.png" alt="Google Agenda — planification automatique de rendez-vous clients" width="36" height="36" />
+                  <img src="/images/icone-calendar.png" alt="Logo Google Agenda" width="36" height="36" />
                 </div>
                 <div class="wf-node-text">
                   <span class="wf-node-title">Call avec client ajouté dans l'agenda</span>
@@ -505,8 +505,8 @@ reviewSchema: true
             <h2>Assistant Vocal : votre standard intelligent 24/7</h2>
             <p>Dès qu'un appel arrive en votre absence, l'agent vocal prend le relais pour informer, filtrer et qualifier la demande sans aucune intervention de votre part.</p>
             <ul class="cu-gains">
-              <li>⏱️ 4h économisées par semaine</li>
-              <li>✅ 100% de joignabilité</li>
+              <li>⏱️ Jusqu'à 2h économisées par semaine</li>
+              <li>✅ Répond 24h/24</li>
               <li>🚀 Qualification immédiate</li>
             </ul>
           </div>
@@ -530,7 +530,7 @@ reviewSchema: true
               <!-- Node 2: Analyse de l'intention -->
               <div class="wf-node">
                 <div class="wf-node-icon wf-icon-green">
-                  <img src="/images/Icone-chatgpt.png" alt="ChatGPT — analyse de l'intention vocale par IA" width="36" height="36" />
+                  <img src="/images/Icone-chatgpt.png" alt="Logo ChatGPT" width="36" height="36" />
                 </div>
                 <div class="wf-node-text">
                   <span class="wf-node-title">Analyse de l'intention</span>
@@ -554,7 +554,7 @@ reviewSchema: true
               <!-- Node 4: Collecte de données -->
               <div class="wf-node">
                 <div class="wf-node-icon wf-icon-color">
-                  <img src="/images/Icone-Airtable.png" alt="Airtable — collecte et stockage des données prospects" width="36" height="24" />
+                  <img src="/images/Icone-Airtable.png" alt="Logo Airtable" width="36" height="24" />
                 </div>
                 <div class="wf-node-text">
                   <span class="wf-node-title">Collecte de données</span>
@@ -652,7 +652,7 @@ reviewSchema: true
       <div class="container">
         <div class="contact-inner">
           <div class="reveal">
-            <span class="badge">📅 Votre audit gratuit commence ici</span>
+            <span class="badge">📅 Votre diagnostic offert commence ici</span>
             <h2>Comment peut-on vous aider aujourd'hui&nbsp;?</h2>
           </div>
           <!-- Modifications 20260424 par Openclaw — action= inutile (JS intercepte via e.preventDefault) -->
@@ -715,25 +715,13 @@ reviewSchema: true
             <p>Et si l'automatisation devenait votre meilleur collaborateur&nbsp;?</p>
             <p>Beaucoup d'entrepreneurs perdent des heures sur des tâches répétitives faute d'un accompagnement concret. Je m'appelle Yana, experte en automatisation no-code basée en Île-de-France.</p>
             <p>Après avoir déployé des solutions au sein d'Enedis et du Crédit Agricole CIB, j'applique ces mêmes standards aux TPE et PME&nbsp;: des automatisations fiables, sur-mesure et conformes RGPD avec Make et Airtable, pendant que vous vous concentrez sur votre cœur de métier.</p>
-            <!-- CERTIFICATIONS PILLS -->
-            <div class="certifications">
-              <span class="cert-pill">✓ Make Certified</span>
-              <span class="cert-pill">✓ Airtable Expert</span>
-              <span class="cert-pill">✓ Google AI Certified</span>
-            </div>
-            <!-- Badges de certification : retirer "about-certs--hidden" pour afficher -->
-            <div class="about-certs about-certs--hidden">
-              <img src="/images/cert-1.png" alt="Certification Make — expert automatisation no-code YanaLabs" width="80" height="80" loading="lazy" />
-              <img src="/images/cert-2.png" alt="Certification Airtable — expert base de données no-code YanaLabs" width="80" height="80" loading="lazy" />
-              <img src="/images/cert-3.png" alt="Certification no-code — Yana Palyvoda, YanaLabs Île-de-France" width="80" height="80" loading="lazy" />
-              <img src="/images/cert-4.png" alt="Certification automatisation — YanaLabs, solutions no-code PME" width="80" height="80" loading="lazy" />
-            </div>
+            <a class="btn btn-gradient" style="max-width:100%;white-space:normal;text-align:center" href="/a-propos/">Voir mon parcours et mes certificats</a>
           </div>
           <div class="about-photo reveal">
             <!-- Modifié par Claude Code le 20260503 — ajout width/height pour prévenir le CLS -->
-            <img src="/images/aboutme.webp" alt="Yana Palyvoda, fondatrice de YanaLabs — experte automatisation no-code Île-de-France" width="992" height="1056" loading="lazy"/>
+            <img src="/images/aboutme.webp" alt="Yana Palyvoda, fondatrice de YanaLabs" width="992" height="1056" loading="lazy"/>
             <div class="about-photo-caption">
-              <p class="about-photo-name"><strong>Yana PALYVODA</strong> — Fondatrice YanaLabs, Île-de-France</p>
+              <p class="about-photo-name"><strong>Yana PALYVODA</strong>, fondatrice YanaLabs, Île-de-France</p>
               <a href="https://www.linkedin.com/in/yana-palyvoda" target="_blank" rel="nofollow noopener">
 
                 Mon profil LinkedIn
@@ -753,6 +741,16 @@ reviewSchema: true
           <h2>Trouvez les réponses à vos questions</h2>
         </div>
         <div class="faq-list-full reveal">
+
+            <div class="accordion-item">
+              <button class="accordion-trigger">
+                Qui est YanaLabs&nbsp;?
+                <span class="accordion-arrow">▾</span>
+              </button>
+              <div class="accordion-body">
+                <p>YanaLabs est une agence d'automatisation et d'IA pour les TPE et PME, fondée par Yana Palyvoda et basée en Seine-Saint-Denis. Elle automatise les e-mails, devis, factures, relances et saisies avec Make, Airtable, l'IA et d'autres outils adaptés à chaque entreprise. Elle intervient en Île-de-France et partout en France. La mise en place prend 4 semaines, à partir de 1 800 € HT, après un diagnostic offert de 30 minutes.</p>
+              </div>
+            </div>
 
             <div class="accordion-item">
               <button class="accordion-trigger">
@@ -790,7 +788,7 @@ reviewSchema: true
                 <span class="accordion-arrow">▾</span>
               </button>
               <div class="accordion-body">
-                <p>La mise en place prend 1 à 3 semaines. Ensuite, les automatisations tournent seules.</p>
+                <p>La mise en place prend 4 semaines. Ensuite, les automatisations tournent seules.</p>
               </div>
             </div>
 

@@ -6,10 +6,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 
   <!-- Title & SEO -->
-  <title>{{ title if title else "YanaLabs — Automatisation No-Code pour TPE/PME" }}</title>
-  <meta name="description" content="{{ description if description else 'YanaLabs automatise vos tâches répétitives grâce au no-code (Make, Airtable). Solutions sur-mesure pour TPE et PME en Île-de-France. Audit gratuit et sans engagement.' }}"/>
+  <title>{{ title if title else "YanaLabs - Automatisation No-Code pour TPE/PME" }}</title>
+  <meta name="description" content="{{ description if description else 'YanaLabs automatise vos tâches répétitives grâce au no-code (Make, Airtable). Solutions sur-mesure pour TPE et PME en Île-de-France. Diagnostic gratuit et sans engagement.' }}"/>
   <meta name="robots" content="{{ 'noindex, follow' if noindex else 'index, follow' }}"/>
-  <meta name="author" content="{{ 'Yana Palyvoda — YanaLabs' if layout != 'article.njk' else 'Yana Palyvoda' }}" />
+  <meta name="author" content="{{ 'Yana Palyvoda - YanaLabs' if layout != 'article.njk' else 'Yana Palyvoda' }}" />
 
   <!-- Google Search Console -->
   <meta name="google-site-verification" content="4tieIsBN1eoDg9byDy2QbCu4C-a-igZP4kb3Ji6GqEc"/>
@@ -18,10 +18,10 @@
   <link rel="canonical" href="https://yanalabs.fr{{ page.url }}"/>
 
   <!-- RSS Autodiscovery -->
-  <link rel="alternate" type="application/rss+xml" title="YanaLabs — Actualités IA & Automatisation" href="https://yanalabs.fr/feed.xml"/>
+  <link rel="alternate" type="application/rss+xml" title="YanaLabs - Actualités IA & Automatisation" href="https://yanalabs.fr/feed.xml"/>
 
   <!-- Open Graph (Facebook, LinkedIn) -->
-  <meta property="og:title" content="{{ title if title else 'YanaLabs — Automatisation No-Code' }}"/>
+  <meta property="og:title" content="{{ title if title else 'YanaLabs - Automatisation No-Code' }}"/>
   <meta property="og:description" content="{{ description if description else 'Gagnez du temps avec des automatisations no-code sur mesure.' }}"/>
   <meta property="og:type" content="{{ 'article' if layout == 'article.njk' else 'website' }}"/>
   <meta property="og:url" content="https://yanalabs.fr{{ page.url }}"/>
@@ -36,14 +36,14 @@
   <meta property="og:image:height" content="630"/>
   {% endif %}
   <meta property="og:image:type" content="{{ 'image/webp' if '.webp' in ogImagePath else ('image/jpeg' if '.jp' in ogImagePath else 'image/png') }}"/>
-  <meta property="og:image:alt" content="{{ title if title else 'YanaLabs — Automatisation No-Code pour TPE/PME' }}"/>
+  <meta property="og:image:alt" content="{{ title if title else 'YanaLabs - Automatisation No-Code pour TPE/PME' }}"/>
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image"/>
   <meta name="twitter:title" content="{{ title if title else 'YanaLabs' }}"/>
   <meta name="twitter:description" content="{{ description if description else 'Automatisation no-code pour TPE/PME' }}"/>
   <meta name="twitter:image" content="{{ 'https://yanalabs.fr' + image if image else 'https://yanalabs.fr/images/og-image.png' }}"/>
-  <meta name="twitter:image:alt" content="{{ title if title else 'YanaLabs — Automatisation No-Code pour TPE/PME' }}"/>
+  <meta name="twitter:image:alt" content="{{ title if title else 'YanaLabs - Automatisation No-Code pour TPE/PME' }}"/>
 
   <!-- Favicon & PWA -->
   <link rel="icon" type="image/png" href="/images/Favicon.png"/>
@@ -52,8 +52,8 @@
   <meta name="theme-color" content="#573e69"/>
 
   <!-- Modifié par Claude Code le 20260503 — CSS en premier pour découverte anticipée par le navigateur -->
-  <link rel="preload" href="/css/style.css" as="style"/>
-  <link rel="stylesheet" href="/css/style.css"/>
+  <link rel="preload" href="/css/style.css?v=20261229" as="style"/>
+  <link rel="stylesheet" href="/css/style.css?v=20261229"/>
 
   <!-- Modifications 20260713 par Claude — sans JavaScript, les animations .reveal/.step-card
        laissaient le contenu invisible (opacity:0). Fallback : tout afficher si JS désactivé. -->
@@ -86,7 +86,7 @@
       </a>
       <ul class="navbar-links">
         <li><a href="/#notre-demarche">Notre démarche</a></li>
-        <li><a href="/#about">À propos</a></li>
+        <li><a href="/a-propos/">À propos</a></li>
         <li><a href="/#faq">FAQ</a></li>
         <li><a href="/services/">Services</a></li>
         <li><a href="/actualites/">Actualités</a></li>
@@ -104,7 +104,7 @@
   <div class="mobile-menu" id="mobileMenu">
     <button class="mobile-menu-close" id="mobileClose" aria-label="Fermer">✕</button>
     <a href="/#notre-demarche">Notre démarche</a>
-    <a href="/#about">À propos</a>
+    <a href="/a-propos/">À propos</a>
     <a href="/#faq">FAQ</a>
     <a href="/services/">Services</a>
     <!-- Modifications 20260424 par Openclaw -->
@@ -130,7 +130,7 @@
         </div>
         <ul class="footer-links">
           <li><a href="/#notre-demarche">Notre démarche</a></li>
-          <li><a href="/#about">À propos</a></li>
+          <li><a href="/a-propos/">À propos</a></li>
           <li><a href="/#faq">FAQ</a></li>
           <li><a href="/services/">Services</a></li>
           <li><a href="/actualites/">Actualités</a></li>
@@ -231,10 +231,10 @@
         "url": "https://yanalabs.fr",
         "logo": "https://yanalabs.fr/images/logoNew.png",
         "image": "https://yanalabs.fr/images/og-image.png",
-        "description": "YanaLabs automatise les tâches répétitives des TPE et PME grâce au no-code (Make, Airtable). Solutions sur-mesure en Île-de-France.",
+        "description": "YanaLabs est une agence d'automatisation et d'IA pour les TPE et PME, fondée par Yana Palyvoda et basée en Seine-Saint-Denis. Elle automatise les e-mails, devis, factures, relances et saisies avec Make, Airtable, l'IA et d'autres outils adaptés à chaque entreprise. Elle intervient en Île-de-France et partout en France. La mise en place prend 4 semaines, à partir de 1 800 € HT, après un diagnostic offert de 30 minutes.",
         "telephone": "+33-695580203",
         "email": "automation@yanalabs.fr",
-        "foundingDate": "2025",
+        "foundingDate": "2026-09",
         "founder": { "@id": "https://yanalabs.fr/#person" },
         "address": {
           "@type": "PostalAddress",
@@ -309,7 +309,7 @@
         "name": "Yana Palyvoda",
         "jobTitle": "Fondatrice",
         "image": "https://yanalabs.fr/images/aboutme.webp",
-        "url": "https://yanalabs.fr/#about",
+        "url": "https://yanalabs.fr/a-propos/",
         "sameAs": [
           "https://www.linkedin.com/in/yana-palyvoda"
         ],
@@ -325,6 +325,7 @@
     ]
   }
   </script>
+{% if page.url == "/" %}
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -341,17 +342,26 @@
       "@type": "Offer",
       "availability": "https://schema.org/InStock",
       "priceCurrency": "EUR",
-      "price": "0",
-      "description": "Audit gratuit et sans engagement"
+      "price": "1800",
+      "description": "À partir de 1 800 € HT, mise en place en 4 semaines. Diagnostic gratuit et sans engagement."
     }
   }
   </script>
+{% endif %}
   {% if faqPage %}
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Qui est YanaLabs ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "YanaLabs est une agence d'automatisation et d'IA pour les TPE et PME, fondée par Yana Palyvoda et basée en Seine-Saint-Denis. Elle automatise les e-mails, devis, factures, relances et saisies avec Make, Airtable, l'IA et d'autres outils adaptés à chaque entreprise. Elle intervient en Île-de-France et partout en France. La mise en place prend 4 semaines, à partir de 1 800 € HT, après un diagnostic offert de 30 minutes."
+        }
+      },
       {
         "@type": "Question",
         "name": "Faut-il des compétences techniques ?",
@@ -381,7 +391,7 @@
         "name": "Combien de temps ça va me prendre ?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "La mise en place prend 1 à 3 semaines. Ensuite, les automatisations tournent seules."
+          "text": "La mise en place prend 4 semaines. Ensuite, les automatisations tournent seules."
         }
       },
       {
@@ -419,7 +429,7 @@
       "@type": "Person",
       "@id": "https://yanalabs.fr/#person",
       "name": "Yana Palyvoda",
-      "url": "https://yanalabs.fr/#about",
+      "url": "https://yanalabs.fr/a-propos/",
       "sameAs": "https://www.linkedin.com/in/yana-palyvoda"
     },
     "publisher": {
@@ -497,7 +507,7 @@
       "@type": "Person",
       "@id": "https://yanalabs.fr/#person",
       "name": "Yana Palyvoda",
-      "url": "https://yanalabs.fr/#about"
+      "url": "https://yanalabs.fr/a-propos/"
     },
     "step": [
       {% for step in howto.steps %}

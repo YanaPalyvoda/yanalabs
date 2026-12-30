@@ -3,13 +3,13 @@ layout: article.njk
 title: "Automatisation BTP : devis auto et 5h gagnées/semaine"
 templateEngineOverride: md
 date: 2026-03-25
-updated: 2026-07-13
-description: "Artisans et PME du BTP : générez vos devis automatiquement avec Make et Airtable. Relances impayés incluses. Récupérez 5h par semaine dès le premier mois."
+updated: 2026-12-29
+description: "Artisans et PME du BTP : générez vos devis automatiquement avec Make et Airtable. Relances impayés incluses. Exemple de calcul : 5h gagnées par semaine."
 tags: ["articles", "automatisation", "BTP", "devis", "no-code"]
 categorie: "BTP"
 temps_lecture: 6
 image: /images/article1_btp.webp
-resume: "Les artisans et PME du BTP passent en moyenne 8 à 10 heures par semaine sur des tâches administratives. Avec Make et Airtable, il est possible d'automatiser la génération de devis, les relances d'impayés et le suivi client sans coder — et de récupérer 5 heures par semaine dès le premier mois."
+resume: "L'administratif prend environ huit heures par semaine aux patrons de TPE. Avec Make et Airtable, il est possible d'automatiser la génération de devis, les relances d'impayés et le suivi client sans coder. Dans notre exemple de calcul, le gain est de 5 heures par semaine."
 sommaire:
   - titre: "Le problème administratif dans le BTP"
     slug: "probleme-administratif-btp"
@@ -28,7 +28,7 @@ howto:
   totalTime: "PT5H"
   steps:
     - name: "Automatiser la génération des devis"
-      text: "Avec Airtable et Make, un devis est généré automatiquement depuis une fiche chantier : coordonnées client, prestations, montant — le PDF part en moins de 5 minutes."
+      text: "Avec Airtable et Make, un devis est généré automatiquement depuis une fiche chantier : coordonnées client, prestations, montant. Le PDF part en moins de 5 minutes."
     - name: "Mettre en place les relances d'impayés"
       text: "Configurez un scénario Make qui détecte les factures non réglées et envoie des relances personnalisées à J+7, J+14 et J+30 sans intervention manuelle."
     - name: "Centraliser le suivi client dans Airtable"
@@ -39,21 +39,21 @@ faq:
   - q: "Un artisan BTP sans compétences informatiques peut-il utiliser ces outils ?"
     a: "Oui. Make et Airtable sont conçus pour être utilisés sans coder. YanaLabs assure la mise en place complète et forme vos équipes pour gérer les flux en autonomie dès la première semaine."
   - q: "Combien de temps faut-il pour automatiser la génération de devis dans le BTP ?"
-    a: "La mise en place prend généralement 1 à 2 semaines selon la complexité de vos processus. Après déploiement, un devis est généré et envoyé en moins de 5 minutes contre 45 minutes à 1h30 en mode manuel."
+    a: "La mise en place prend 4 semaines avec YanaLabs, formation comprise. Ensuite, un devis standard est généré et envoyé en moins de 5 minutes, contre 45 minutes à 1h30 en mode manuel."
   - q: "Est-ce que l'automatisation fonctionne avec mes logiciels de facturation existants ?"
-    a: "Oui. Make s'intègre avec la plupart des logiciels de facturation utilisés dans le BTP (Batappli, EBP, Sage...) ainsi qu'avec Gmail, Outlook et les outils de signature électronique."
+    a: "Le plus souvent, oui. Make se relie aux logiciels qui ont un connecteur ou une API : vérifiez ce point pour le vôtre avant de vous lancer. Gmail, Outlook et les principaux outils de signature électronique sont pris en charge."
   - q: "Combien de temps peut-on vraiment récupérer par semaine grâce à l'automatisation ?"
-    a: "En moyenne, les artisans et PME du BTP récupèrent 5 à 8 heures par semaine sur la génération de devis, les relances d'impayés et la ressaisie de données, selon le volume d'activité."
+    a: "Dans notre exemple de calcul, environ 5 heures par semaine sur les devis, les relances, la saisie et le suivi de chantier. Le gain réel dépend de votre volume d'activité."
 ---
 
 <span id="probleme-administratif-btp"></span>
 ## Le problème administratif dans le BTP
 
-Un artisan ou une PME du BTP passe en moyenne **8 à 10 heures par semaine** sur des tâches administratives : rédiger des devis, relancer des clients, ressaisir des informations d'un logiciel à l'autre.
+L'administratif prend environ **huit heures par semaine** aux patrons de TPE, selon une [enquête menée auprès de 2 140 patrons de TPE](https://www.linfodurable.fr/les-patrons-de-tpe-jugent-la-simplification-administrative-prioritaire-selon-une-etude-50058). Dans le BTP, ce temps part surtout dans les mêmes tâches : rédiger des devis, relancer des clients, ressaisir des informations d'un logiciel à l'autre.
 
 Ce temps perdu, c'est autant de chantiers non réalisés, de prospects non rappelés, et d'énergie gaspillée sur des tâches à faible valeur ajoutée.
 
-> L'automatisation ne remplace pas votre expertise terrain — elle libère le temps que vous y consacrez inutilement.
+> L'automatisation ne remplace pas votre expertise terrain, elle libère le temps que vous y consacrez inutilement.
 
 La bonne nouvelle ? Avec les outils no-code disponibles aujourd'hui, il est possible d'automatiser la majorité de ces tâches **sans coder**, et pour un coût bien inférieur à celui d'un assistant administratif.
 
@@ -86,9 +86,9 @@ Avec un scénario Make connecté à Airtable et un outil comme Documint ou Panda
 
 ### Résultat concret
 
-- **Temps par devis :** 1h → 5 minutes
-- **Délai d'envoi :** 24h → immédiat
-- **Taux de signature :** +25% grâce à la rapidité de réponse
+- **Temps par devis standard :** 1h → 5 minutes (estimation YanaLabs)
+- **Délai d'envoi :** immédiat, dès que la demande est complète
+- **Taux de signature :** à mesurer avant et après ; répondre avant les concurrents est un avantage
 
 Pour la méthode détaillée étape par étape, consultez notre guide du [devis automatique no-code](/articles/automatiser-devis/) ou découvrez notre service de [génération automatisée de documents](/services/generation-documents/).
 
@@ -105,16 +105,16 @@ Relancer un client pour un impayé est une tâche inconfortable que beaucoup rep
 
 Avec Make connecté à votre logiciel de facturation :
 
-- **J+30 :** email de rappel cordial et automatique
-- **J+45 :** deuxième relance avec ton plus ferme
-- **J+60 :** alerte dans votre tableau de bord Airtable pour action manuelle
+- **J+7 :** email de rappel cordial et automatique
+- **J+14 :** deuxième relance avec ton plus ferme
+- **J+30 :** alerte dans votre tableau de bord Airtable pour action manuelle
 
-Chaque email est **personnalisé** avec le nom du client, le numéro de facture et le montant — il ne ressemble pas à un email automatique.
+Chaque email est **personnalisé** avec le nom du client, le numéro de facture et le montant : il ne ressemble pas à un email automatique.
 
 ### Résultat concret
 
-- **Réduction des impayés de 40%** sur les 90 premiers jours
-- **3h récupérées par semaine** sur le suivi de facturation
+- **Retards repérés dès l'échéance**, au lieu d'être découverts en fin de mois
+- **45 minutes récupérées par semaine** sur les relances, dans notre exemple de calcul
 - Zéro oubli, zéro gêne à relancer
 
 Le fonctionnement complet (scénarios J+7, J+14, J+30, modèles de messages) est détaillé dans notre guide de la [relance client automatique](/articles/automatiser-ses-relances-clients/).
@@ -144,29 +144,31 @@ Un tableau de bord Airtable <!-- lien à réactiver une fois publié : /articles
 - **Chantiers** en cours avec dates et avancement
 - **Factures** et leur état de paiement
 
-Make synchronise automatiquement toutes ces informations dès qu'une action se produit — vous n'avez plus jamais à ressaisir quoi que ce soit.
+Make synchronise automatiquement toutes ces informations dès qu'une action se produit : vous n'avez plus à les ressaisir.
 
 ---
 
 <span id="temps-gagne"></span>
 ## Combien de temps peut-on vraiment gagner ?
 
-Voici une estimation réaliste pour une PME BTP de 3 à 10 personnes :
+Voici un exemple de calcul pour une PME du BTP de 3 à 10 personnes :
 
 <!-- Modifications 20260424 par Openclaw — tableau wrappé dans .table-wrap pour style + responsive mobile -->
 <div class="table-wrap">
 
 | Tâche | Avant | Après | Gain/semaine |
 |:-----------------------|:----------:|:----------:|:---------------:|
-| Génération de devis | 5h | 30 min | **4h30** |
-| Relances impayés | 3h | 0 | **3h** |
-| Saisie données clients | 2h | 0 | **2h** |
-| Suivi chantiers | 2h | 30 min | **1h30** |
-| **Total** | **12h** | **1h** | **11h/semaine** |
+| Génération de devis | 3h | 30 min | **2h30** |
+| Relances impayés | 1h | 15 min | **45 min** |
+| Saisie données clients | 1h | 15 min | **45 min** |
+| Suivi chantiers | 1h30 | 30 min | **1h** |
+| **Total** | **6h30** | **1h30** | **5h/semaine** |
 
 </div>
 
-11 heures récupérées chaque semaine, c'est plus d'un jour de travail entier remis au service de votre cœur de métier.
+*Exemple de calcul indicatif, à refaire avec vos propres durées : le gain réel dépend de votre volume et de vos outils.*
+
+5 heures récupérées chaque semaine, c'est plus d'une demi-journée de travail remise au service de votre cœur de métier.
 
 ---
 
@@ -180,4 +182,4 @@ L'erreur classique est de vouloir tout automatiser d'un coup. La bonne approche 
 3. **Mesurer le gain** sur 4 semaines
 4. **Passer à la suivante**
 
-Chez YanaLabs, nous commençons toujours par un **audit gratuit de 30 minutes** pour identifier précisément où vous perdez le plus de temps — et vous proposer un plan d'action concret et chiffré.
+Chez YanaLabs, nous commençons toujours par un **diagnostic offert de 30 minutes** pour identifier précisément où vous perdez le plus de temps et vous proposer un plan d'action concret et chiffré.

@@ -1,0 +1,206 @@
+---
+updated: 2026-12-29
+layout: base.njk
+title: "Tableaux de bord et reporting automatiques TPE/PME - YanaLabs"
+description: "Vos indicateurs clés à jour sans ressaisie : chiffre d'affaires, devis, impayés, activité. Tableaux de bord automatiques pour TPE/PME, dès 1 800 € HT."
+permalink: /services/tableaux-de-bord-reporting-automatiques/
+faq:
+  - q: "Quels indicateurs suivre dans une TPE/PME ?"
+    a: "Les plus utiles sont le chiffre d'affaires, les devis en cours et leur taux de signature, les factures impayées et la charge de l'équipe. On retient quelques indicateurs qui guident vos décisions, pas une liste exhaustive."
+  - q: "Combien coûte un tableau de bord automatique ?"
+    a: "À partir de 1 800 € HT pour la mise en place, selon le nombre d'outils à connecter. Le devis est établi après un diagnostic gratuit de 30 minutes, sans engagement."
+  - q: "Combien de temps faut-il pour la mise en place ?"
+    a: "Comptez 4 semaines entre le diagnostic et la mise en service : cadrage, configuration, tests, puis formation de votre équipe."
+  - q: "Faut-il changer d'outils pour avoir un tableau de bord ?"
+    a: "Non. Le tableau de bord se branche sur les outils que vous utilisez déjà : les données sont récupérées automatiquement via Make, sans changer vos habitudes de travail."
+---
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Tableaux de bord et reporting automatiques",
+  "serviceType": "Tableaux de bord et reporting automatisés",
+  "description": "YanaLabs met en place des tableaux de bord automatiques pour les TPE/PME : les données de vos outils sont rassemblées via Make dans Airtable ou Google Sheets, et vos indicateurs se mettent à jour sans ressaisie.",
+  "provider": {
+    "@type": "Organization",
+    "name": "YanaLabs",
+    "url": "https://yanalabs.fr"
+  },
+  "areaServed": { "@type": "State", "name": "Île-de-France" },
+  "url": "https://yanalabs.fr/services/tableaux-de-bord-reporting-automatiques/",
+  "offers": {
+    "@type": "Offer",
+    "availability": "https://schema.org/InStock",
+    "priceCurrency": "EUR",
+    "price": "1800",
+    "description": "À partir de 1 800 € HT, mise en place en 4 semaines. Diagnostic gratuit et sans engagement."
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://yanalabs.fr/"},
+    {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://yanalabs.fr/services/"},
+    {"@type": "ListItem", "position": 3, "name": "Tableaux de bord automatiques", "item": "https://yanalabs.fr/services/tableaux-de-bord-reporting-automatiques/"}
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {%- for item in faq %}
+    {
+      "@type": "Question",
+      "name": {{ item.q | jsonify | safe }},
+      "acceptedAnswer": { "@type": "Answer", "text": {{ item.a | jsonify | safe }} }
+    }{% if not loop.last %},{% endif %}
+    {%- endfor %}
+  ]
+}
+</script>
+
+<div style="padding-top: 110px;">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Fil d'Ariane">
+      <a href="/">Accueil</a>
+      <span>›</span>
+      <a href="/services/">Services</a>
+      <span>›</span>
+      <span>Tableaux de bord automatiques</span>
+    </nav>
+  </div>
+</div>
+
+<div class="hero hero--services hero--service" style="min-height: auto; padding-top: 24px; padding-bottom: 60px;">
+  <div class="hero-content">
+    <div class="hero-badges">
+      <span class="badge">Service</span>
+    </div>
+    <h1>Tableaux de bord et reporting automatiques</h1>
+    <h2>Vos chiffres clés à jour chaque matin, sans exporter ni recopier</h2>
+    <p class="hero-subtitle">Chiffre d'affaires, devis en attente, impayés, charge de l'équipe : ces chiffres existent déjà dans vos outils, mais les rassembler prend des heures chaque mois. Nous les faisons remonter automatiquement dans un tableau de bord unique, toujours à jour.</p>
+    <div class="service-resume">
+      <strong class="service-resume-label">En résumé</strong>
+      <p>YanaLabs met en place des tableaux de bord automatiques pour les TPE/PME : Make rassemble les données de vos outils dans Airtable ou Google Sheets, et vos indicateurs se mettent à jour sans ressaisie. Mise en place en 4 semaines, à partir de 1 800 € HT, pour 4 à 6 heures gagnées par semaine.</p>
+    </div>
+    {% include "components/service-infos.njk" %}
+    <div style="margin-top:32px;">
+      <a href="https://calendly.com/yanalabs/30min" target="_blank" rel="nofollow noopener" class="btn btn-gradient">Réserver mon appel offert</a>
+    </div>
+  </div>
+</div>
+
+<div class="demarche" style="padding-bottom: 60px;">
+  <div class="container">
+    <div class="steps-grid steps-grid--one">
+      <div class="step-card visible">
+        <h3>📈 Vos indicateurs au même endroit, toujours à jour</h3>
+        <p>Facturation, devis, CRM, tableurs : les données de vos différents outils remontent automatiquement dans un seul tableau de bord. Fini les exports du lundi matin et les copier-coller de fin de mois.</p>
+      </div>
+
+      <div class="step-card visible">
+        <h3>🎯 Les bons chiffres, pas cinquante graphiques</h3>
+        <p>On choisit avec vous les quelques indicateurs qui guident vraiment vos décisions : chiffre d'affaires, devis en cours, impayés, délais. Plus de 15 ans d'expérience en Data & IA en grande entreprise, mis au service d'un tableau de bord simple et lisible.</p>
+      </div>
+
+      <div class="step-card visible">
+        <h3>📬 Un rapport qui arrive tout seul</h3>
+        <p>Chaque semaine ou chaque mois, le rapport part par e-mail aux bonnes personnes, et une alerte se déclenche dès qu'un indicateur dépasse le seuil que vous avez fixé. Vous pilotez sans aller chercher l'information.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="demarche" style="padding-top: 60px;">
+  <div class="container">
+    <div class="section-header" style="margin-bottom: 48px;">
+      <span class="badge">Comment ça marche</span>
+    </div>
+    <div class="timeline">
+      <div class="timeline-step">
+        <div class="timeline-marker">01</div>
+        <div class="timeline-content">
+          <h3>🎯 Choix des indicateurs</h3>
+          <p>Lors du diagnostic offert, on définit les chiffres qui comptent pour vous et on repère dans quels outils ils se trouvent aujourd'hui.</p>
+        </div>
+      </div>
+      <div class="timeline-step">
+        <div class="timeline-marker">02</div>
+        <div class="timeline-content">
+          <h3>🔗 Connexion des sources de données</h3>
+          <p>On relie vos outils via Make et on rassemble les données dans une base Airtable ou Google Sheets, mise à jour automatiquement.</p>
+        </div>
+      </div>
+      <div class="timeline-step">
+        <div class="timeline-marker">03</div>
+        <div class="timeline-content">
+          <h3>📊 Tableau de bord, rapports et alertes</h3>
+          <p>On construit le tableau de bord, on programme les rapports et les alertes, puis on forme votre équipe à le lire et à le faire évoluer.</p>
+        </div>
+      </div>
+    </div>
+    <div style="text-align: center; margin-top: 48px;">
+      <a href="/#demo" class="btn btn-gradient">Décrire mon projet</a>
+    </div>
+  </div>
+</div>
+
+<div class="demarche" style="padding-top: 60px;">
+  <div class="container">
+    <div class="section-header" style="margin-bottom: 32px;">
+      <span class="badge">Questions fréquentes</span>
+      <h2>Tableaux de bord automatiques : vos questions</h2>
+    </div>
+    <div class="faq-list">
+      {%- for item in faq %}
+      <div class="accordion-item">
+        <button class="accordion-trigger" data-acc>{{ item.q }}<span class="accordion-arrow">▾</span></button>
+        <div class="accordion-body"><p>{{ item.a }}</p></div>
+      </div>
+      {%- endfor %}
+    </div>
+  </div>
+</div>
+
+<div class="demarche" style="background: var(--color-bg);">
+  <div class="container">
+    <div class="section-header">
+      <h2>Aller plus loin</h2>
+      <p>Guides et services pour mieux piloter votre activité.</p>
+    </div>
+    <div class="steps-grid">
+      <div class="step-card visible">
+        <span class="badge" style="margin-bottom:12px;">Article</span>
+        <h3>Google Sheets automatisé</h3>
+        <p>Comment en finir avec les mises à jour manuelles de vos tableurs.</p>
+        <a href="/articles/automatisation-google-sheets/" class="btn btn-outline" style="margin-top:16px;">Lire le guide complet →</a>
+      </div>
+      <div class="step-card visible">
+        <span class="badge" style="margin-bottom:12px;">Article</span>
+        <h3>Par où commencer ?</h3>
+        <p>Guide pratique pour identifier les premiers processus à automatiser dans votre entreprise.</p>
+        <a href="/articles/par-ou-commencer-pour-automatiser/" class="btn btn-outline" style="margin-top:16px;">Lire le guide complet →</a>
+      </div>
+      <div class="step-card visible">
+        <span class="badge" style="margin-bottom:12px;">Service</span>
+        <h3>CRM sur mesure et suivi commercial</h3>
+        <p>La source de vos indicateurs commerciaux : prospects, devis et relances suivis au même endroit.</p>
+        <a href="/services/crm-sur-mesure-suivi-commercial/" class="btn btn-outline" style="margin-top:16px;">Voir le service →</a>
+      </div>
+    </div>
+    <nav class="article-nav" aria-label="Navigation entre services">
+      <a href="/services/crm-sur-mesure-suivi-commercial/" class="article-nav-link">
+        <span>← Service précédent</span>
+        <strong>CRM sur mesure et suivi commercial</strong>
+      </a>
+      <div></div>
+    </nav>
+  </div>
+</div>

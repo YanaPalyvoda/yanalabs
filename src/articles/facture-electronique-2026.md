@@ -4,12 +4,12 @@ title: "Facture électronique PME : obligations, dates et sanctions 2026-2027"
 templateEngineOverride: md
 description: "Facture électronique : réception obligatoire depuis le 1er septembre 2026, émission au 1er septembre 2027 pour les PME. Dates, amendes et plan d'action."
 date: 2026-06-30
-updated: 2026-11-14
+updated: 2026-12-29
 tags: ["articles", "facture électronique 2026", "facturation électronique obligatoire PME", "plateforme agréée facturation électronique", "sanctions facture électronique", "Factur-X PME", ]
 categorie: "Automatisation"
 temps_lecture: 9
 image: "/images/facture-electronique-2026.webp"
-resume: "Depuis le 1er septembre 2026, toute entreprise assujettie à la TVA doit pouvoir recevoir des factures électroniques via une plateforme agréée par l'État. Les PME, TPE et micro-entreprises devront en émettre à partir du 1er septembre 2027. Les amendes ont été relevées par la loi de finances pour 2026 : 50 € par facture non conforme et 500 € par transmission de données manquante, avec un plafond de 15 000 € par an pour chacune. Le moratoire voté par les députés le 3 novembre 2026 est tombé le lendemain : à la mi-novembre 2026, le calendrier est inchangé."
+resume: "Depuis le 1er septembre 2026, toute entreprise assujettie à la TVA doit pouvoir recevoir des factures électroniques via une plateforme agréée par l'État. Les PME, TPE et micro-entreprises devront en émettre à partir du 1er septembre 2027. Les amendes ont été relevées par la loi de finances pour 2026 : 50 € par facture non conforme et 500 € par transmission de données manquante, avec un plafond de 15 000 € par an pour chacune. Le moratoire voté par les députés le 3 novembre 2026 est tombé le lendemain, et le budget 2027, adopté le 18 décembre 2026, ne le reprend pas : le calendrier est inchangé."
 sommaire:
   - { titre: "Qu'est-ce que la facture électronique obligatoire ?", slug: "section-1" }
   - { titre: "Quelles dates s'appliquent à votre PME ?", slug: "section-2" }
@@ -35,7 +35,7 @@ faq:
   - q: "Ma PME doit-elle déjà émettre des factures électroniques ?"
     a: "Non. Pour les PME, TPE et micro-entreprises, l'obligation d'émettre des factures électroniques commence le 1er septembre 2027. En revanche, depuis le 1er septembre 2026, votre entreprise doit pouvoir en recevoir, ce qui suppose d'avoir désigné une plateforme agréée."
   - q: "La facture électronique est-elle reportée ou suspendue pour les PME ?"
-    a: "Non. L'Assemblée nationale a adopté le 3 novembre 2026 un amendement (n° I-3426) qui exemptait les PME, les micro-entreprises et les agriculteurs, mais il est tombé le 4 novembre avec le rejet de la première partie du projet de loi de finances pour 2027. À la mi-novembre 2026, le calendrier reste celui de la loi : réception depuis le 1er septembre 2026, émission pour les PME au 1er septembre 2027."
+    a: "Non. L'Assemblée nationale a adopté le 3 novembre 2026 un amendement (n° I-3426) qui exemptait les PME, les micro-entreprises et les agriculteurs, mais il est tombé le 4 novembre avec le rejet de la première partie du projet de loi de finances pour 2027. Le Sénat a rejeté une mesure comparable le 28 novembre, et le budget 2027 adopté le 18 décembre n'en contient pas. Le calendrier reste celui de la loi : réception depuis le 1er septembre 2026, émission pour les PME au 1er septembre 2027."
   - q: "Quelle est l'amende pour une facture non électronique ?"
     a: "Depuis la loi de finances pour 2026, l'amende est de 50 € par facture non émise au format électronique, dans la limite de 15 000 € par année civile (15 € auparavant). Le défaut de transmission de données (e-reporting) coûte 500 € par transmission, avec le même plafond. L'absence de plateforme de réception est sanctionnée de 500 €, puis 1 000 € par trimestre, après une mise en demeure de trois mois restée sans effet."
   - q: "Un PDF envoyé par email est-il encore une facture valable ?"
@@ -54,14 +54,14 @@ Depuis le **1er septembre 2026**, toute entreprise assujettie à la TVA en Franc
 
 <blockquote>Une PME n'a que deux décisions à prendre : désigner une plateforme agréée pour recevoir dès maintenant, et préparer l'émission avant le 1er septembre 2027.</blockquote>
 
-**L'essentiel en 6 points** *(à jour au 14 novembre 2026)*
+**L'essentiel en 6 points** *(à jour au 29 décembre 2026)*
 
 - **Qui est concerné** : toutes les entreprises établies en France et assujetties à la TVA, micro-entrepreneurs en franchise de TVA compris.
 - **Ce qui s'applique déjà** : l'obligation de recevoir des factures électroniques, depuis le 1er septembre 2026.
 - **Ce qui arrive** : l'obligation d'émettre et de transmettre certaines données (e-reporting), le 1er septembre 2027 pour les PME, TPE et micro-entreprises.
 - **Par où passent les factures** : par une plateforme agréée privée. Il n'existe pas de plateforme publique gratuite.
 - **Sanctions** : 50 € par facture non conforme et 500 € par transmission manquante, chacune plafonnée à 15 000 € par an. Le Gouvernement s'est engagé à ne sanctionner aucun manquement en 2026.
-- **Report** : aucun. Le moratoire voté le 3 novembre 2026 à l'Assemblée nationale est tombé le lendemain.
+- **Report** : aucun. Le moratoire voté le 3 novembre 2026 à l'Assemblée nationale est tombé le lendemain, et la loi de finances pour 2027 n'en contient pas.
 
 ## Qu'est-ce que la facture électronique obligatoire ? <a id="section-1"></a>
 
@@ -142,15 +142,17 @@ Beaucoup de dirigeants ont retenu « 2027 » et pensent n'avoir rien à faire d'
 
 ## La réforme est-elle reportée pour les PME ? <a id="section-3"></a>
 
-**En résumé : non. À la mi-novembre 2026, aucun report ni aucune suspension n'est en vigueur. Le moratoire voté par les députés le 3 novembre 2026 est tombé le 4 novembre.**
+**En résumé : non. Fin décembre 2026, aucun report ni aucune suspension n'est en vigueur. Le moratoire voté par les députés le 3 novembre est tombé le 4 novembre, et le budget 2027 adopté le 18 décembre ne le reprend pas.**
 
 Si vous avez lu que la facture électronique était suspendue pour les petites entreprises, l'information a été vraie pendant vingt-quatre heures.
 
 - **3 novembre 2026.** En première lecture du projet de loi de finances pour 2027, l'Assemblée nationale adopte par 101 voix contre 74 l'amendement n° I-3426. Il exempte de la facture électronique et de l'e-reporting les PME, les micro-entreprises et les exploitants agricoles.
 - **4 novembre 2026.** L'Assemblée rejette la première partie du budget. Tous les amendements adoptés tombent avec elle, moratoire compris.
-- **La suite.** Le Sénat examine le texte initial du Gouvernement, qui ne contient pas cette mesure. Un amendement comparable peut y être redéposé : le sujet n'est donc pas clos tant que la loi de finances pour 2027 n'est pas adoptée.
+- **28 novembre 2026.** Le Sénat rejette à son tour les amendements de moratoire et de dispense pour les petites entreprises.
+- **18 décembre 2026.** Le budget 2027 est définitivement adopté, sans aucune mesure sur la facturation électronique.
+- **Ce qui reste possible.** La loi permet au Gouvernement de décaler l'échéance de 2027 par décret, au plus tard au 1er décembre 2027. Aucun décret de ce type n'avait été annoncé à la mi-décembre 2026.
 
-> Notre conseil : ne suspendez rien. L'obligation de réception s'applique aujourd'hui, et une plateforme désignée ne vous coûte rien de plus si la loi change. Vérifiez la situation à jour sur [impots.gouv.fr](https://www.impots.gouv.fr/professionnel/je-passe-la-facturation-electronique) avant toute décision d'investissement.
+> Notre conseil : ne suspendez rien. L'obligation de réception s'applique aujourd'hui, et une plateforme désignée ne vous coûte rien de plus si le calendrier bouge. Vérifiez la situation à jour sur [impots.gouv.fr](https://www.impots.gouv.fr/professionnel/je-passe-la-facturation-electronique) avant toute décision d'investissement.
 
 ## Plateforme agréée, Factur-X, e-reporting : que veulent dire ces termes ? <a id="section-4"></a>
 
@@ -211,7 +213,7 @@ Ces montants sont ceux de la loi de finances pour 2026 (loi n° 2026-103 du 19 f
 
 Deux garde-fous limitent le risque pour une entreprise de bonne foi.
 
-- **La tolérance de 2026.** Le ministre de l'Action et des Comptes publics a confirmé, lors du comité de suivi du 8 octobre 2026, qu'aucune sanction ne serait appliquée en 2026. C'est un engagement politique, non une disposition légale, et il s'arrête au 31 décembre.
+- **La tolérance de 2026.** Le ministre de l'Action et des Comptes publics a confirmé, lors du comité de suivi du 8 octobre 2026, qu'aucune sanction ne serait appliquée en 2026. C'est un engagement politique, non une disposition légale, et il s'arrête au 31 décembre 2026. À partir de janvier 2027, une entreprise sans plateforme de réception s'expose à une mise en demeure, puis à l'amende.
 - **Le droit à l'erreur.** Les amendes d'émission et d'e-reporting ne s'appliquent pas à une première infraction, si elle est réparée spontanément ou dans les 30 jours suivant une première demande de l'administration, et s'il n'y en a pas eu d'autre dans l'année en cours ni les trois années précédentes. Ce droit ne couvre pas l'amende pour absence de plateforme de réception.
 
 Au-delà de l'amende, le risque le plus concret est opérationnel. Un fournisseur qui n'émet plus qu'au format électronique ne peut pas vous adresser sa facture si vous n'avez pas de plateforme : la livraison ou le paiement se bloque, et vous perdez la pièce qui justifie votre déduction de TVA.
@@ -247,11 +249,11 @@ Le marché s'est rempli d'offres, et beaucoup de petites structures craignent de
 |---|---|---|
 | Vous utilisez déjà un logiciel de facturation ou de comptabilité | Vérifier qu'il figure sur la liste des plateformes agréées, ou qu'il est raccordé à l'une d'elles, puis activer la réception | Souvent inclus dans l'abonnement |
 | Vous facturez sur Word, Excel ou un outil non raccordé | Choisir une plateforme agréée qui fait aussi logiciel de facturation | 0 € pour les petits volumes chez plusieurs plateformes, puis environ 7 à 15 € HT par mois |
-| Vos factures partent d'un CRM, d'une boutique en ligne ou d'un outil métier | Relier cet outil à la plateforme avec Make ou Zapier | Make : environ 9 $ par mois en facturation annuelle |
+| Vos factures partent d'un CRM, d'une boutique en ligne ou d'un outil métier | Relier cet outil à la plateforme avec Make ou Zapier | Make : environ 10 à 11 € (11 à 12 $) par mois en facturation annuelle |
 
 </div>
 
-Quelques repères vérifiés en novembre 2026, à reconfirmer sur les sites des éditeurs.
+Quelques repères vérifiés en novembre et décembre 2026, à reconfirmer sur les sites des éditeurs.
 
 - **Pennylane**, plateforme agréée depuis décembre 2025, inclut la facturation électronique dans toutes ses offres, à partir de 7 € HT par mois pour un indépendant ([tarifs officiels](https://www.pennylane.com/fr/tarifs)).
 - **Sage, Cegid, Qonto, Indy, Dougs, Sellsy ou Odoo** figurent aussi parmi les plateformes agréées. Si vous utilisez un autre éditeur, cherchez son nom dans la liste de la DGFiP plutôt que de vous fier à une mention commerciale.
@@ -301,7 +303,7 @@ Les durées indiquées sont des estimations YanaLabs pour une structure de moins
 
 Une fois la facture devenue une donnée structurée, tout ce qui l'entoure s'automatise plus facilement : un [devis accepté qui devient une facture](/articles/automatiser-devis/), des [relances clients automatiques](/articles/automatiser-ses-relances-clients/) déclenchées par le statut de paiement, ou un suivi de chantier pour les [entreprises du bâtiment](/articles/automatisation-btp/). C'est l'objet de notre service d'[automatisation des workflows et processus](/services/automatisation-workflows-processus/) et de la [génération automatisée de documents](/services/generation-documents/). Et si votre outil de facturation embarque des fonctions d'IA, la même logique de mise en règle vaut pour [l'AI Act appliqué aux PME](/articles/ai-act-pme/), dont les obligations de transparence s'appliquent depuis le 2 août 2026.
 
-Chez YanaLabs, nous proposons un audit offert de 30 minutes pour vérifier que vos outils sont prêts pour la facture électronique et repérer les ressaisies à supprimer, que vous poursuiviez avec nous ou non.
+Chez YanaLabs, nous proposons un diagnostic offert de 30 minutes pour vérifier que vos outils sont prêts pour la facture électronique et repérer les ressaisies à supprimer, que vous poursuiviez avec nous ou non.
 
 **Sources officielles**
 
@@ -311,7 +313,7 @@ Chez YanaLabs, nous proposons un audit offert de 30 minutes pour vérifier que v
 - [Tout savoir sur la facturation électronique pour les entreprises](https://www.economie.gouv.fr/tout-savoir-sur-la-facturation-electronique-pour-les-entreprises) (ministère de l'Économie)
 - [Facturation électronique : les sanctions évoluent](https://entreprendre.service-public.gouv.fr/actualites/A18802) (Entreprendre Service Public, 20 février 2026)
 
-*Article vérifié le 14 novembre 2026. Il a une vocation informative et ne constitue pas un conseil fiscal ou juridique. Le calendrier peut encore évoluer avec la loi de finances pour 2027 : faites valider votre situation par votre expert-comptable.*
+*Article vérifié le 29 décembre 2026. Il a une vocation informative et ne constitue pas un conseil fiscal ou juridique. Le calendrier peut encore être décalé par décret : faites valider votre situation par votre expert-comptable.*
 
 ## Questions fréquentes <a id="faq"></a>
 
@@ -322,7 +324,7 @@ Chez YanaLabs, nous proposons un audit offert de 30 minutes pour vérifier que v
   </div>
   <div class="accordion-item">
     <button class="accordion-trigger" data-acc>La facture électronique est-elle reportée ou suspendue pour les PME ?<span class="accordion-arrow">▾</span></button>
-    <div class="accordion-body"><p>Non. L'Assemblée nationale a adopté le 3 novembre 2026 un amendement (n° I-3426) qui exemptait les PME, les micro-entreprises et les agriculteurs, mais il est tombé le 4 novembre avec le rejet de la première partie du projet de loi de finances pour 2027. À la mi-novembre 2026, le calendrier reste celui de la loi : réception depuis le 1er septembre 2026, émission pour les PME au 1er septembre 2027.</p></div>
+    <div class="accordion-body"><p>Non. L'Assemblée nationale a adopté le 3 novembre 2026 un amendement (n° I-3426) qui exemptait les PME, les micro-entreprises et les agriculteurs, mais il est tombé le 4 novembre avec le rejet de la première partie du projet de loi de finances pour 2027. Le Sénat a rejeté une mesure comparable le 28 novembre, et le budget 2027 adopté le 18 décembre n'en contient pas. Le calendrier reste celui de la loi : réception depuis le 1er septembre 2026, émission pour les PME au 1er septembre 2027.</p></div>
   </div>
   <div class="accordion-item">
     <button class="accordion-trigger" data-acc>Quelle est l'amende pour une facture non électronique ?<span class="accordion-arrow">▾</span></button>

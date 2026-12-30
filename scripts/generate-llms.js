@@ -8,7 +8,7 @@ const today = DateTime.now().toISODate();
 
 console.log(`--- DÉBUT GÉNÉRATION LLM (Date du jour : ${today}) ---`);
 
-const headerSummary = `# YanaLabs\n> Agence d'automatisation no-code.\n\nLien vers le contenu complet : https://yanalabs.fr/llms-full.txt\n\n## Articles publiés\n`;
+const headerSummary = `# YanaLabs\n> YanaLabs est une agence d'automatisation et d'IA pour TPE/PME, basée en Île-de-France (Make, Airtable, Zapier, ChatGPT). Mise en place en 4 semaines, à partir de 1 800 € HT, pour 4 à 6 heures gagnées par semaine. Diagnostic gratuit de 30 minutes : https://calendly.com/yanalabs/30min\n\nLien vers le contenu complet : https://yanalabs.fr/llms-full.txt\n`;
 const headerFull = `# YanaLabs — Contenu complet\n> Version intégrale pour IA. Version résumée : https://yanalabs.fr/llms.txt\n\n---\n`;
 
 function decodeEntities(text ) {
@@ -30,6 +30,27 @@ const allFiles = getAllHtmlFiles(articlesDir);
 let fullContent = [headerFull];
 let summaryLines = [headerSummary];
 let count = 0;
+
+// Ajouté par Claude le 20261113 — les pages de service figurent aussi dans llms.txt et llms-full.txt
+const servicesDir = path.join(distDir, 'services');
+const serviceFiles = getAllHtmlFiles(servicesDir).filter(f => path.dirname(f) !== servicesDir).sort();
+summaryLines.push('## Services\n');
+serviceFiles.forEach(fname => {
+    const raw = fs.readFileSync(fname, 'utf8');
+    const titleMatch = raw.match(/<title>(.*?)<\/title>/);
+    const title = decodeEntities(titleMatch ? titleMatch[1].split(/ [|—-] YanaLabs/)[0].trim() : "Service");
+    const descMatch = raw.match(/<meta name="description" content="(.*?)"\s*\/?>/);
+    const desc = decodeEntities(descMatch ? descMatch[1] : "");
+    const url = "https://yanalabs.fr" + fname.replace(distDir, '').replace(/index\.html$/, '');
+    const textContent = decodeEntities(raw
+        .replace(/<(script|style).*?>.*?<\/\1>/gs, '')
+        .replace(/<[^>]+>/g, ' ')
+        .replace(/\s+/g, ' ').trim());
+    summaryLines.push(`- [${title}](${url}) : ${desc}`);
+    fullContent.push(`# Service — ${title}\nURL: ${url}\n\n${textContent}\n\n---`);
+    console.log(`✅ [SERVICE] : ${title}`);
+});
+summaryLines.push('\n## Articles publiés\n');
 
 allFiles.sort().forEach(fname => {
     if (fname.toUpperCase().includes('TMP')) return;
